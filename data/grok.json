@@ -1,13 +1,19 @@
 {
  "vendor": "Grok",
- "site_count": 161,
+ "site_count": 160,
  "min_rate": 0.001,
- "median_rate": 0.543,
+ "median_rate": 0.522,
  "sites": [
   {
    "name": "嘀嘀嘀 AI",
    "slug": "dddai-dev",
    "rate": 0.001,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.004,
    "model": "Grok 4.7"
   },
   {
@@ -295,12 +301,6 @@
   {
    "name": "旋转智能｜Radius to Core",
    "slug": "rtoc-cc",
-   "rate": 0.2,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "星链 AI",
-   "slug": "aixlau-me",
    "rate": 0.2,
    "model": "Grok 4.7"
   },
@@ -647,12 +647,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "Meinianda AI",
-   "slug": "meinianda-top",
-   "rate": 1.018,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "Moyuu",
    "slug": "moyuu-cc",
    "rate": 1.018,
@@ -976,7 +970,7 @@
    "model_key": "grok-4.7",
    "price_slug": "grok-4-7",
    "label": "Grok 4.7",
-   "median_rate": 0.543,
+   "median_rate": 0.522,
    "own_page": true,
    "current": true,
    "official_in": 2.0,
@@ -989,6 +983,13 @@
      "in": 0.002,
      "out": 0.006,
      "rate": 0.001
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0081,
+     "out": 0.0244,
+     "rate": 0.004
     },
     {
      "name": "Code-Plan（内部站点）",
@@ -1322,13 +1323,6 @@
     {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
-     "in": 0.4,
-     "out": 1.2,
-     "rate": 0.2
-    },
-    {
-     "name": "星链 AI",
-     "slug": "aixlau-me",
      "in": 0.4,
      "out": 1.2,
      "rate": 0.2
@@ -1733,13 +1727,6 @@
      "rate": 1.018
     },
     {
-     "name": "Meinianda AI",
-     "slug": "meinianda-top",
-     "in": 2.0356,
-     "out": 6.1069,
-     "rate": 1.018
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 2.0356,
@@ -2116,13 +2103,20 @@
    "model_key": "grok-4.5",
    "price_slug": "grok-4-5",
    "label": "Grok 4.5",
-   "median_rate": 0.475,
+   "median_rate": 0.441,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
    "official_out": 6.0,
    "official_cache_read": null,
    "rows": [
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0081,
+     "out": 0.0244,
+     "rate": 0.004
+    },
     {
      "name": "PRY API",
      "slug": "bearlab-ai",
@@ -2458,13 +2452,20 @@
    "model_key": "grok-4.6",
    "price_slug": "grok-4-6",
    "label": "Grok 4.6",
-   "median_rate": 0.487,
+   "median_rate": 0.475,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
    "official_out": 6.0,
    "official_cache_read": null,
    "rows": [
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0081,
+     "out": 0.0244,
+     "rate": 0.004
+    },
     {
      "name": "PRY API",
      "slug": "bearlab-ai",
@@ -2793,24 +2794,6 @@
  "flagship": "Grok 4.7",
  "ranking": [
   {
-   "name": "UU API",
-   "slug": "uuapi-net",
-   "tier": "S",
-   "price": {
-    "in": 0.8,
-    "out": 2.4,
-    "rate": 0.4
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "进群赠送",
-   "invoice": "yes",
-   "invoice_note": null,
-   "refund": "退款3%手续费",
-   "bench": null
-  },
-  {
    "name": "H API",
    "slug": "h-api",
    "tier": "S",
@@ -2829,24 +2812,6 @@
    "bench": null
   },
   {
-   "name": "OpenOx",
-   "slug": "openox",
-   "tier": "S",
-   "price": {
-    "in": 0.2,
-    "out": 0.6,
-    "rate": 0.1
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "加客服领取",
-   "invoice": "yes",
-   "invoice_note": null,
-   "refund": "无手续费",
-   "bench": null
-  },
-  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "tier": "S",
@@ -2862,6 +2827,24 @@
    "invoice": "no",
    "invoice_note": null,
    "refund": "48小时内可退",
+   "bench": null
+  },
+  {
+   "name": "UU API",
+   "slug": "uuapi-net",
+   "tier": "S",
+   "price": {
+    "in": 0.8,
+    "out": 2.4,
+    "rate": 0.4
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "进群赠送",
+   "invoice": "yes",
+   "invoice_note": null,
+   "refund": "退款3%手续费",
    "bench": null
   },
   {
@@ -2919,6 +2902,24 @@
    "bench": null
   },
   {
+   "name": "OpenOx",
+   "slug": "openox",
+   "tier": "S",
+   "price": {
+    "in": 0.2,
+    "out": 0.6,
+    "rate": 0.1
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "加客服领取",
+   "invoice": "yes",
+   "invoice_note": null,
+   "refund": "无手续费",
+   "bench": null
+  },
+  {
    "name": "枢码AI",
    "slug": "hubcodex-fun",
    "tier": "S",
@@ -2937,17 +2938,17 @@
    "bench": null
   },
   {
-   "name": "boxying",
-   "slug": "boxying",
+   "name": "SSSAICode",
+   "slug": "sssaicode-com",
    "tier": "S",
    "price": null,
    "water": "模型为真",
    "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "¥0.5",
+   "min_topup": "¥10",
+   "bonus": null,
    "invoice": "yes",
-   "invoice_note": "对公支付6%税费",
-   "refund": "无手续费",
+   "invoice_note": "开票仅支持国外 Invoice",
+   "refund": null,
    "bench": null
   },
   {
@@ -3081,6 +3082,16 @@
    }
   },
   {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.01,
+    "out": 0.02,
+    "rate": 0.004
+   }
+  },
+  {
    "name": "API VibeCoding",
    "slug": "apiclaude-cc",
    "tier": "B",
@@ -3191,5 +3202,5 @@
    }
   }
  ],
- "updated": "2026-11-28"
+ "updated": "2026-11-30"
 }

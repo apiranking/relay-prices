@@ -1,14 +1,14 @@
 {
  "vendor": "GPT",
- "site_count": 332,
- "min_rate": 0.001,
+ "site_count": 327,
+ "min_rate": 0.009,
  "median_rate": 0.2,
  "sites": [
   {
-   "name": "Token云桥",
-   "slug": "0029-org",
-   "rate": 0.001,
-   "model": "GPT-5.5"
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.009,
+   "model": "GPT-6.2 Astra"
   },
   {
    "name": "XINGYI API",
@@ -411,12 +411,6 @@
    "slug": "yjs-im",
    "rate": 0.07,
    "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "哟词元",
-   "slug": "yostoken-top",
-   "rate": 0.07,
-   "model": "GPT-6 Luna"
   },
   {
    "name": "100 Hub",
@@ -863,12 +857,6 @@
    "model": "GPT-5.5"
   },
   {
-   "name": "SSSAiCode",
-   "slug": "sssaicodeapi-com",
-   "rate": 0.15,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "Traxnode",
    "slug": "traxnode-com",
    "rate": 0.15,
@@ -945,12 +933,6 @@
    "slug": "totokens-cc",
    "rate": 0.178,
    "model": "GPT-6 Luna"
-  },
-  {
-   "name": "星链 AI",
-   "slug": "aixlau-me",
-   "rate": 0.18,
-   "model": "GPT-5.5"
   },
   {
    "name": "RayinAPI",
@@ -1329,12 +1311,6 @@
    "slug": "weekly-day-top",
    "rate": 0.407,
    "model": "GPT-6 Luna"
-  },
-  {
-   "name": "Meinianda AI",
-   "slug": "meinianda-top",
-   "rate": 0.434,
-   "model": "GPT-5.6 Terra"
   },
   {
    "name": "Moniker",
@@ -1895,12 +1871,6 @@
    "model": "GPT-5.6 Terra"
   },
   {
-   "name": "Xiamiapi",
-   "slug": "xiamiapi-xyz",
-   "rate": 6.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "ePhone AI",
    "slug": "ephone-ai",
    "rate": 6.0,
@@ -2036,6 +2006,13 @@
      "in": 0.06,
      "out": 0.3,
      "rate": 0.03
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0651,
+     "out": 0.3257,
+     "rate": 0.033
     },
     {
      "name": "OpenLux",
@@ -2514,13 +2491,6 @@
      "rate": 0.15
     },
     {
-     "name": "SSSAiCode",
-     "slug": "sssaicodeapi-com",
-     "in": 0.3,
-     "out": 1.5,
-     "rate": 0.15
-    },
-    {
      "name": "不吃坤肉",
      "slug": "yunfei-best",
      "in": 0.3,
@@ -2857,25 +2827,11 @@
      "rate": 0.35
     },
     {
-     "name": "哟词元",
-     "slug": "yostoken-top",
-     "in": 0.7,
-     "out": 3.5,
-     "rate": 0.35
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.7057,
      "out": 3.5284,
      "rate": 0.353
-    },
-    {
-     "name": "星链 AI",
-     "slug": "aixlau-me",
-     "in": 0.72,
-     "out": 3.6,
-     "rate": 0.36
     },
     {
      "name": "Mirgo",
@@ -3121,13 +3077,6 @@
      "in": 1.0097,
      "out": 5.0484,
      "rate": 0.505
-    },
-    {
-     "name": "Meinianda AI",
-     "slug": "meinianda-top",
-     "in": 1.0857,
-     "out": 5.4284,
-     "rate": 0.543
     },
     {
      "name": "Moniker",
@@ -3704,13 +3653,6 @@
      "rate": 5.428
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 12.0,
-     "out": 60.0,
-     "rate": 6.0
-    },
-    {
      "name": "Blank API",
      "slug": "blankapi-com",
      "in": 12.7228,
@@ -3877,6 +3819,13 @@
    "official_out": 40.0,
    "official_cache_read": 0.4,
    "rows": [
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.076,
+     "out": 0.38,
+     "rate": 0.009
+    },
     {
      "name": "SixthSense LLM",
      "slug": "sixthsense-llm-com",
@@ -4432,13 +4381,6 @@
      "rate": 0.15
     },
     {
-     "name": "SSSAiCode",
-     "slug": "sssaicodeapi-com",
-     "in": 1.2,
-     "out": 6.0,
-     "rate": 0.15
-    },
-    {
      "name": "Xcode",
      "slug": "xcode-best",
      "in": 1.2,
@@ -4740,13 +4682,6 @@
      "rate": 0.3
     },
     {
-     "name": "星链 AI",
-     "slug": "aixlau-me",
-     "in": 2.592,
-     "out": 12.96,
-     "rate": 0.324
-    },
-    {
      "name": "Pateway",
      "slug": "pateway",
      "in": 2.7142,
@@ -4941,13 +4876,6 @@
      "in": 4.0387,
      "out": 20.1936,
      "rate": 0.505
-    },
-    {
-     "name": "Meinianda AI",
-     "slug": "meinianda-top",
-     "in": 4.3427,
-     "out": 21.7135,
-     "rate": 0.543
     },
     {
      "name": "Moniker",
@@ -5440,13 +5368,6 @@
      "rate": 5.428
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 48.0,
-     "out": 240.0,
-     "rate": 6.0
-    },
-    {
      "name": "AIsa",
      "slug": "aisa-one",
      "in": 54.2838,
@@ -5585,7 +5506,7 @@
    "model_key": "gpt-6-luna",
    "price_slug": "gpt-6-luna",
    "label": "GPT-6 Luna",
-   "median_rate": 0.23,
+   "median_rate": 0.21,
    "own_page": true,
    "current": true,
    "official_in": 0.5,
@@ -5782,6 +5703,13 @@
      "rate": 0.04
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0244,
+     "out": 0.1221,
+     "rate": 0.049
+    },
+    {
      "name": "AIHub",
      "slug": "aihub-dog",
      "in": 0.025,
@@ -5871,13 +5799,6 @@
      "in": 0.0326,
      "out": 0.1629,
      "rate": 0.065
-    },
-    {
-     "name": "哟词元",
-     "slug": "yostoken-top",
-     "in": 0.035,
-     "out": 0.0525,
-     "rate": 0.07
     },
     {
      "name": "AI神鸡",
@@ -6447,13 +6368,6 @@
      "rate": 0.36
     },
     {
-     "name": "星链 AI",
-     "slug": "aixlau-me",
-     "in": 0.18,
-     "out": 1.08,
-     "rate": 0.36
-    },
-    {
      "name": "Portdan AI",
      "slug": "portdan-com",
      "in": 0.1825,
@@ -6944,13 +6858,6 @@
      "rate": 20.356
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 15.0,
-     "out": 22.5,
-     "rate": 30.0
-    },
-    {
      "name": "Wytkt API",
      "slug": "wytkt-cn",
      "in": 37.5,
@@ -7025,6 +6932,13 @@
      "in": 0.148,
      "out": 0.98,
      "rate": 0.03
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.1629,
+     "out": 0.9771,
+     "rate": 0.033
     },
     {
      "name": "合聚API",
@@ -7552,13 +7466,6 @@
      "rate": 4.411
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 30.0,
-     "out": 180.0,
-     "rate": 6.0
-    },
-    {
      "name": "Sublyx",
      "slug": "sublyx",
      "in": 40.7129,
@@ -7585,7 +7492,7 @@
    "model_key": "gpt-5.6-terra",
    "price_slug": "gpt-5-6-terra",
    "label": "GPT-5.6 Terra",
-   "median_rate": 0.207,
+   "median_rate": 0.2,
    "own_page": true,
    "current": false,
    "official_in": 2.5,
@@ -7612,6 +7519,13 @@
      "in": 0.05,
      "out": 0.3,
      "rate": 0.02
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0569,
+     "out": 0.3416,
+     "rate": 0.023
     },
     {
      "name": "Code-Plan（内部站点）",
@@ -7920,13 +7834,6 @@
      "in": 0.17,
      "out": 1.02,
      "rate": 0.068
-    },
-    {
-     "name": "哟词元",
-     "slug": "yostoken-top",
-     "in": 0.175,
-     "out": 1.05,
-     "rate": 0.07
     },
     {
      "name": "100 Hub",
@@ -8538,13 +8445,6 @@
      "rate": 0.216
     },
     {
-     "name": "星链 AI",
-     "slug": "aixlau-me",
-     "in": 0.54,
-     "out": 2.7,
-     "rate": 0.216
-    },
-    {
      "name": "Luxery API",
      "slug": "luxery-api",
      "in": 0.6,
@@ -8760,13 +8660,6 @@
      "in": 1.0178,
      "out": 6.1069,
      "rate": 0.407
-    },
-    {
-     "name": "Meinianda AI",
-     "slug": "meinianda-top",
-     "in": 1.0857,
-     "out": 6.5141,
-     "rate": 0.434
     },
     {
      "name": "Moniker",
@@ -9399,13 +9292,6 @@
      "rate": 10.857
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 30.0,
-     "out": 180.0,
-     "rate": 12.0
-    },
-    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 33.9274,
@@ -9494,6 +9380,13 @@
      "in": 0.06,
      "out": 0.3,
      "rate": 0.03
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0651,
+     "out": 0.3257,
+     "rate": 0.033
     },
     {
      "name": "OpenLux",
@@ -9965,13 +9858,6 @@
      "rate": 0.15
     },
     {
-     "name": "SSSAiCode",
-     "slug": "sssaicodeapi-com",
-     "in": 0.3,
-     "out": 1.5,
-     "rate": 0.15
-    },
-    {
      "name": "不吃坤肉",
      "slug": "yunfei-best",
      "in": 0.3,
@@ -10301,25 +10187,11 @@
      "rate": 0.35
     },
     {
-     "name": "哟词元",
-     "slug": "yostoken-top",
-     "in": 0.7,
-     "out": 1.05,
-     "rate": 0.35
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.7057,
      "out": 3.5284,
      "rate": 0.353
-    },
-    {
-     "name": "星链 AI",
-     "slug": "aixlau-me",
-     "in": 0.72,
-     "out": 3.6,
-     "rate": 0.36
     },
     {
      "name": "枢码AI",
@@ -10565,13 +10437,6 @@
      "in": 1.0097,
      "out": 5.0487,
      "rate": 0.505
-    },
-    {
-     "name": "Meinianda AI",
-     "slug": "meinianda-top",
-     "in": 1.0857,
-     "out": 5.4284,
-     "rate": 0.543
     },
     {
      "name": "Moniker",
@@ -11164,13 +11029,6 @@
      "rate": 5.428
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 12.0,
-     "out": 60.0,
-     "rate": 6.0
-    },
-    {
      "name": "Blank API",
      "slug": "blankapi-com",
      "in": 12.7228,
@@ -11338,11 +11196,11 @@
    "official_cache_read": null,
    "rows": [
     {
-     "name": "Token云桥",
-     "slug": "0029-org",
-     "in": 0.005,
-     "out": 0.03,
-     "rate": 0.001
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0813,
+     "out": 0.4881,
+     "rate": 0.016
     },
     {
      "name": "SixthSense LLM",
@@ -11599,13 +11457,6 @@
     {
      "name": "PRY API",
      "slug": "bearlab-ai",
-     "in": 0.35,
-     "out": 2.1,
-     "rate": 0.07
-    },
-    {
-     "name": "哟词元",
-     "slug": "yostoken-top",
      "in": 0.35,
      "out": 2.1,
      "rate": 0.07
@@ -12033,13 +11884,6 @@
     {
      "name": "ZIVV",
      "slug": "zivv-pro",
-     "in": 0.9,
-     "out": 5.4,
-     "rate": 0.18
-    },
-    {
-     "name": "星链 AI",
-     "slug": "aixlau-me",
      "in": 0.9,
      "out": 5.4,
      "rate": 0.18
@@ -12990,13 +12834,6 @@
      "rate": 5.428
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 30.0,
-     "out": 180.0,
-     "rate": 6.0
-    },
-    {
      "name": "ePhone AI",
      "slug": "ephone-ai",
      "in": 30.0,
@@ -13128,6 +12965,13 @@
    "official_out": 50.0,
    "official_cache_read": null,
    "rows": [
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0977,
+     "out": 0.4886,
+     "rate": 0.009
+    },
     {
      "name": "SixthSense LLM",
      "slug": "sixthsense-llm-com",
@@ -13682,13 +13526,6 @@
      "rate": 0.15
     },
     {
-     "name": "SSSAiCode",
-     "slug": "sssaicodeapi-com",
-     "in": 1.5,
-     "out": 7.5,
-     "rate": 0.15
-    },
-    {
      "name": "Xcode",
      "slug": "xcode-best",
      "in": 1.5,
@@ -13990,13 +13827,6 @@
      "rate": 0.3
     },
     {
-     "name": "星链 AI",
-     "slug": "aixlau-me",
-     "in": 3.24,
-     "out": 14.4,
-     "rate": 0.324
-    },
-    {
      "name": "Pateway",
      "slug": "pateway",
      "in": 3.3927,
@@ -14191,13 +14021,6 @@
      "in": 5.0487,
      "out": 25.2436,
      "rate": 0.505
-    },
-    {
-     "name": "Meinianda AI",
-     "slug": "meinianda-top",
-     "in": 5.4284,
-     "out": 27.1419,
-     "rate": 0.543
     },
     {
      "name": "Moniker",
@@ -14690,13 +14513,6 @@
      "rate": 5.428
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 60.0,
-     "out": 300.0,
-     "rate": 6.0
-    },
-    {
      "name": "AIsa",
      "slug": "aisa-one",
      "in": 67.8548,
@@ -14869,6 +14685,13 @@
      "in": 0.0592,
      "out": 0.296,
      "rate": 0.03
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0651,
+     "out": 0.3257,
+     "rate": 0.033
     },
     {
      "name": "合聚API",
@@ -15396,13 +15219,6 @@
      "rate": 4.411
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 12.0,
-     "out": 60.0,
-     "rate": 6.0
-    },
-    {
      "name": "Sublyx",
      "slug": "sublyx",
      "in": 16.2852,
@@ -15505,6 +15321,13 @@
      "in": 0.04,
      "out": 0.24,
      "rate": 0.04
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0489,
+     "out": 0.2931,
+     "rate": 0.049
     },
     {
      "name": "黑黑",
@@ -15892,13 +15715,6 @@
      "rate": 13.571
     },
     {
-     "name": "Xiamiapi",
-     "slug": "xiamiapi-xyz",
-     "in": 30.0,
-     "out": 180.0,
-     "rate": 30.0
-    },
-    {
      "name": "Wytkt API",
      "slug": "wytkt-cn",
      "in": 75.0,
@@ -15910,31 +15726,6 @@
  ],
  "flagship": "GPT-6.2 Sol",
  "ranking": [
-  {
-   "name": "UU API",
-   "slug": "uuapi-net",
-   "tier": "S",
-   "price": {
-    "in": 0.4,
-    "out": 2.0,
-    "rate": 0.2
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "进群赠送",
-   "invoice": "yes",
-   "invoice_note": null,
-   "refund": "退款3%手续费",
-   "bench": {
-    "model": "GPT-6.2 Sol",
-    "billing": "对得上",
-    "billing_color": "good",
-    "cache": "缓存优秀",
-    "cache_color": "good",
-    "wait_s": 3.1
-   }
-  },
   {
    "name": "H API",
    "slug": "h-api",
@@ -15961,31 +15752,6 @@
    }
   },
   {
-   "name": "OpenOx",
-   "slug": "openox",
-   "tier": "S",
-   "price": {
-    "in": 0.4,
-    "out": 2.0,
-    "rate": 0.2
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "加客服领取",
-   "invoice": "yes",
-   "invoice_note": null,
-   "refund": "无手续费",
-   "bench": {
-    "model": "GPT-6.2 Sol",
-    "billing": "完全对得上",
-    "billing_color": "good",
-    "cache": "缓存优秀",
-    "cache_color": "good",
-    "wait_s": 9.6
-   }
-  },
-  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "tier": "S",
@@ -16008,6 +15774,31 @@
     "cache": "缓存良好",
     "cache_color": "good",
     "wait_s": 6.4
+   }
+  },
+  {
+   "name": "UU API",
+   "slug": "uuapi-net",
+   "tier": "S",
+   "price": {
+    "in": 0.4,
+    "out": 2.0,
+    "rate": 0.2
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "进群赠送",
+   "invoice": "yes",
+   "invoice_note": null,
+   "refund": "退款3%手续费",
+   "bench": {
+    "model": "GPT-6.2 Sol",
+    "billing": "对得上",
+    "billing_color": "good",
+    "cache": "缓存优秀",
+    "cache_color": "good",
+    "wait_s": 3.1
    }
   },
   {
@@ -16086,6 +15877,31 @@
    }
   },
   {
+   "name": "OpenOx",
+   "slug": "openox",
+   "tier": "S",
+   "price": {
+    "in": 0.4,
+    "out": 2.0,
+    "rate": 0.2
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "加客服领取",
+   "invoice": "yes",
+   "invoice_note": null,
+   "refund": "无手续费",
+   "bench": {
+    "model": "GPT-6.2 Sol",
+    "billing": "完全对得上",
+    "billing_color": "good",
+    "cache": "缓存优秀",
+    "cache_color": "good",
+    "wait_s": 9.6
+   }
+  },
+  {
    "name": "枢码AI",
    "slug": "hubcodex-fun",
    "tier": "S",
@@ -16136,38 +15952,28 @@
    }
   },
   {
-   "name": "boxying",
-   "slug": "boxying",
+   "name": "SSSAICode",
+   "slug": "sssaicode-com",
    "tier": "S",
    "price": {
-    "in": 0.6,
-    "out": 3.0,
-    "rate": 0.3
+    "in": 0.8,
+    "out": 4.0,
+    "rate": 0.4
    },
    "water": "模型为真",
    "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "¥0.5",
+   "min_topup": "¥10",
+   "bonus": null,
    "invoice": "yes",
-   "invoice_note": "对公支付6%税费",
-   "refund": "无手续费",
+   "invoice_note": "开票仅支持国外 Invoice",
+   "refund": null,
    "bench": {
     "model": "GPT-6.2 Sol",
     "billing": "完全对得上",
     "billing_color": "good",
     "cache": "缓存优秀",
     "cache_color": "good",
-    "wait_s": 15.2
-   }
-  },
-  {
-   "name": "SSSAICode",
-   "slug": "sssaicode-com",
-   "tier": "B",
-   "price": {
-    "in": 0.8,
-    "out": 4.0,
-    "rate": 0.4
+    "wait_s": 8.7
    }
   },
   {
@@ -16188,6 +15994,16 @@
     "in": 0.12,
     "out": 0.6,
     "rate": 0.06
+   }
+  },
+  {
+   "name": "boxying",
+   "slug": "boxying",
+   "tier": "B",
+   "price": {
+    "in": 0.6,
+    "out": 3.0,
+    "rate": 0.3
    }
   },
   {
@@ -16331,6 +16147,16 @@
    }
   },
   {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.07,
+    "out": 0.33,
+    "rate": 0.033
+   }
+  },
+  {
    "name": "Ofapp API",
    "slug": "api-ofapp-cn",
    "tier": "B",
@@ -16411,5 +16237,5 @@
    }
   }
  ],
- "updated": "2026-11-28"
+ "updated": "2026-11-30"
 }
