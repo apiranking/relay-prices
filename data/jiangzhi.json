@@ -6,6 +6,13 @@
  },
  "stations": [
   {
+   "name": "UU API",
+   "slug": "uuapi-net",
+   "model": "GPT-6.2 Astra",
+   "tier": "medium 档",
+   "image": 3596
+  },
+  {
    "name": "H API",
    "slug": "h-api",
    "model": "GPT-6.2 Astra",
@@ -13,18 +20,11 @@
    "image": 3597
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
+   "name": "OpenOx",
+   "slug": "openox",
    "model": "GPT-6.2 Astra",
    "tier": "medium 档",
-   "image": 3591
-  },
-  {
-   "name": "UU API",
-   "slug": "uuapi-net",
-   "model": "GPT-6.2 Astra",
-   "tier": "medium 档",
-   "image": 3596
+   "image": 3590
   }
  ],
  "hidden": 0,
@@ -45,5 +45,5 @@
    "image": 25
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }

@@ -1,10 +1,10 @@
 {
- "site_count": 370,
+ "site_count": 377,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 312,
+   "count": 317,
    "rows": [
     {
      "name": "Prism API",
@@ -61,8 +61,13 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 330,
+   "count": 336,
    "rows": [
+    {
+     "name": "Token云桥",
+     "slug": "0029-org",
+     "rate": 0.001
+    },
     {
      "name": "A6API",
      "slug": "a6api",
@@ -107,18 +112,13 @@
      "name": "SixthSense LLM",
      "slug": "sixthsense-llm-com",
      "rate": 0.016
-    },
-    {
-     "name": "GGUU AI",
-     "slug": "gguuai-com",
-     "rate": 0.017
     }
    ]
   },
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 214,
+   "count": 218,
    "rows": [
     {
      "name": "OpenLux",
@@ -175,7 +175,7 @@
   {
    "key": "grok",
    "label": "Grok",
-   "count": 160,
+   "count": 162,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 146,
+   "count": 150,
    "rows": [
     {
      "name": "高效中转站",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }

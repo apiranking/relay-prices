@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 310,
+ "site_count": 315,
  "min_rate": 0.014,
- "median_rate": 0.619,
+ "median_rate": 0.6,
  "sites": [
   {
    "name": "Prism API",
@@ -659,6 +659,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "Token云桥",
+   "slug": "0029-org",
+   "rate": 0.3,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "boxying",
    "slug": "boxying",
    "rate": 0.3,
@@ -767,6 +773,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "哟词元",
+   "slug": "yostoken-top",
+   "rate": 0.4,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "换API",
    "slug": "huanapi-com",
    "rate": 0.4,
@@ -788,6 +800,12 @@
    "name": "lucen",
    "slug": "lucen-cc",
    "rate": 0.407,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "星链 AI",
+   "slug": "aixlau-me",
+   "rate": 0.42,
    "model": "Claude Opus 5.5"
   },
   {
@@ -955,6 +973,12 @@
   {
    "name": "GPTeam",
    "slug": "portal-gpteamservices-com",
+   "rate": 0.679,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "Meinianda AI",
+   "slug": "meinianda-top",
    "rate": 0.679,
    "model": "Claude Opus 5.5"
   },
@@ -1799,6 +1823,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "Xiamiapi",
+   "slug": "xiamiapi-xyz",
+   "rate": 8.333,
+   "model": "Claude Sonnet 5.5"
+  },
+  {
    "name": "ooioo",
    "slug": "ooioo-work",
    "rate": 8.821,
@@ -2558,6 +2588,13 @@
      "rate": 0.3
     },
     {
+     "name": "Token云桥",
+     "slug": "0029-org",
+     "in": 1.2,
+     "out": 6.0,
+     "rate": 0.3
+    },
+    {
      "name": "boxying",
      "slug": "boxying",
      "in": 1.2,
@@ -2691,6 +2728,13 @@
      "rate": 0.4
     },
     {
+     "name": "哟词元",
+     "slug": "yostoken-top",
+     "in": 1.6,
+     "out": 8.0,
+     "rate": 0.4
+    },
+    {
      "name": "YCY API",
      "slug": "ycyapi-cn",
      "in": 1.6285,
@@ -2703,6 +2747,13 @@
      "in": 1.6285,
      "out": 8.1426,
      "rate": 0.407
+    },
+    {
+     "name": "星链 AI",
+     "slug": "aixlau-me",
+     "in": 1.68,
+     "out": 8.4,
+     "rate": 0.42
     },
     {
      "name": "4Router",
@@ -2854,6 +2905,13 @@
     {
      "name": "GPTeam",
      "slug": "portal-gpteamservices-com",
+     "in": 2.7142,
+     "out": 13.571,
+     "rate": 0.679
+    },
+    {
+     "name": "Meinianda AI",
+     "slug": "meinianda-top",
      "in": 2.7142,
      "out": 13.571,
      "rate": 0.679
@@ -3818,6 +3876,13 @@
      "rate": 9.16
     },
     {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 40.0,
+     "out": 200.0,
+     "rate": 10.0
+    },
+    {
      "name": "HeyRoute",
      "slug": "heyroute-ai",
      "in": 40.7129,
@@ -3907,7 +3972,7 @@
    "model_key": "claude-fable-5-2",
    "price_slug": "claude-fable-5-2",
    "label": "Claude Fable 5.2",
-   "median_rate": 1.125,
+   "median_rate": 1.15,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -4428,6 +4493,13 @@
     {
      "name": "WAWA ZZ API",
      "slug": "wawazz-xyz",
+     "in": 3.2,
+     "out": 16.0,
+     "rate": 0.4
+    },
+    {
+     "name": "哟词元",
+     "slug": "yostoken-top",
      "in": 3.2,
      "out": 16.0,
      "rate": 0.4
@@ -5239,6 +5311,13 @@
      "rate": 2.036
     },
     {
+     "name": "Meinianda AI",
+     "slug": "meinianda-top",
+     "in": 16.2852,
+     "out": 81.4258,
+     "rate": 2.036
+    },
+    {
      "name": "MoleAPI",
      "slug": "moleapi-com",
      "in": 16.2852,
@@ -5636,6 +5715,13 @@
      "in": 75.0,
      "out": 375.0,
      "rate": 9.375
+    },
+    {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 80.0,
+     "out": 400.0,
+     "rate": 10.0
     },
     {
      "name": "xinsuanai",
@@ -6363,11 +6449,25 @@
      "rate": 0.4
     },
     {
+     "name": "哟词元",
+     "slug": "yostoken-top",
+     "in": 0.8,
+     "out": 4.0,
+     "rate": 0.4
+    },
+    {
      "name": "YCY API",
      "slug": "ycyapi-cn",
      "in": 0.8143,
      "out": 4.0713,
      "rate": 0.407
+    },
+    {
+     "name": "星链 AI",
+     "slug": "aixlau-me",
+     "in": 0.84,
+     "out": 4.2,
+     "rate": 0.42
     },
     {
      "name": "4Router",
@@ -7058,6 +7158,13 @@
      "rate": 2.036
     },
     {
+     "name": "Meinianda AI",
+     "slug": "meinianda-top",
+     "in": 4.0713,
+     "out": 20.3564,
+     "rate": 2.036
+    },
+    {
      "name": "MoleAPI",
      "slug": "moleapi-com",
      "in": 4.0713,
@@ -7303,6 +7410,13 @@
      "rate": 8.28
     },
     {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 16.6666,
+     "out": 83.333,
+     "rate": 8.333
+    },
+    {
      "name": "ooioo",
      "slug": "ooioo-work",
      "in": 17.6422,
@@ -7385,7 +7499,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 1.1,
+   "median_rate": 1.117,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -8436,6 +8550,13 @@
      "rate": 8.3
     },
     {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 0.8333,
+     "out": 4.1666,
+     "rate": 8.333
+    },
+    {
      "name": "ooioo",
      "slug": "ooioo-work",
      "in": 0.8821,
@@ -9074,6 +9195,13 @@
     {
      "name": "WAWA ZZ API",
      "slug": "wawazz-xyz",
+     "in": 4.0,
+     "out": 20.0,
+     "rate": 0.4
+    },
+    {
+     "name": "哟词元",
+     "slug": "yostoken-top",
      "in": 4.0,
      "out": 20.0,
      "rate": 0.4
@@ -9870,6 +9998,13 @@
      "rate": 2.036
     },
     {
+     "name": "Meinianda AI",
+     "slug": "meinianda-top",
+     "in": 20.3564,
+     "out": 101.7822,
+     "rate": 2.036
+    },
+    {
      "name": "MoleAPI",
      "slug": "moleapi-com",
      "in": 20.3564,
@@ -10262,6 +10397,13 @@
      "rate": 9.375
     },
     {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 100.0,
+     "out": 500.0,
+     "rate": 10.0
+    },
+    {
      "name": "xinsuanai",
      "slug": "xinsuanai",
      "in": 100.0,
@@ -10599,6 +10741,13 @@
     {
      "name": "RightCode",
      "slug": "right-codes",
+     "in": 0.9,
+     "out": 4.5,
+     "rate": 0.3
+    },
+    {
+     "name": "Token云桥",
+     "slug": "0029-org",
      "in": 0.9,
      "out": 4.5,
      "rate": 0.3
@@ -11220,6 +11369,13 @@
      "rate": 8.143
     },
     {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 30.0,
+     "out": 150.0,
+     "rate": 10.0
+    },
+    {
      "name": "Sublyx",
      "slug": "sublyx",
      "in": 36.6416,
@@ -11513,6 +11669,13 @@
      "rate": 0.3
     },
     {
+     "name": "Token云桥",
+     "slug": "0029-org",
+     "in": 1.5,
+     "out": 7.5,
+     "rate": 0.3
+    },
+    {
      "name": "boxying",
      "slug": "boxying",
      "in": 1.5,
@@ -12085,6 +12248,13 @@
      "in": 40.7129,
      "out": 203.5644,
      "rate": 8.143
+    },
+    {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 50.0,
+     "out": 250.0,
+     "rate": 10.0
     },
     {
      "name": "Sublyx",
@@ -12366,6 +12536,13 @@
      "rate": 0.3
     },
     {
+     "name": "Token云桥",
+     "slug": "0029-org",
+     "in": 1.5,
+     "out": 7.5,
+     "rate": 0.3
+    },
+    {
      "name": "boxying",
      "slug": "boxying",
      "in": 1.5,
@@ -12940,6 +13117,13 @@
      "rate": 8.143
     },
     {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 50.0,
+     "out": 250.0,
+     "rate": 10.0
+    },
+    {
      "name": "Sublyx",
      "slug": "sublyx",
      "in": 61.0693,
@@ -12973,7 +13157,7 @@
    "model_key": "claude-fable-5",
    "price_slug": "claude-fable-5",
    "label": "Claude Fable 5",
-   "median_rate": 1.1,
+   "median_rate": 1.15,
    "own_page": true,
    "current": false,
    "official_in": 10.0,
@@ -13597,6 +13781,13 @@
      "rate": 8.4
     },
     {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 100.0,
+     "out": 500.0,
+     "rate": 10.0
+    },
+    {
      "name": "xinsuanai",
      "slug": "xinsuanai",
      "in": 100.0,
@@ -13623,7 +13814,7 @@
    "model_key": "claude-sonnet-5",
    "price_slug": "claude-sonnet-5",
    "label": "Claude Sonnet 5",
-   "median_rate": 0.7,
+   "median_rate": 0.746,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -14142,6 +14333,13 @@
      "rate": 8.143
     },
     {
+     "name": "Xiamiapi",
+     "slug": "xiamiapi-xyz",
+     "in": 20.0,
+     "out": 100.0,
+     "rate": 10.0
+    },
+    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 32.5703,
@@ -14160,6 +14358,31 @@
  ],
  "flagship": "Claude Opus 5.5",
  "ranking": [
+  {
+   "name": "UU API",
+   "slug": "uuapi-net",
+   "tier": "S",
+   "price": {
+    "in": 1.6,
+    "out": 8.0,
+    "rate": 0.4
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "进群赠送",
+   "invoice": "yes",
+   "invoice_note": null,
+   "refund": "退款3%手续费",
+   "bench": {
+    "model": "Claude Opus 5.5",
+    "billing": "对得上",
+    "billing_color": "good",
+    "cache": "缓存优秀",
+    "cache_color": "good",
+    "wait_s": 4.9
+   }
+  },
   {
    "name": "H API",
    "slug": "h-api",
@@ -14186,6 +14409,31 @@
    }
   },
   {
+   "name": "OpenOx",
+   "slug": "openox",
+   "tier": "S",
+   "price": {
+    "in": 1.16,
+    "out": 5.79,
+    "rate": 0.29
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "加客服领取",
+   "invoice": "yes",
+   "invoice_note": null,
+   "refund": "无手续费",
+   "bench": {
+    "model": "Claude Opus 5.5",
+    "billing": "完全对得上",
+    "billing_color": "good",
+    "cache": "缓存优秀",
+    "cache_color": "good",
+    "wait_s": 4.2
+   }
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "tier": "S",
@@ -14208,31 +14456,6 @@
     "cache": "缓存良好",
     "cache_color": "good",
     "wait_s": 6.1
-   }
-  },
-  {
-   "name": "UU API",
-   "slug": "uuapi-net",
-   "tier": "S",
-   "price": {
-    "in": 1.6,
-    "out": 8.0,
-    "rate": 0.4
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "进群赠送",
-   "invoice": "yes",
-   "invoice_note": null,
-   "refund": "退款3%手续费",
-   "bench": {
-    "model": "Claude Opus 5.5",
-    "billing": "对得上",
-    "billing_color": "good",
-    "cache": "缓存优秀",
-    "cache_color": "good",
-    "wait_s": 4.9
    }
   },
   {
@@ -14308,31 +14531,6 @@
     "cache": "缓存优秀",
     "cache_color": "good",
     "wait_s": 2.8
-   }
-  },
-  {
-   "name": "OpenOx",
-   "slug": "openox",
-   "tier": "S",
-   "price": {
-    "in": 1.16,
-    "out": 5.79,
-    "rate": 0.29
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "加客服领取",
-   "invoice": "yes",
-   "invoice_note": null,
-   "refund": "无手续费",
-   "bench": {
-    "model": "Claude Opus 5.5",
-    "billing": "完全对得上",
-    "billing_color": "good",
-    "cache": "缓存优秀",
-    "cache_color": "good",
-    "wait_s": 4.2
    }
   },
   {
@@ -14673,6 +14871,16 @@
  ],
  "bench": [
   {
+   "name": "UU API",
+   "slug": "uuapi-net",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 4.9
+  },
+  {
    "name": "H API",
    "slug": "h-api",
    "model": "Claude Opus 5.5",
@@ -14683,6 +14891,16 @@
    "wait_s": 4.9
   },
   {
+   "name": "OpenOx",
+   "slug": "openox",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 4.2
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "model": "Claude Opus 5.5",
@@ -14691,16 +14909,6 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 6.1
-  },
-  {
-   "name": "UU API",
-   "slug": "uuapi-net",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存优秀",
-   "billing": "对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 4.9
   },
   {
    "name": "APINebula",
@@ -14731,16 +14939,6 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 2.8
-  },
-  {
-   "name": "OpenOx",
-   "slug": "openox",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存优秀",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 4.2
   },
   {
    "name": "枢码AI",
@@ -14873,5 +15071,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }

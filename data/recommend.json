@@ -23,6 +23,17 @@
  ],
  "rows": [
   {
+   "name": "UU API",
+   "slug": "uuapi-net",
+   "rates": {
+    "claude": 0.4,
+    "openai": 0.16,
+    "grok": 0.4,
+    "deepseek": 0.325,
+    "gemini": 0.25
+   }
+  },
+  {
    "name": "H API",
    "slug": "h-api",
    "rates": {
@@ -34,23 +45,23 @@
    }
   },
   {
+   "name": "OpenOx",
+   "slug": "openox",
+   "rates": {
+    "claude": 0.29,
+    "openai": 0.12,
+    "grok": 0.1,
+    "deepseek": 0.329,
+    "gemini": 0.15
+   }
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "rates": {
     "openai": 0.021,
     "claude": 0.031,
     "grok": 0.14
-   }
-  },
-  {
-   "name": "UU API",
-   "slug": "uuapi-net",
-   "rates": {
-    "claude": 0.4,
-    "openai": 0.16,
-    "grok": 0.4,
-    "deepseek": 0.325,
-    "gemini": 0.25
    }
   },
   {
@@ -81,17 +92,6 @@
     "openai": 0.1,
     "gemini": 0.25,
     "grok": 0.4
-   }
-  },
-  {
-   "name": "OpenOx",
-   "slug": "openox",
-   "rates": {
-    "claude": 0.29,
-    "openai": 0.12,
-    "grok": 0.1,
-    "deepseek": 0.329,
-    "gemini": 0.15
    }
   },
   {
@@ -176,6 +176,13 @@
    "rates": {
     "openai": 0.09,
     "claude": 0.2
+   }
+  },
+  {
+   "name": "GoAI",
+   "slug": "goai-im",
+   "rates": {
+    "deepseek": 0.25
    }
   },
   {
@@ -306,17 +313,7 @@
     "gemini": 0.679,
     "deepseek": 0.921
    }
-  },
-  {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "rates": {
-    "openai": 0.12,
-    "claude": 0.18,
-    "deepseek": 0.525,
-    "grok": 0.75
-   }
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }
