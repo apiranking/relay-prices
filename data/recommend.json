@@ -139,7 +139,7 @@
    "name": "SubRouter",
    "slug": "subrouter-ai",
    "rates": {
-    "openai": 0.584
+    "openai": 0.573
    }
   },
   {
@@ -198,11 +198,11 @@
    "name": "RunAPI",
    "slug": "runapi-co",
    "rates": {
-    "claude": 0.792,
-    "openai": 0.4,
-    "gemini": 0.712,
-    "grok": 0.475,
-    "deepseek": 0.251
+    "claude": 0.778,
+    "openai": 0.393,
+    "gemini": 0.7,
+    "grok": 0.467,
+    "deepseek": 0.247
    }
   },
   {
@@ -246,10 +246,10 @@
    "name": "corealgos",
    "slug": "corealgos",
    "rates": {
-    "openai": 0.062,
-    "claude": 3.393,
-    "gemini": 2.036,
-    "deepseek": 0.037
+    "openai": 0.061,
+    "claude": 3.334,
+    "gemini": 2.0,
+    "deepseek": 0.036
    }
   },
   {
@@ -275,11 +275,11 @@
    "name": "OmniaKey",
    "slug": "omniakey",
    "rates": {
-    "claude": 1.9,
-    "openai": 0.611,
-    "gemini": 2.036,
-    "grok": 10.857,
-    "deepseek": 0.328
+    "claude": 1.867,
+    "openai": 0.6,
+    "gemini": 2.0,
+    "grok": 10.668,
+    "deepseek": 0.322
    }
   },
   {
@@ -307,13 +307,13 @@
    "name": "三头牛",
    "slug": "36niu-com",
    "rates": {
-    "claude": 0.679,
-    "openai": 1.357,
-    "grok": 1.357,
-    "gemini": 0.679,
-    "deepseek": 0.921
+    "claude": 0.667,
+    "openai": 1.334,
+    "grok": 1.334,
+    "gemini": 0.667,
+    "deepseek": 0.905
    }
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }

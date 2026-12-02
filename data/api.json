@@ -1,15 +1,20 @@
 {
- "site_count": 377,
+ "site_count": 416,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 317,
+   "count": 350,
    "rows": [
     {
      "name": "Prism API",
      "slug": "prismapi-site",
      "rate": 0.014
+    },
+    {
+     "name": "AI giá rẻ",
+     "slug": "llm-trnhieu-dev",
+     "rate": 0.019
     },
     {
      "name": "XINGYI API",
@@ -44,16 +49,11 @@
     {
      "name": "A6API",
      "slug": "a6api",
-     "rate": 0.048
+     "rate": 0.047
     },
     {
      "name": "TK API",
      "slug": "tkapi-cc-cd",
-     "rate": 0.05
-    },
-    {
-     "name": "ergouzi",
-     "slug": "ergouzi",
      "rate": 0.05
     }
    ]
@@ -61,12 +61,22 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 336,
+   "count": 371,
    "rows": [
     {
      "name": "Token云桥",
      "slug": "0029-org",
      "rate": 0.001
+    },
+    {
+     "name": "DWON API",
+     "slug": "api-ruan-dpdns-org",
+     "rate": 0.004
+    },
+    {
+     "name": "AI giá rẻ",
+     "slug": "llm-trnhieu-dev",
+     "rate": 0.008
     },
     {
      "name": "A6API",
@@ -102,28 +112,28 @@
      "name": "汪汪の中转站",
      "slug": "hyhawang-com",
      "rate": 0.014
-    },
-    {
-     "name": "CallAI中转",
-     "slug": "callai-one",
-     "rate": 0.016
-    },
-    {
-     "name": "SixthSense LLM",
-     "slug": "sixthsense-llm-com",
-     "rate": 0.016
     }
    ]
   },
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 218,
+   "count": 244,
    "rows": [
+    {
+     "name": "Krisphyn API",
+     "slug": "api-krisphyn-cc",
+     "rate": 0.037
+    },
     {
      "name": "OpenLux",
      "slug": "openlux-ai",
      "rate": 0.037
+    },
+    {
+     "name": "cloudroute",
+     "slug": "cloudroute-si",
+     "rate": 0.046
     },
     {
      "name": "不吃坤肉",
@@ -153,29 +163,19 @@
     {
      "name": "A6API",
      "slug": "a6api",
-     "rate": 0.081
+     "rate": 0.079
     },
     {
      "name": "luciferai",
      "slug": "luciferai-cc",
      "rate": 0.095
-    },
-    {
-     "name": "MM API",
-     "slug": "slomerex-xyz",
-     "rate": 0.1
-    },
-    {
-     "name": "PRY API",
-     "slug": "bearlab-ai",
-     "rate": 0.1
     }
    ]
   },
   {
    "key": "grok",
    "label": "Grok",
-   "count": 162,
+   "count": 185,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 150,
+   "count": 180,
    "rows": [
     {
      "name": "高效中转站",
@@ -245,6 +245,16 @@
      "rate": 0.006
     },
     {
+     "name": "狸念API",
+     "slug": "api-linianai-com",
+     "rate": 0.006
+    },
+    {
+     "name": "DWON API",
+     "slug": "api-ruan-dpdns-org",
+     "rate": 0.01
+    },
+    {
      "name": "Jasper",
      "slug": "yjs-im",
      "rate": 0.01
@@ -255,37 +265,27 @@
      "rate": 0.01
     },
     {
+     "name": "Krisphyn API",
+     "slug": "api-krisphyn-cc",
+     "rate": 0.015
+    },
+    {
      "name": "菜鸟AI",
      "slug": "buddybackend-cloud",
      "rate": 0.022
     },
     {
+     "name": "cloudroute",
+     "slug": "cloudroute-si",
+     "rate": 0.028
+    },
+    {
      "name": "云枢 API",
      "slug": "nextpro-top",
      "rate": 0.029
-    },
-    {
-     "name": "华龙算力",
-     "slug": "hualong-online",
-     "rate": 0.03
-    },
-    {
-     "name": "璃梦API",
-     "slug": "api-hakanaiktn-com",
-     "rate": 0.03
-    },
-    {
-     "name": "TinyGate",
-     "slug": "tinygate-top",
-     "rate": 0.034
-    },
-    {
-     "name": "corealgos",
-     "slug": "corealgos",
-     "rate": 0.037
     }
    ]
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }

@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 377,
+ "site_count": 416,
  "rows": [
   {
    "name": "12API",
@@ -49,11 +49,11 @@
    "name": "2Y API",
    "slug": "yyapis-com",
    "rates": {
-    "claude": 0.814,
-    "openai": 0.814,
-    "gemini": 2.036,
-    "grok": 1.696,
-    "deepseek": 1.357
+    "claude": 0.8,
+    "openai": 0.8,
+    "gemini": 2.0,
+    "grok": 1.667,
+    "deepseek": 1.334
    }
   },
   {
@@ -68,12 +68,23 @@
    }
   },
   {
+   "name": "9527CODE",
+   "slug": "9527-codes",
+   "rates": {
+    "claude": 2.334,
+    "openai": 0.533,
+    "gemini": 1.667,
+    "grok": 1.667,
+    "deepseek": 0.667
+   }
+  },
+  {
    "name": "A6API",
    "slug": "a6api",
    "rates": {
-    "claude": 0.048,
+    "claude": 0.047,
     "openai": 0.009,
-    "gemini": 0.081,
+    "gemini": 0.079,
     "grok": 0.004,
     "deepseek": 0.006
    }
@@ -82,33 +93,33 @@
    "name": "AIsa",
    "slug": "aisa-one",
    "rates": {
-    "claude": 6.785,
-    "openai": 1.357,
-    "gemini": 3.393,
-    "grok": 6.785,
-    "deepseek": 0.339
+    "claude": 6.668,
+    "openai": 1.334,
+    "gemini": 3.334,
+    "grok": 6.668,
+    "deepseek": 0.333
    }
   },
   {
    "name": "APIB",
    "slug": "apib-ai",
    "rates": {
-    "claude": 5.428,
-    "openai": 1.086,
-    "gemini": 2.714,
-    "grok": 5.428,
-    "deepseek": 0.387
+    "claude": 5.334,
+    "openai": 1.067,
+    "gemini": 2.667,
+    "grok": 5.334,
+    "deepseek": 0.381
    }
   },
   {
    "name": "APIYI",
    "slug": "apiyi-com",
    "rates": {
-    "claude": 3.393,
-    "openai": 0.679,
-    "gemini": 1.696,
-    "grok": 6.785,
-    "deepseek": 0.945
+    "claude": 3.334,
+    "openai": 0.667,
+    "gemini": 1.667,
+    "grok": 6.668,
+    "deepseek": 0.929
    }
   },
   {
@@ -145,6 +156,17 @@
    }
   },
   {
+   "name": "CDNAI",
+   "slug": "cdnai-org",
+   "rates": {
+    "claude": 0.706,
+    "openai": 0.235,
+    "gemini": 0.6,
+    "deepseek": 0.352,
+    "grok": 0.588
+   }
+  },
+  {
    "name": "Clodex",
    "slug": "clodex-xyz",
    "rates": {
@@ -159,44 +181,66 @@
    "name": "CodingRouter",
    "slug": "codingrouter",
    "rates": {
-    "openai": 0.271,
-    "gemini": 0.679,
-    "claude": 1.561,
-    "deepseek": 0.95,
-    "grok": 2.036
+    "openai": 0.267,
+    "gemini": 0.667,
+    "claude": 1.534,
+    "deepseek": 0.933,
+    "grok": 2.0
    }
   },
   {
    "name": "Cooper-API",
    "slug": "cooper-api-com",
    "rates": {
-    "claude": 1.018,
-    "openai": 0.679,
-    "gemini": 2.036,
-    "grok": 3.393,
-    "deepseek": 0.97
+    "claude": 1.0,
+    "openai": 0.667,
+    "gemini": 2.0,
+    "grok": 3.334,
+    "deepseek": 0.953
    }
   },
   {
    "name": "DragonAPI",
    "slug": "dragon3api-com",
    "rates": {
-    "claude": 0.679,
-    "openai": 0.489,
-    "gemini": 1.018,
-    "grok": 1.357,
-    "deepseek": 1.018
+    "claude": 0.667,
+    "openai": 0.48,
+    "gemini": 1.0,
+    "grok": 1.334,
+    "deepseek": 1.0
+   }
+  },
+  {
+   "name": "Flux",
+   "slug": "tryflux-net",
+   "rates": {
+    "openai": 0.06,
+    "claude": 0.25,
+    "grok": 0.05,
+    "deepseek": 0.2,
+    "gemini": 0.5
+   }
+  },
+  {
+   "name": "FlyRouter",
+   "slug": "flyrouter-ai",
+   "rates": {
+    "claude": 1.667,
+    "openai": 1.067,
+    "gemini": 2.0,
+    "grok": 1.067,
+    "deepseek": 0.245
    }
   },
   {
    "name": "Getezo中转",
    "slug": "getezo-com",
    "rates": {
-    "claude": 0.814,
-    "openai": 0.489,
-    "gemini": 1.357,
-    "grok": 1.221,
-    "deepseek": 1.018
+    "claude": 0.8,
+    "openai": 0.48,
+    "gemini": 1.334,
+    "grok": 1.2,
+    "deepseek": 1.0
    }
   },
   {
@@ -211,14 +255,25 @@
    }
   },
   {
+   "name": "Helstare",
+   "slug": "api-star-mc-top",
+   "rates": {
+    "grok": 0.267,
+    "claude": 0.467,
+    "gemini": 1.334,
+    "openai": 0.069,
+    "deepseek": 0.03
+   }
+  },
+  {
    "name": "HeyRoute",
    "slug": "heyroute-ai",
    "rates": {
-    "claude": 10.178,
-    "openai": 8.143,
-    "gemini": 6.785,
-    "grok": 6.785,
-    "deepseek": 20.356
+    "claude": 10.001,
+    "openai": 8.001,
+    "gemini": 6.668,
+    "grok": 6.668,
+    "deepseek": 20.003
    }
   },
   {
@@ -247,22 +302,33 @@
    "name": "Kie.ai",
    "slug": "kie-ai",
    "rates": {
-    "claude": 2.714,
-    "gemini": 1.018,
-    "grok": 2.714,
-    "openai": 0.407,
-    "deepseek": 0.407
+    "claude": 2.667,
+    "gemini": 1.0,
+    "grok": 2.667,
+    "openai": 0.4,
+    "deepseek": 0.4
    }
   },
   {
    "name": "KiosAPI",
    "slug": "kiosapi-com",
    "rates": {
-    "claude": 0.17,
-    "openai": 0.102,
-    "gemini": 0.407,
-    "grok": 0.271,
-    "deepseek": 0.149
+    "claude": 0.167,
+    "openai": 0.1,
+    "gemini": 0.4,
+    "grok": 0.267,
+    "deepseek": 0.147
+   }
+  },
+  {
+   "name": "Krisphyn API",
+   "slug": "api-krisphyn-cc",
+   "rates": {
+    "claude": 0.3,
+    "openai": 0.016,
+    "gemini": 0.037,
+    "grok": 0.075,
+    "deepseek": 0.015
    }
   },
   {
@@ -321,14 +387,25 @@
    }
   },
   {
+   "name": "MartLLM",
+   "slug": "martllm-com",
+   "rates": {
+    "openai": 0.392,
+    "gemini": 1.96,
+    "grok": 3.711,
+    "claude": 3.01,
+    "deepseek": 0.123
+   }
+  },
+  {
    "name": "Meinianda AI",
    "slug": "meinianda-top",
    "rates": {
-    "claude": 0.679,
-    "openai": 0.434,
-    "gemini": 0.95,
-    "grok": 1.018,
-    "deepseek": 0.453
+    "claude": 0.667,
+    "openai": 0.427,
+    "gemini": 0.933,
+    "grok": 1.0,
+    "deepseek": 0.445
    }
   },
   {
@@ -346,33 +423,33 @@
    "name": "MoleAPI",
    "slug": "moleapi-com",
    "rates": {
-    "claude": 2.036,
-    "openai": 0.543,
-    "gemini": 5.428,
-    "grok": 2.036,
-    "deepseek": 0.305
+    "claude": 2.0,
+    "openai": 0.533,
+    "gemini": 5.334,
+    "grok": 2.0,
+    "deepseek": 0.3
    }
   },
   {
    "name": "Moniker",
    "slug": "aimoniker-top",
    "rates": {
-    "claude": 1.018,
-    "openai": 0.434,
-    "gemini": 1.018,
-    "grok": 1.357,
-    "deepseek": 2.714
+    "claude": 1.0,
+    "openai": 0.427,
+    "gemini": 1.0,
+    "grok": 1.334,
+    "deepseek": 2.667
    }
   },
   {
    "name": "Moyuu",
    "slug": "moyuu-cc",
    "rates": {
-    "claude": 1.357,
-    "openai": 0.353,
-    "gemini": 0.611,
-    "grok": 1.018,
-    "deepseek": 0.051
+    "claude": 1.334,
+    "openai": 0.347,
+    "gemini": 0.6,
+    "grok": 1.0,
+    "deepseek": 0.05
    }
   },
   {
@@ -390,22 +467,22 @@
    "name": "OfoxAI",
    "slug": "ofox-io",
    "rates": {
-    "claude": 6.785,
-    "openai": 1.357,
-    "grok": 6.785,
-    "gemini": 3.393,
-    "deepseek": 1.018
+    "claude": 6.668,
+    "openai": 1.334,
+    "grok": 6.668,
+    "gemini": 3.334,
+    "deepseek": 1.0
    }
   },
   {
    "name": "OmniaKey",
    "slug": "omniakey",
    "rates": {
-    "claude": 1.9,
-    "openai": 0.611,
-    "gemini": 2.036,
-    "grok": 10.857,
-    "deepseek": 0.328
+    "claude": 1.867,
+    "openai": 0.6,
+    "gemini": 2.0,
+    "grok": 10.668,
+    "deepseek": 0.322
    }
   },
   {
@@ -428,6 +505,17 @@
     "grok": 0.1,
     "deepseek": 0.329,
     "gemini": 0.15
+   }
+  },
+  {
+   "name": "OtterAPI",
+   "slug": "otterapi-top",
+   "rates": {
+    "openai": 0.016,
+    "deepseek": 0.12,
+    "claude": 0.13,
+    "grok": 0.22,
+    "gemini": 0.35
    }
   },
   {
@@ -456,11 +544,11 @@
    "name": "RunAPI",
    "slug": "runapi-co",
    "rates": {
-    "claude": 0.792,
-    "openai": 0.4,
-    "gemini": 0.712,
-    "grok": 0.475,
-    "deepseek": 0.251
+    "claude": 0.778,
+    "openai": 0.393,
+    "gemini": 0.7,
+    "grok": 0.467,
+    "deepseek": 0.247
    }
   },
   {
@@ -486,14 +574,25 @@
    }
   },
   {
+   "name": "Telangpu API",
+   "slug": "telangpuapi-com",
+   "rates": {
+    "openai": 0.075,
+    "deepseek": 0.13,
+    "grok": 0.3,
+    "gemini": 0.5,
+    "claude": 0.52
+   }
+  },
+  {
    "name": "ToAPIs",
    "slug": "toapis-cn",
    "rates": {
-    "claude": 2.036,
-    "openai": 1.086,
-    "gemini": 1.357,
-    "grok": 1.357,
-    "deepseek": 0.679
+    "claude": 2.0,
+    "openai": 1.067,
+    "gemini": 1.334,
+    "grok": 1.334,
+    "deepseek": 0.667
    }
   },
   {
@@ -522,44 +621,44 @@
    "name": "UniAPI",
    "slug": "uniapi-ai",
    "rates": {
-    "claude": 3.393,
-    "openai": 0.679,
-    "gemini": 3.393,
-    "grok": 3.393,
-    "deepseek": 3.393
+    "claude": 3.334,
+    "openai": 0.667,
+    "gemini": 3.334,
+    "grok": 3.334,
+    "deepseek": 3.334
    }
   },
   {
    "name": "UnoRouter",
    "slug": "unorouter-com",
    "rates": {
-    "claude": 1.517,
-    "openai": 0.285,
-    "gemini": 0.509,
-    "grok": 0.081,
-    "deepseek": 0.166
+    "claude": 1.49,
+    "openai": 0.28,
+    "gemini": 0.5,
+    "grok": 0.08,
+    "deepseek": 0.163
    }
   },
   {
    "name": "V-API",
    "slug": "vveai-com",
    "rates": {
-    "deepseek": 1.696,
-    "gemini": 1.357,
-    "claude": 2.375,
-    "openai": 6.785,
-    "grok": 13.571
+    "deepseek": 1.667,
+    "gemini": 1.334,
+    "claude": 2.334,
+    "openai": 6.668,
+    "grok": 13.335
    }
   },
   {
    "name": "VBCode.io",
    "slug": "vbcode-io",
    "rates": {
-    "claude": 1.357,
-    "openai": 0.814,
-    "gemini": 178.119,
-    "grok": 1.357,
-    "deepseek": 0.339
+    "claude": 1.334,
+    "openai": 0.8,
+    "gemini": 175.026,
+    "grok": 1.334,
+    "deepseek": 0.333
    }
   },
   {
@@ -588,11 +687,11 @@
    "name": "Wokey",
    "slug": "wokey-ai",
    "rates": {
-    "claude": 1.018,
-    "openai": 0.373,
-    "gemini": 1.357,
-    "grok": 0.95,
-    "deepseek": 0.38
+    "claude": 1.0,
+    "openai": 0.367,
+    "gemini": 1.334,
+    "grok": 0.933,
+    "deepseek": 0.373
    }
   },
   {
@@ -621,11 +720,11 @@
    "name": "YCY API",
    "slug": "ycyapi-cn",
    "rates": {
-    "claude": 0.407,
-    "openai": 0.434,
-    "gemini": 1.018,
-    "grok": 1.527,
-    "deepseek": 0.509
+    "claude": 0.4,
+    "openai": 0.427,
+    "gemini": 1.0,
+    "grok": 1.5,
+    "deepseek": 0.5
    }
   },
   {
@@ -643,11 +742,11 @@
    "name": "ZZ OneAPI Console",
    "slug": "zzone-cc-cd",
    "rates": {
-    "claude": 0.875,
-    "openai": 0.7,
-    "gemini": 0.882,
-    "grok": 0.943,
-    "deepseek": 1.764
+    "claude": 0.86,
+    "openai": 0.688,
+    "gemini": 0.867,
+    "grok": 0.927,
+    "deepseek": 1.734
    }
   },
   {
@@ -665,11 +764,11 @@
    "name": "aicost API",
    "slug": "aicost-me",
    "rates": {
-    "claude": 0.746,
-    "openai": 0.339,
-    "gemini": 1.357,
-    "grok": 1.018,
-    "deepseek": 0.475
+    "claude": 0.733,
+    "openai": 0.333,
+    "gemini": 1.334,
+    "grok": 1.0,
+    "deepseek": 0.467
    }
   },
   {
@@ -681,6 +780,17 @@
     "grok": 0.18,
     "deepseek": 0.25,
     "gemini": 0.15
+   }
+  },
+  {
+   "name": "cloudroute",
+   "slug": "cloudroute-si",
+   "rates": {
+    "deepseek": 0.028,
+    "openai": 0.046,
+    "gemini": 0.046,
+    "grok": 0.102,
+    "claude": 0.312
    }
   },
   {
@@ -750,14 +860,25 @@
    }
   },
   {
+   "name": "yfcfm",
+   "slug": "yfcym-top",
+   "rates": {
+    "claude": 2.0,
+    "openai": 0.533,
+    "gemini": 6.668,
+    "grok": 0.667,
+    "deepseek": 0.667
+   }
+  },
+  {
    "name": "三头牛",
    "slug": "36niu-com",
    "rates": {
-    "claude": 0.679,
-    "openai": 1.357,
-    "grok": 1.357,
-    "gemini": 0.679,
-    "deepseek": 0.921
+    "claude": 0.667,
+    "openai": 1.334,
+    "grok": 1.334,
+    "gemini": 0.667,
+    "deepseek": 0.905
    }
   },
   {
@@ -775,11 +896,22 @@
    "name": "乾行AI",
    "slug": "qianxing-pro",
    "rates": {
-    "claude": 2.714,
-    "openai": 1.357,
-    "gemini": 1.018,
-    "grok": 1.696,
-    "deepseek": 2.714
+    "claude": 2.667,
+    "openai": 1.334,
+    "gemini": 1.0,
+    "grok": 1.667,
+    "deepseek": 2.667
+   }
+  },
+  {
+   "name": "二道贩子API",
+   "slug": "middleman-asia",
+   "rates": {
+    "deepseek": 0.2,
+    "openai": 0.187,
+    "claude": 0.4,
+    "grok": 1.2,
+    "gemini": 0.9
    }
   },
   {
@@ -808,11 +940,11 @@
    "name": "佛爷API",
    "slug": "988665-xyz",
    "rates": {
-    "claude": 0.814,
-    "openai": 0.434,
-    "gemini": 0.848,
-    "grok": 0.136,
-    "deepseek": 0.271
+    "claude": 0.8,
+    "openai": 0.427,
+    "gemini": 0.833,
+    "grok": 0.133,
+    "deepseek": 0.267
    }
   },
   {
@@ -830,22 +962,33 @@
    "name": "刀刀刀",
    "slug": "codexapis-com",
    "rates": {
-    "claude": 4.411,
-    "openai": 0.543,
-    "gemini": 4.75,
-    "grok": 1.018,
-    "deepseek": 1.333
+    "claude": 4.334,
+    "openai": 0.533,
+    "gemini": 4.667,
+    "grok": 1.0,
+    "deepseek": 1.31
+   }
+  },
+  {
+   "name": "即刻Router API",
+   "slug": "api-routellm-cn",
+   "rates": {
+    "claude": 0.5,
+    "gemini": 0.85,
+    "grok": 0.65,
+    "deepseek": 0.35,
+    "openai": 0.84
    }
   },
   {
    "name": "可乐AI",
    "slug": "code28-ccwu-cc",
    "rates": {
-    "claude": 2.036,
-    "openai": 0.869,
-    "gemini": 3.053,
-    "grok": 1.357,
-    "deepseek": 1.696
+    "claude": 2.0,
+    "openai": 0.853,
+    "gemini": 3.0,
+    "grok": 1.334,
+    "deepseek": 1.667
    }
   },
   {
@@ -885,11 +1028,11 @@
    "name": "星期天AI",
    "slug": "weekly-day-top",
    "rates": {
-    "claude": 1.018,
-    "openai": 0.407,
-    "gemini": 1.018,
-    "grok": 2.036,
-    "deepseek": 0.679
+    "claude": 1.0,
+    "openai": 0.4,
+    "gemini": 1.0,
+    "grok": 2.0,
+    "deepseek": 0.667
    }
   },
   {
@@ -926,6 +1069,17 @@
    }
   },
   {
+   "name": "狸念API",
+   "slug": "api-linianai-com",
+   "rates": {
+    "claude": 0.09,
+    "openai": 0.018,
+    "gemini": 0.211,
+    "grok": 0.126,
+    "deepseek": 0.006
+   }
+  },
+  {
    "name": "球球Token",
    "slug": "qiuqiutoken-com",
    "rates": {
@@ -937,6 +1091,28 @@
    }
   },
   {
+   "name": "起源Gateway",
+   "slug": "gateway-qiorigin-com",
+   "rates": {
+    "claude": 0.667,
+    "openai": 0.96,
+    "gemini": 3.0,
+    "grok": 1.334,
+    "deepseek": 0.667
+   }
+  },
+  {
+   "name": "超稳API",
+   "slug": "apiniuma-com",
+   "rates": {
+    "claude": 0.176,
+    "openai": 0.059,
+    "gemini": 0.15,
+    "grok": 0.147,
+    "deepseek": 0.088
+   }
+  },
+  {
    "name": "鑫旺Neko API",
    "slug": "790053500-com",
    "rates": {
@@ -945,6 +1121,17 @@
     "deepseek": 0.055,
     "claude": 0.08,
     "gemini": 0.15
+   }
+  },
+  {
+   "name": "飞速API",
+   "slug": "flyapi-pro",
+   "rates": {
+    "claude": 1.334,
+    "openai": 1.334,
+    "gemini": 0.667,
+    "grok": 0.667,
+    "deepseek": 0.05
    }
   },
   {
@@ -998,23 +1185,33 @@
    }
   },
   {
+   "name": "AgentGate",
+   "slug": "agentgate-cc",
+   "rates": {
+    "claude": 6.668,
+    "openai": 0.333,
+    "gemini": 1.667,
+    "deepseek": 0.978
+   }
+  },
+  {
    "name": "Api.Airforce",
    "slug": "api-airforce",
    "rates": {
-    "gemini": 7.464,
-    "deepseek": 0.754,
-    "claude": 7.464,
-    "openai": 1.493
+    "gemini": 7.334,
+    "deepseek": 0.741,
+    "claude": 7.334,
+    "openai": 1.467
    }
   },
   {
    "name": "AutoRouter",
    "slug": "autorouter-top",
    "rates": {
-    "claude": 2.375,
-    "openai": 0.339,
-    "gemini": 6.785,
-    "deepseek": 0.497
+    "claude": 2.334,
+    "openai": 0.333,
+    "gemini": 6.668,
+    "deepseek": 0.489
    }
   },
   {
@@ -1031,10 +1228,10 @@
    "name": "Blank API",
    "slug": "blankapi-com",
    "rates": {
-    "claude": 34.606,
-    "openai": 5.089,
-    "grok": 6.107,
-    "deepseek": 46.443
+    "claude": 34.005,
+    "openai": 5.001,
+    "grok": 6.001,
+    "deepseek": 45.636
    }
   },
   {
@@ -1081,20 +1278,30 @@
    "name": "Crazyrouter",
    "slug": "crazyrouter-com",
    "rates": {
-    "claude": 6.785,
-    "openai": 1.357,
-    "gemini": 3.393,
-    "deepseek": 1.01
+    "claude": 6.668,
+    "openai": 1.334,
+    "gemini": 3.334,
+    "deepseek": 0.993
    }
   },
   {
    "name": "DMXAPI Global",
    "slug": "dmxapi-com",
    "rates": {
-    "claude": 6.785,
-    "openai": 5.428,
-    "gemini": 3.393,
-    "deepseek": 0.679
+    "claude": 6.668,
+    "openai": 5.334,
+    "gemini": 3.334,
+    "deepseek": 0.667
+   }
+  },
+  {
+   "name": "DX API",
+   "slug": "api-dxlingxiapi-top",
+   "rates": {
+    "claude": 0.6,
+    "openai": 0.267,
+    "gemini": 1.834,
+    "deepseek": 2.334
    }
   },
   {
@@ -1151,10 +1358,10 @@
    "name": "For API",
    "slug": "foropencode-com",
    "rates": {
-    "claude": 6.446,
-    "openai": 0.353,
-    "grok": 1.018,
-    "deepseek": 0.199
+    "claude": 6.334,
+    "openai": 0.347,
+    "grok": 1.0,
+    "deepseek": 0.195
    }
   },
   {
@@ -1191,10 +1398,20 @@
    "name": "GPTeam",
    "slug": "portal-gpteamservices-com",
    "rates": {
-    "claude": 0.679,
-    "gemini": 1.357,
-    "openai": 0.407,
-    "grok": 0.679
+    "claude": 0.667,
+    "gemini": 1.334,
+    "openai": 0.4,
+    "grok": 0.667
+   }
+  },
+  {
+   "name": "GetVibeAPI",
+   "slug": "getvibeapi-com",
+   "rates": {
+    "gemini": 1.474,
+    "openai": 0.073,
+    "grok": 0.191,
+    "claude": 1.74
    }
   },
   {
@@ -1268,6 +1485,26 @@
    }
   },
   {
+   "name": "Lumda AI",
+   "slug": "lumdatech-com",
+   "rates": {
+    "claude": 1.4,
+    "openai": 0.28,
+    "grok": 1.4,
+    "deepseek": 0.25
+   }
+  },
+  {
+   "name": "MagicPic",
+   "slug": "llm-magicpic-art",
+   "rates": {
+    "openai": 0.06,
+    "grok": 0.27,
+    "deepseek": 0.15,
+    "claude": 3.0
+   }
+  },
+  {
    "name": "Nova AI",
    "slug": "novai-su",
    "rates": {
@@ -1281,10 +1518,10 @@
    "name": "OminiGate",
    "slug": "ominigate-ai",
    "rates": {
-    "claude": 6.785,
-    "openai": 1.357,
-    "grok": 5.428,
-    "gemini": 13.571
+    "claude": 6.668,
+    "openai": 1.334,
+    "grok": 5.334,
+    "gemini": 13.335
    }
   },
   {
@@ -1301,10 +1538,10 @@
    "name": "Passion8 API",
    "slug": "passion8-cc",
    "rates": {
-    "claude": 3.393,
-    "openai": 0.651,
-    "gemini": 4.071,
-    "grok": 2.036
+    "claude": 3.334,
+    "openai": 0.64,
+    "gemini": 4.001,
+    "grok": 2.0
    }
   },
   {
@@ -1321,20 +1558,20 @@
    "name": "Qiny API",
    "slug": "chatnewai-com",
    "rates": {
-    "claude": 5.768,
-    "openai": 1.696,
-    "gemini": 1.12,
-    "deepseek": 5.428
+    "claude": 5.668,
+    "openai": 1.667,
+    "gemini": 1.1,
+    "deepseek": 5.334
    }
   },
   {
    "name": "Rainbow Gate AI",
    "slug": "rainbowgate-top",
    "rates": {
-    "openai": 0.869,
-    "grok": 8.143,
-    "claude": 50.891,
-    "deepseek": 1.357
+    "openai": 0.853,
+    "grok": 8.001,
+    "claude": 50.007,
+    "deepseek": 1.334
    }
   },
   {
@@ -1378,13 +1615,23 @@
    }
   },
   {
+   "name": "TokenDuo",
+   "slug": "tokenduo-cc",
+   "rates": {
+    "openai": 0.3,
+    "claude": 0.251,
+    "gemini": 0.15,
+    "deepseek": 0.15
+   }
+  },
+  {
    "name": "TryAllAI",
    "slug": "api-tryallai-com",
    "rates": {
-    "claude": 4.071,
-    "openai": 0.814,
-    "gemini": 6.785,
-    "grok": 4.071
+    "claude": 4.001,
+    "openai": 0.8,
+    "gemini": 6.668,
+    "grok": 4.001
    }
   },
   {
@@ -1408,13 +1655,23 @@
    }
   },
   {
+   "name": "Vidr",
+   "slug": "vidr-si",
+   "rates": {
+    "claude": 0.3,
+    "openai": 0.1,
+    "gemini": 1.0,
+    "deepseek": 0.051
+   }
+  },
+  {
    "name": "XingWan Club",
    "slug": "xingwan-store",
    "rates": {
-    "claude": 2.036,
-    "openai": 1.696,
-    "grok": 1.357,
-    "deepseek": 67.855
+    "claude": 2.0,
+    "openai": 1.667,
+    "grok": 1.334,
+    "deepseek": 66.677
    }
   },
   {
@@ -1431,40 +1688,40 @@
    "name": "corealgos",
    "slug": "corealgos",
    "rates": {
-    "openai": 0.062,
-    "claude": 3.393,
-    "gemini": 2.036,
-    "deepseek": 0.037
+    "openai": 0.061,
+    "claude": 3.334,
+    "gemini": 2.0,
+    "deepseek": 0.036
    }
   },
   {
    "name": "hiapi",
    "slug": "hiapi-ai",
    "rates": {
-    "openai": 0.339,
-    "grok": 2.85,
-    "claude": 3.427,
-    "deepseek": 1.131
+    "openai": 0.333,
+    "grok": 2.8,
+    "claude": 3.367,
+    "deepseek": 1.111
    }
   },
   {
    "name": "ooioo",
    "slug": "ooioo-work",
    "rates": {
-    "claude": 8.821,
-    "openai": 0.339,
-    "grok": 1.357,
-    "deepseek": 1.742
+    "claude": 8.668,
+    "openai": 0.333,
+    "grok": 1.334,
+    "deepseek": 1.712
    }
   },
   {
    "name": "yier",
    "slug": "lukyface-com",
    "rates": {
-    "claude": 0.679,
-    "openai": 0.543,
-    "grok": 0.814,
-    "deepseek": 0.052
+    "claude": 0.667,
+    "openai": 0.533,
+    "grok": 0.8,
+    "deepseek": 0.051
    }
   },
   {
@@ -1518,6 +1775,16 @@
    }
   },
   {
+   "name": "星域AI",
+   "slug": "xywg-cn",
+   "rates": {
+    "claude": 0.3,
+    "openai": 0.15,
+    "gemini": 0.25,
+    "deepseek": 0.12
+   }
+  },
+  {
    "name": "星链 AI",
    "slug": "aixlau-me",
    "rates": {
@@ -1551,10 +1818,10 @@
    "name": "知界API",
    "slug": "zjapi-com",
    "rates": {
-    "openai": 10.857,
-    "gemini": 3.393,
-    "grok": 13.571,
-    "deepseek": 0.102
+    "openai": 10.668,
+    "gemini": 3.334,
+    "grok": 13.335,
+    "deepseek": 0.1
    }
   },
   {
@@ -1598,13 +1865,33 @@
    }
   },
   {
+   "name": "葫芦AI",
+   "slug": "hoolooai-com",
+   "rates": {
+    "openai": 0.02,
+    "claude": 0.06,
+    "grok": 0.12,
+    "gemini": 0.1
+   }
+  },
+  {
    "name": "迈威AI",
    "slug": "mxwell-ai",
    "rates": {
-    "claude": 0.814,
-    "openai": 1.493,
-    "grok": 2.036,
-    "deepseek": 2.375
+    "claude": 0.8,
+    "openai": 1.467,
+    "grok": 2.0,
+    "deepseek": 2.334
+   }
+  },
+  {
+   "name": "风乾API",
+   "slug": "api-200395-xyz",
+   "rates": {
+    "claude": 0.8,
+    "openai": 0.667,
+    "grok": 1.334,
+    "deepseek": 0.8
    }
   },
   {
@@ -1621,10 +1908,10 @@
    "name": "鱼鱼连线",
    "slug": "yylx-io",
    "rates": {
-    "openai": 0.136,
-    "grok": 0.679,
-    "claude": 1.357,
-    "gemini": 0.679
+    "openai": 0.133,
+    "grok": 0.667,
+    "claude": 1.334,
+    "gemini": 0.667
    }
   },
   {
@@ -1634,6 +1921,15 @@
     "claude": 0.06,
     "openai": 0.3,
     "gemini": 0.9
+   }
+  },
+  {
+   "name": "555",
+   "slug": "555aiapi-com",
+   "rates": {
+    "claude": 6.668,
+    "openai": 0.32,
+    "deepseek": 0.867
    }
   },
   {
@@ -1676,9 +1972,9 @@
    "name": "AiHao - AI智能体的加油站",
    "slug": "aihao-ai",
    "rates": {
-    "openai": 2.171,
-    "gemini": 3.393,
-    "deepseek": 4.071
+    "openai": 2.134,
+    "gemini": 3.334,
+    "deepseek": 4.001
    }
   },
   {
@@ -1739,9 +2035,9 @@
    "name": "CC中转",
    "slug": "yancc-cloud",
    "rates": {
-    "openai": 0.489,
-    "grok": 1.357,
-    "deepseek": 2.714
+    "openai": 0.48,
+    "grok": 1.334,
+    "deepseek": 2.667
    }
   },
   {
@@ -1766,9 +2062,9 @@
    "name": "ClaudeApi",
    "slug": "claudeapi-com",
    "rates": {
-    "openai": 4.411,
-    "claude": 5.428,
-    "gemini": 2.036
+    "openai": 4.334,
+    "claude": 5.334,
+    "gemini": 2.0
    }
   },
   {
@@ -1811,9 +2107,9 @@
    "name": "GetGoAPI",
    "slug": "getgoapi-com",
    "rates": {
-    "openai": 0.204,
-    "grok": 5.428,
-    "gemini": 2.714
+    "openai": 0.2,
+    "grok": 5.334,
+    "gemini": 2.667
    }
   },
   {
@@ -1829,18 +2125,18 @@
    "name": "HaoAI",
    "slug": "hao-ai",
    "rates": {
-    "claude": 2.036,
-    "openai": 0.407,
-    "grok": 1.018
+    "claude": 2.0,
+    "openai": 0.4,
+    "grok": 1.0
    }
   },
   {
    "name": "HoHoApi",
    "slug": "hohoapi",
    "rates": {
-    "claude": 3.087,
-    "openai": 4.411,
-    "gemini": 8.821
+    "claude": 3.034,
+    "openai": 4.334,
+    "gemini": 8.668
    }
   },
   {
@@ -1892,27 +2188,27 @@
    "name": "NassaAPI",
    "slug": "nassaapi-xyz",
    "rates": {
-    "openai": 10.178,
-    "claude": 9.16,
-    "deepseek": 13.571
+    "openai": 10.001,
+    "claude": 9.001,
+    "deepseek": 13.335
    }
   },
   {
    "name": "Neco Api",
    "slug": "api-sbbbbbbbbb-xyz",
    "rates": {
-    "claude": 16.285,
-    "openai": 6.785,
-    "grok": 8.482
+    "claude": 16.002,
+    "openai": 6.668,
+    "grok": 8.335
    }
   },
   {
    "name": "New API",
    "slug": "apinexus-dpdns-org",
    "rates": {
-    "claude": 814.258,
-    "openai": 64.462,
-    "deepseek": 90.473
+    "claude": 800.118,
+    "openai": 63.343,
+    "deepseek": 88.902
    }
   },
   {
@@ -1946,18 +2242,18 @@
    "name": "Poixe AI",
    "slug": "poixe-com",
    "rates": {
-    "claude": 3.393,
-    "openai": 3.393,
-    "gemini": 2.117
+    "claude": 3.334,
+    "openai": 3.334,
+    "gemini": 2.08
    }
   },
   {
    "name": "PoloAPI",
    "slug": "poloapi-com",
    "rates": {
-    "gemini": 6.785,
-    "deepseek": 9.047,
-    "openai": 13.571
+    "gemini": 6.668,
+    "deepseek": 8.89,
+    "openai": 13.335
    }
   },
   {
@@ -2018,18 +2314,18 @@
    "name": "SU8 Codes",
    "slug": "su8-codes",
    "rates": {
-    "openai": 0.505,
-    "claude": 1.515,
-    "deepseek": 0.727
+    "openai": 0.496,
+    "claude": 1.488,
+    "deepseek": 0.714
    }
   },
   {
    "name": "SillyDream",
    "slug": "sillydream-top",
    "rates": {
-    "claude": 162.852,
-    "openai": 54.284,
-    "gemini": 162.852
+    "claude": 160.024,
+    "openai": 53.341,
+    "gemini": 160.024
    }
   },
   {
@@ -2054,9 +2350,9 @@
    "name": "Sublyx",
    "slug": "sublyx",
    "rates": {
-    "claude": 8.143,
-    "openai": 1.696,
-    "grok": 15.267
+    "claude": 8.001,
+    "openai": 1.667,
+    "grok": 15.002
    }
   },
   {
@@ -2081,9 +2377,9 @@
    "name": "TimiCC",
    "slug": "timicc-com",
    "rates": {
-    "claude": 3.393,
-    "openai": 1.018,
-    "grok": 0.679
+    "claude": 3.334,
+    "openai": 1.0,
+    "grok": 0.667
    }
   },
   {
@@ -2189,9 +2485,9 @@
    "name": "ZEN-AI",
    "slug": "zen-ai-top",
    "rates": {
-    "claude": 12.214,
-    "gemini": 3.393,
-    "openai": 2.036
+    "claude": 12.002,
+    "gemini": 3.334,
+    "openai": 2.0
    }
   },
   {
@@ -2216,9 +2512,9 @@
    "name": "api.68886868.xyz",
    "slug": "api-68886868-xyz",
    "rates": {
-    "claude": 1.221,
-    "gemini": 2.646,
-    "openai": 0.543
+    "claude": 1.2,
+    "gemini": 2.6,
+    "openai": 0.533
    }
   },
   {
@@ -2261,9 +2557,9 @@
    "name": "lucen",
    "slug": "lucen-cc",
    "rates": {
-    "claude": 0.407,
-    "openai": 0.204,
-    "grok": 0.407
+    "claude": 0.4,
+    "openai": 0.2,
+    "grok": 0.4
    }
   },
   {
@@ -2282,6 +2578,15 @@
     "claude": 0.8,
     "openai": 0.5,
     "gemini": 2.5
+   }
+  },
+  {
+   "name": "ximo",
+   "slug": "ximo-mom",
+   "rates": {
+    "claude": 1.25,
+    "openai": 0.24,
+    "gemini": 1.0
    }
   },
   {
@@ -2327,6 +2632,15 @@
     "openai": 0.129,
     "claude": 0.5,
     "gemini": 0.65
+   }
+  },
+  {
+   "name": "光锥之外",
+   "slug": "api-beyondcone-top",
+   "rates": {
+    "openai": 0.15,
+    "grok": 0.15,
+    "claude": 0.36
    }
   },
   {
@@ -2423,9 +2737,9 @@
    "name": "睿库API",
    "slug": "rkapi-com",
    "rates": {
-    "openai": 10.857,
-    "grok": 13.571,
-    "gemini": 33.927
+    "openai": 10.668,
+    "grok": 13.335,
+    "gemini": 33.338
    }
   },
   {
@@ -2441,9 +2755,9 @@
    "name": "龙虾计划",
    "slug": "openclawplan-com",
    "rates": {
-    "openai": 4.071,
-    "gemini": 1.357,
-    "grok": 1.272
+    "openai": 4.001,
+    "gemini": 1.334,
+    "grok": 1.25
    }
   },
   {
@@ -2495,6 +2809,14 @@
    }
   },
   {
+   "name": "AI giá rẻ",
+   "slug": "llm-trnhieu-dev",
+   "rates": {
+    "claude": 0.019,
+    "openai": 0.008
+   }
+  },
+  {
    "name": "AIApify",
    "slug": "aiapify-com",
    "rates": {
@@ -2522,8 +2844,8 @@
    "name": "AIPM",
    "slug": "aipm9527-online",
    "rates": {
-    "claude": 0.373,
-    "openai": 0.353
+    "claude": 0.367,
+    "openai": 0.347
    }
   },
   {
@@ -2532,6 +2854,14 @@
    "rates": {
     "claude": 0.167,
     "openai": 0.25
+   }
+  },
+  {
+   "name": "AI百宝箱",
+   "slug": "ai-xingchikaquan-work",
+   "rates": {
+    "gemini": 0.1,
+    "claude": 0.75
    }
   },
   {
@@ -2575,11 +2905,19 @@
    }
   },
   {
+   "name": "DWON API",
+   "slug": "api-ruan-dpdns-org",
+   "rates": {
+    "openai": 0.004,
+    "deepseek": 0.01
+   }
+  },
+  {
    "name": "DeRouter",
    "slug": "derouter-ai",
    "rates": {
-    "openai": 0.774,
-    "claude": 1.561
+    "openai": 0.76,
+    "claude": 1.534
    }
   },
   {
@@ -2588,14 +2926,6 @@
    "rates": {
     "openai": 0.4,
     "claude": 0.6
-   }
-  },
-  {
-   "name": "Frontier Intelligence",
-   "slug": "api-frontier-intelligence-tech",
-   "rates": {
-    "claude": 5.5,
-    "openai": 0.5
    }
   },
   {
@@ -2706,8 +3036,8 @@
    "name": "OpenModel",
    "slug": "openmodel-ai",
    "rates": {
-    "claude": 2.714,
-    "deepseek": 0.407
+    "claude": 2.667,
+    "deepseek": 0.4
    }
   },
   {
@@ -2722,8 +3052,8 @@
    "name": "Pateway",
    "slug": "pateway",
    "rates": {
-    "claude": 0.679,
-    "openai": 0.339
+    "claude": 0.667,
+    "openai": 0.333
    }
   },
   {
@@ -2818,8 +3148,8 @@
    "name": "WorldBase.ai",
    "slug": "worldbase-ai",
    "rates": {
-    "claude": 1.018,
-    "openai": 0.679
+    "claude": 1.0,
+    "openai": 0.667
    }
   },
   {
@@ -2882,8 +3212,8 @@
    "name": "ai.bytonsec.com",
    "slug": "ai-bytonsec-com",
    "rates": {
-    "claude": 8.143,
-    "gemini": 8.482
+    "claude": 8.001,
+    "gemini": 8.335
    }
   },
   {
@@ -2906,8 +3236,8 @@
    "name": "api.code-relay.com",
    "slug": "api-code-relay-com",
    "rates": {
-    "claude": 6.785,
-    "openai": 6.785
+    "claude": 6.668,
+    "openai": 6.668
    }
   },
   {
@@ -2983,6 +3313,14 @@
    }
   },
   {
+   "name": "sub.yunhuai.sbs",
+   "slug": "sub-yunhuai-sbs",
+   "rates": {
+    "openai": 0.048,
+    "claude": 0.35
+   }
+  },
+  {
    "name": "synterolink",
    "slug": "synterolink",
    "rates": {
@@ -3018,8 +3356,8 @@
    "name": "哈基米 API",
    "slug": "lanxiu-cc",
    "rates": {
-    "gemini": 0.679,
-    "deepseek": 0.475
+    "gemini": 0.667,
+    "deepseek": 0.467
    }
   },
   {
@@ -3036,6 +3374,14 @@
    "rates": {
     "claude": 2.0,
     "openai": 0.35
+   }
+  },
+  {
+   "name": "小肥鱼",
+   "slug": "caillo-icu",
+   "rates": {
+    "openai": 0.467,
+    "deepseek": 0.067
    }
   },
   {
@@ -3066,8 +3412,8 @@
    "name": "烁",
    "slug": "h-e-top",
    "rates": {
-    "grok": 33.927,
-    "deepseek": 2.545
+    "grok": 33.338,
+    "deepseek": 2.5
    }
   },
   {
@@ -3129,7 +3475,7 @@
    "name": "996444",
    "slug": "api-996444-cn",
    "rates": {
-    "gemini": 7.464
+    "gemini": 7.334
    }
   },
   {
@@ -3150,42 +3496,49 @@
    "name": "CCLL.xyz",
    "slug": "ccll-xyz",
    "rates": {
-    "openai": 20.356
+    "openai": 20.003
    }
   },
   {
    "name": "CaMeL AI",
    "slug": "camel-hub-com",
    "rates": {
-    "deepseek": 6.785
+    "deepseek": 6.668
+   }
+  },
+  {
+   "name": "CatRouter",
+   "slug": "catrouter-io",
+   "rates": {
+    "claude": 0.18
    }
   },
   {
    "name": "CherryIN",
    "slug": "cherryin-ai",
    "rates": {
-    "gemini": 3.393
+    "gemini": 3.334
    }
   },
   {
    "name": "CherryIN",
    "slug": "cherryin-net",
    "rates": {
-    "gemini": 3.393
+    "gemini": 3.334
    }
   },
   {
    "name": "ClaudeFoy",
    "slug": "claudefoy-com",
    "rates": {
-    "claude": 6.107
+    "claude": 6.001
    }
   },
   {
    "name": "Code Go",
    "slug": "codegoai-com",
    "rates": {
-    "openai": 1.9
+    "openai": 1.867
    }
   },
   {
@@ -3199,14 +3552,14 @@
    "name": "DGB 公益站",
    "slug": "dgbmc-top",
    "rates": {
-    "grok": 0.543
+    "grok": 0.533
    }
   },
   {
    "name": "DIT.ai",
    "slug": "dit-ai",
    "rates": {
-    "gemini": 2.714
+    "gemini": 2.667
    }
   },
   {
@@ -3220,7 +3573,7 @@
    "name": "GPTProto",
    "slug": "gptproto-com",
    "rates": {
-    "deepseek": 0.814
+    "deepseek": 0.8
    }
   },
   {
@@ -3228,6 +3581,13 @@
    "slug": "goai-im",
    "rates": {
     "deepseek": 0.25
+   }
+  },
+  {
+   "name": "HaryAI",
+   "slug": "haryai-com",
+   "rates": {
+    "deepseek": 0.44
    }
   },
   {
@@ -3255,14 +3615,21 @@
    "name": "MaynorAPI",
    "slug": "apipro-maynor1024-live",
    "rates": {
-    "gemini": 10.178
+    "gemini": 10.001
+   }
+  },
+  {
+   "name": "NToken",
+   "slug": "ntoken-dev",
+   "rates": {
+    "openai": 6.668
    }
   },
   {
    "name": "New API",
    "slug": "meow61-my",
    "rates": {
-    "claude": 226.499
+    "claude": 222.566
    }
   },
   {
@@ -3283,7 +3650,7 @@
    "name": "OrcaRouter",
    "slug": "orcarouter-ai",
    "rates": {
-    "gemini": 3.393
+    "gemini": 3.334
    }
   },
   {
@@ -3311,7 +3678,7 @@
    "name": "SubRouter",
    "slug": "subrouter-ai",
    "rates": {
-    "openai": 0.584
+    "openai": 0.573
    }
   },
   {
@@ -3325,7 +3692,7 @@
    "name": "Vilao AI",
    "slug": "vilao-ai",
    "rates": {
-    "claude": 0.356
+    "claude": 0.35
    }
   },
   {
@@ -3346,7 +3713,7 @@
    "name": "api.meai.cloud",
    "slug": "api-meai-cloud",
    "rates": {
-    "claude": 8.143
+    "claude": 8.001
    }
   },
   {
@@ -3367,7 +3734,7 @@
    "name": "flatkey",
    "slug": "flatkey-ai",
    "rates": {
-    "claude": 5.428
+    "claude": 5.334
    }
   },
   {
@@ -3381,14 +3748,14 @@
    "name": "xeduapi",
    "slug": "xeduapi-com",
    "rates": {
-    "openai": 0.679
+    "openai": 0.667
    }
   },
   {
    "name": "yume API",
    "slug": "yumeapi-cn",
    "rates": {
-    "openai": 6.514
+    "openai": 6.401
    }
   },
   {
@@ -3406,6 +3773,13 @@
    }
   },
   {
+   "name": "幻龙科技API",
+   "slug": "huanlong-dpdns-org",
+   "rates": {
+    "openai": 1.0
+   }
+  },
+  {
    "name": "悠米AI中转",
    "slug": "umapis-com",
    "rates": {
@@ -3416,7 +3790,14 @@
    "name": "星空API",
    "slug": "inxk-com",
    "rates": {
-    "deepseek": 0.199
+    "deepseek": 0.195
+   }
+  },
+  {
+   "name": "智联天下",
+   "slug": "token-weiyuntl-com",
+   "rates": {
+    "deepseek": 1.0
    }
   },
   {
@@ -3430,7 +3811,7 @@
    "name": "浮生云算",
    "slug": "fushengyunsuan-cn",
    "rates": {
-    "openai": 0.679
+    "openai": 0.667
    }
   },
   {
@@ -3611,5 +3992,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }
