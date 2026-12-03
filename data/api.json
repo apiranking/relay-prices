@@ -1,10 +1,10 @@
 {
- "site_count": 416,
+ "site_count": 440,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 350,
+   "count": 368,
    "rows": [
     {
      "name": "Prism API",
@@ -20,6 +20,16 @@
      "name": "XINGYI API",
      "slug": "xingyi888-com",
      "rate": 0.024
+    },
+    {
+     "name": "KiosAPI",
+     "slug": "kiosapi-com",
+     "rate": 0.025
+    },
+    {
+     "name": "BudgetAI",
+     "slug": "budgetai",
+     "rate": 0.03
     },
     {
      "name": "Kun-Api",
@@ -45,28 +55,23 @@
      "name": "旺旺中转站",
      "slug": "api-bbww-top",
      "rate": 0.042
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "rate": 0.047
-    },
-    {
-     "name": "TK API",
-     "slug": "tkapi-cc-cd",
-     "rate": 0.05
     }
    ]
   },
   {
    "key": "openai",
    "label": "GPT",
-   "count": 371,
+   "count": 391,
    "rows": [
     {
      "name": "Token云桥",
      "slug": "0029-org",
      "rate": 0.001
+    },
+    {
+     "name": "BudgetAI",
+     "slug": "budgetai",
+     "rate": 0.003
     },
     {
      "name": "DWON API",
@@ -76,6 +81,11 @@
     {
      "name": "AI giá rẻ",
      "slug": "llm-trnhieu-dev",
+     "rate": 0.008
+    },
+    {
+     "name": "LAYSO",
+     "slug": "laysoai-com",
      "rate": 0.008
     },
     {
@@ -102,24 +112,19 @@
      "name": "皮卡丘token商店",
      "slug": "pikaqiu-shop",
      "rate": 0.012
-    },
-    {
-     "name": "PRY API",
-     "slug": "bearlab-ai",
-     "rate": 0.014
-    },
-    {
-     "name": "汪汪の中转站",
-     "slug": "hyhawang-com",
-     "rate": 0.014
     }
    ]
   },
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 244,
+   "count": 259,
    "rows": [
+    {
+     "name": "BudgetAI",
+     "slug": "budgetai",
+     "rate": 0.03
+    },
     {
      "name": "Krisphyn API",
      "slug": "api-krisphyn-cc",
@@ -146,6 +151,11 @@
      "rate": 0.055
     },
     {
+     "name": "KiosAPI",
+     "slug": "kiosapi-com",
+     "rate": 0.06
+    },
+    {
      "name": "100 Hub",
      "slug": "aiboys-xyz",
      "rate": 0.075
@@ -159,23 +169,13 @@
      "name": "哈基米biu",
      "slug": "o10-top",
      "rate": 0.075
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "rate": 0.079
-    },
-    {
-     "name": "luciferai",
-     "slug": "luciferai-cc",
-     "rate": 0.095
     }
    ]
   },
   {
    "key": "grok",
    "label": "Grok",
-   "count": 185,
+   "count": 198,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -223,8 +223,8 @@
      "rate": 0.04
     },
     {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
+     "name": "KiosAPI",
+     "slug": "kiosapi-com",
      "rate": 0.04
     }
    ]
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 180,
+   "count": 201,
    "rows": [
     {
      "name": "高效中转站",
@@ -250,6 +250,21 @@
      "rate": 0.006
     },
     {
+     "name": "Moyuu",
+     "slug": "moyuu-cc",
+     "rate": 0.007
+    },
+    {
+     "name": "飞速API",
+     "slug": "flyapi-pro",
+     "rate": 0.007
+    },
+    {
+     "name": "yier",
+     "slug": "lukyface-com",
+     "rate": 0.008
+    },
+    {
      "name": "DWON API",
      "slug": "api-ruan-dpdns-org",
      "rate": 0.01
@@ -260,32 +275,17 @@
      "rate": 0.01
     },
     {
-     "name": "UNIKEY",
-     "slug": "getunikey-ai",
+     "name": "MZLynk",
+     "slug": "mzlynk-top",
      "rate": 0.01
     },
     {
-     "name": "Krisphyn API",
-     "slug": "api-krisphyn-cc",
-     "rate": 0.015
-    },
-    {
-     "name": "菜鸟AI",
-     "slug": "buddybackend-cloud",
-     "rate": 0.022
-    },
-    {
-     "name": "cloudroute",
-     "slug": "cloudroute-si",
-     "rate": 0.028
-    },
-    {
-     "name": "云枢 API",
-     "slug": "nextpro-top",
-     "rate": 0.029
+     "name": "UNIKEY",
+     "slug": "getunikey-ai",
+     "rate": 0.01
     }
    ]
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
