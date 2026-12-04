@@ -1,10 +1,10 @@
 {
- "site_count": 440,
+ "site_count": 439,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 368,
+   "count": 369,
    "rows": [
     {
      "name": "Prism API",
@@ -12,9 +12,29 @@
      "rate": 0.014
     },
     {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "rate": 0.015
+    },
+    {
      "name": "AI giá rẻ",
      "slug": "llm-trnhieu-dev",
      "rate": 0.019
+    },
+    {
+     "name": "Kedaya AI 中转站",
+     "slug": "kedaya-ai",
+     "rate": 0.02
+    },
+    {
+     "name": "ergouzi",
+     "slug": "ergouzi",
+     "rate": 0.02
+    },
+    {
+     "name": "YunServer API",
+     "slug": "api-yunserver-cn",
+     "rate": 0.022
     },
     {
      "name": "XINGYI API",
@@ -35,34 +55,19 @@
      "name": "Kun-Api",
      "slug": "kunkun666-com",
      "rate": 0.03
-    },
-    {
-     "name": "BMCCA",
-     "slug": "cca-maya-today",
-     "rate": 0.031
-    },
-    {
-     "name": "枢码AI",
-     "slug": "hubcodex-fun",
-     "rate": 0.031
-    },
-    {
-     "name": "YeToken",
-     "slug": "yetoken-vip",
-     "rate": 0.04
-    },
-    {
-     "name": "旺旺中转站",
-     "slug": "api-bbww-top",
-     "rate": 0.042
     }
    ]
   },
   {
    "key": "openai",
    "label": "GPT",
-   "count": 391,
+   "count": 392,
    "rows": [
+    {
+     "name": "嘀嘀嘀 AI",
+     "slug": "dddai-dev",
+     "rate": 0.0
+    },
     {
      "name": "Token云桥",
      "slug": "0029-org",
@@ -74,9 +79,29 @@
      "rate": 0.003
     },
     {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "rate": 0.003
+    },
+    {
      "name": "DWON API",
      "slug": "api-ruan-dpdns-org",
      "rate": 0.004
+    },
+    {
+     "name": "寒鹤的小破站",
+     "slug": "hanhegufei-online",
+     "rate": 0.005
+    },
+    {
+     "name": "Tokeness",
+     "slug": "tokeness-ai",
+     "rate": 0.006
+    },
+    {
+     "name": "YunServer API",
+     "slug": "api-yunserver-cn",
+     "rate": 0.007
     },
     {
      "name": "AI giá rẻ",
@@ -87,38 +112,13 @@
      "name": "LAYSO",
      "slug": "laysoai-com",
      "rate": 0.008
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "rate": 0.009
-    },
-    {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "rate": 0.009
-    },
-    {
-     "name": "apikl.ai",
-     "slug": "apikl-ai",
-     "rate": 0.01
-    },
-    {
-     "name": "OpenLux",
-     "slug": "openlux-ai",
-     "rate": 0.012
-    },
-    {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
-     "rate": 0.012
     }
    ]
   },
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 259,
+   "count": 263,
    "rows": [
     {
      "name": "BudgetAI",
@@ -134,6 +134,11 @@
      "name": "OpenLux",
      "slug": "openlux-ai",
      "rate": 0.037
+    },
+    {
+     "name": "ergouzi",
+     "slug": "ergouzi",
+     "rate": 0.045
     },
     {
      "name": "cloudroute",
@@ -161,32 +166,17 @@
      "rate": 0.075
     },
     {
-     "name": "Kedaya AI 中转站",
-     "slug": "kedaya-ai",
-     "rate": 0.075
-    },
-    {
-     "name": "哈基米biu",
-     "slug": "o10-top",
-     "rate": 0.075
+     "name": "YunServer API",
+     "slug": "api-yunserver-cn",
+     "rate": 0.088
     }
    ]
   },
   {
    "key": "grok",
    "label": "Grok",
-   "count": 198,
+   "count": 200,
    "rows": [
-    {
-     "name": "嘀嘀嘀 AI",
-     "slug": "dddai-dev",
-     "rate": 0.001
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "rate": 0.004
-    },
     {
      "name": "Code-Plan（内部站点）",
      "slug": "o-ai-me",
@@ -208,6 +198,11 @@
      "rate": 0.02
     },
     {
+     "name": "ergouzi",
+     "slug": "ergouzi",
+     "rate": 0.026
+    },
+    {
      "name": "SixthSense LLM",
      "slug": "sixthsense-llm-com",
      "rate": 0.027
@@ -226,13 +221,18 @@
      "name": "KiosAPI",
      "slug": "kiosapi-com",
      "rate": 0.04
+    },
+    {
+     "name": "TokenSOS",
+     "slug": "tokensos-net",
+     "rate": 0.04
     }
    ]
   },
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 201,
+   "count": 205,
    "rows": [
     {
      "name": "高效中转站",
@@ -240,14 +240,24 @@
      "rate": 0.001
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "rate": 0.006
+     "name": "Kedaya AI 中转站",
+     "slug": "kedaya-ai",
+     "rate": 0.002
+    },
+    {
+     "name": "UNIKEY",
+     "slug": "getunikey-ai",
+     "rate": 0.004
     },
     {
      "name": "狸念API",
      "slug": "api-linianai-com",
      "rate": 0.006
+    },
+    {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "rate": 0.007
     },
     {
      "name": "Moyuu",
@@ -273,19 +283,9 @@
      "name": "Jasper",
      "slug": "yjs-im",
      "rate": 0.01
-    },
-    {
-     "name": "MZLynk",
-     "slug": "mzlynk-top",
-     "rate": 0.01
-    },
-    {
-     "name": "UNIKEY",
-     "slug": "getunikey-ai",
-     "rate": 0.01
     }
    ]
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }

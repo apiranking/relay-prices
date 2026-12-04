@@ -1,21 +1,9 @@
 {
  "vendor": "Grok",
- "site_count": 198,
- "min_rate": 0.001,
+ "site_count": 200,
+ "min_rate": 0.01,
  "median_rate": 0.25,
  "sites": [
-  {
-   "name": "嘀嘀嘀 AI",
-   "slug": "dddai-dev",
-   "rate": 0.001,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "rate": 0.004,
-   "model": "Grok 4.7"
-  },
   {
    "name": "Code-Plan（内部站点）",
    "slug": "o-ai-me",
@@ -38,6 +26,12 @@
    "name": "PRY API",
    "slug": "bearlab-ai",
    "rate": 0.02,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "ergouzi",
+   "slug": "ergouzi",
+   "rate": 0.026,
    "model": "Grok 4.7"
   },
   {
@@ -127,6 +121,12 @@
   {
    "name": "Krisphyn API",
    "slug": "api-krisphyn-cc",
+   "rate": 0.075,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "Tokeness",
+   "slug": "tokeness-ai",
    "rate": 0.075,
    "model": "Grok 4.7"
   },
@@ -223,7 +223,7 @@
   {
    "name": "VideoCaptioner API",
    "slug": "videocaptioner-cn",
-   "rate": 0.11,
+   "rate": 0.118,
    "model": "Grok 4.7"
   },
   {
@@ -299,12 +299,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "Meinianda AI",
-   "slug": "meinianda-top",
-   "rate": 0.15,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "Moyuu",
    "slug": "moyuu-cc",
    "rate": 0.15,
@@ -313,6 +307,12 @@
   {
    "name": "NikoAPI",
    "slug": "nikoapi-xyz",
+   "rate": 0.15,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "Traxnode",
+   "slug": "traxnode-com",
    "rate": 0.15,
    "model": "Grok 4.7"
   },
@@ -433,6 +433,12 @@
   {
    "name": "MM API",
    "slug": "slomerex-xyz",
+   "rate": 0.2,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "Meinianda AI",
+   "slug": "meinianda-top",
    "rate": 0.2,
    "model": "Grok 4.7"
   },
@@ -659,6 +665,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "嘀嘀嘀 AI",
+   "slug": "dddai-dev",
+   "rate": 0.3,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "芒果ai",
    "slug": "ai-mggoo-com",
    "rate": 0.3,
@@ -668,12 +680,6 @@
    "name": "迈威AI",
    "slug": "mxwell-ai",
    "rate": 0.3,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "88API-Token聚合平台",
-   "slug": "88api-ai",
-   "rate": 0.35,
    "model": "Grok 4.7"
   },
   {
@@ -995,6 +1001,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "88API-Token聚合平台",
+   "slug": "88api-ai",
+   "rate": 1.4,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "Lumda AI",
    "slug": "lumdatech-com",
    "rate": 1.4,
@@ -1142,7 +1154,7 @@
    "name": "Neco Api",
    "slug": "api-sbbbbbbbbb-xyz",
    "rate": 8.335,
-   "model": "Grok 4.7"
+   "model": "Grok 4.5"
   },
   {
    "name": "OmniaKey",
@@ -1206,20 +1218,6 @@
    "official_cache_read": null,
    "rows": [
     {
-     "name": "嘀嘀嘀 AI",
-     "slug": "dddai-dev",
-     "in": 0.002,
-     "out": 0.006,
-     "rate": 0.001
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.008,
-     "out": 0.024,
-     "rate": 0.004
-    },
-    {
      "name": "Code-Plan（内部站点）",
      "slug": "o-ai-me",
      "in": 0.02,
@@ -1246,6 +1244,13 @@
      "in": 0.04,
      "out": 0.12,
      "rate": 0.02
+    },
+    {
+     "name": "ergouzi",
+     "slug": "ergouzi",
+     "in": 0.052,
+     "out": 0.156,
+     "rate": 0.026
     },
     {
      "name": "SixthSense LLM",
@@ -1353,6 +1358,13 @@
      "rate": 0.075
     },
     {
+     "name": "Tokeness",
+     "slug": "tokeness-ai",
+     "in": 0.15,
+     "out": 0.45,
+     "rate": 0.075
+    },
+    {
      "name": "UnoRouter",
      "slug": "unorouter-com",
      "in": 0.16,
@@ -1453,9 +1465,9 @@
     {
      "name": "VideoCaptioner API",
      "slug": "videocaptioner-cn",
-     "in": 0.2206,
-     "out": 0.6618,
-     "rate": 0.11
+     "in": 0.2353,
+     "out": 0.7059,
+     "rate": 0.118
     },
     {
      "name": "YM2API 0号机",
@@ -1542,13 +1554,6 @@
      "rate": 0.15
     },
     {
-     "name": "Meinianda AI",
-     "slug": "meinianda-top",
-     "in": 0.3,
-     "out": 0.9,
-     "rate": 0.15
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.3,
@@ -1558,6 +1563,13 @@
     {
      "name": "NikoAPI",
      "slug": "nikoapi-xyz",
+     "in": 0.3,
+     "out": 0.9,
+     "rate": 0.15
+    },
+    {
+     "name": "Traxnode",
+     "slug": "traxnode-com",
      "in": 0.3,
      "out": 0.9,
      "rate": 0.15
@@ -1705,6 +1717,13 @@
     {
      "name": "MM API",
      "slug": "slomerex-xyz",
+     "in": 0.4,
+     "out": 1.2,
+     "rate": 0.2
+    },
+    {
+     "name": "Meinianda AI",
+     "slug": "meinianda-top",
      "in": 0.4,
      "out": 1.2,
      "rate": 0.2
@@ -1969,6 +1988,13 @@
      "rate": 0.3
     },
     {
+     "name": "嘀嘀嘀 AI",
+     "slug": "dddai-dev",
+     "in": 0.6,
+     "out": 1.8,
+     "rate": 0.3
+    },
+    {
      "name": "芒果ai",
      "slug": "ai-mggoo-com",
      "in": 0.6,
@@ -1981,13 +2007,6 @@
      "in": 0.6,
      "out": 1.8,
      "rate": 0.3
-    },
-    {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 0.7,
-     "out": 2.1,
-     "rate": 0.35
     },
     {
      "name": "Drag API",
@@ -2361,6 +2380,13 @@
      "rate": 1.334
     },
     {
+     "name": "88API-Token聚合平台",
+     "slug": "88api-ai",
+     "in": 2.8,
+     "out": 8.4,
+     "rate": 1.4
+    },
+    {
      "name": "Lumda AI",
      "slug": "lumdatech-com",
      "in": 2.8,
@@ -2529,13 +2555,6 @@
      "rate": 8.28
     },
     {
-     "name": "Neco Api",
-     "slug": "api-sbbbbbbbbb-xyz",
-     "in": 16.6691,
-     "out": 40.0059,
-     "rate": 8.335
-    },
-    {
      "name": "OmniaKey",
      "slug": "omniakey",
      "in": 21.3365,
@@ -2578,6 +2597,13 @@
      "rate": 18.375
     },
     {
+     "name": "Neco Api",
+     "slug": "api-sbbbbbbbbb-xyz",
+     "in": 66.6765,
+     "out": 200.0295,
+     "rate": 33.338
+    },
+    {
      "name": "烁",
      "slug": "h-e-top",
      "in": 66.6765,
@@ -2604,13 +2630,6 @@
    "official_out": 6.0,
    "official_cache_read": null,
    "rows": [
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.008,
-     "out": 0.024,
-     "rate": 0.004
-    },
     {
      "name": "PRY API",
      "slug": "bearlab-ai",
@@ -2946,20 +2965,13 @@
    "model_key": "grok-4.6",
    "price_slug": "grok-4-6",
    "label": "Grok 4.6",
-   "median_rate": 0.4,
+   "median_rate": 0.433,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
    "official_out": 6.0,
    "official_cache_read": null,
    "rows": [
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.008,
-     "out": 0.024,
-     "rate": 0.004
-    },
     {
      "name": "PRY API",
      "slug": "bearlab-ai",
@@ -3576,16 +3588,6 @@
    }
   },
   {
-   "name": "A6API",
-   "slug": "a6api",
-   "tier": "B",
-   "price": {
-    "in": 0.01,
-    "out": 0.02,
-    "rate": 0.004
-   }
-  },
-  {
    "name": "API VibeCoding",
    "slug": "apiclaude-cc",
    "tier": "B",
@@ -3696,5 +3698,5 @@
    }
   }
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
