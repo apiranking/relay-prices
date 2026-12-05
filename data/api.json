@@ -1,10 +1,10 @@
 {
- "site_count": 439,
+ "site_count": 441,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 369,
+   "count": 370,
    "rows": [
     {
      "name": "Prism API",
@@ -61,7 +61,7 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 392,
+   "count": 394,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -118,7 +118,7 @@
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 263,
+   "count": 264,
    "rows": [
     {
      "name": "BudgetAI",
@@ -166,17 +166,22 @@
      "rate": 0.075
     },
     {
-     "name": "YunServer API",
-     "slug": "api-yunserver-cn",
-     "rate": 0.088
+     "name": "A6API",
+     "slug": "a6api",
+     "rate": 0.079
     }
    ]
   },
   {
    "key": "grok",
    "label": "Grok",
-   "count": 200,
+   "count": 201,
    "rows": [
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "rate": 0.004
+    },
     {
      "name": "Code-Plan（内部站点）",
      "slug": "o-ai-me",
@@ -221,18 +226,13 @@
      "name": "KiosAPI",
      "slug": "kiosapi-com",
      "rate": 0.04
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
-     "rate": 0.04
     }
    ]
   },
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 205,
+   "count": 206,
    "rows": [
     {
      "name": "高效中转站",
@@ -248,6 +248,11 @@
      "name": "UNIKEY",
      "slug": "getunikey-ai",
      "rate": 0.004
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "rate": 0.006
     },
     {
      "name": "狸念API",
@@ -278,14 +283,9 @@
      "name": "DWON API",
      "slug": "api-ruan-dpdns-org",
      "rate": 0.01
-    },
-    {
-     "name": "Jasper",
-     "slug": "yjs-im",
-     "rate": 0.01
     }
    ]
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

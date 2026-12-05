@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 261,
+ "site_count": 262,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -56,6 +56,12 @@
    "name": "100 Hub",
    "slug": "aiboys-xyz",
    "rate": 0.075,
+   "model": "Gemini 4 Neon"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.079,
    "model": "Gemini 4 Neon"
   },
   {
@@ -1603,6 +1609,13 @@
      "in": 0.225,
      "out": 1.125,
      "rate": 0.075
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.238,
+     "out": 1.1902,
+     "rate": 0.079
     },
     {
      "name": "Moyuu",
@@ -3403,6 +3416,13 @@
      "rate": 0.111
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.272,
+     "out": 1.3602,
+     "rate": 0.136
+    },
+    {
      "name": "poloai",
      "slug": "poloai",
      "in": 0.274,
@@ -4853,6 +4873,13 @@
      "rate": 0.111
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.272,
+     "out": 1.3602,
+     "rate": 0.136
+    },
+    {
      "name": "poloai",
      "slug": "poloai",
      "in": 0.274,
@@ -6258,7 +6285,7 @@
    "model_key": "gemini-3.1-pro-preview",
    "price_slug": "gemini-3-1-pro",
    "label": "Gemini 3.1 Pro",
-   "median_rate": 0.75,
+   "median_rate": 0.725,
    "own_page": true,
    "current": true,
    "official_in": 2.0,
@@ -6292,6 +6319,13 @@
      "in": 0.2222,
      "out": 1.3333,
      "rate": 0.111
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.272,
+     "out": 1.6322,
+     "rate": 0.136
     },
     {
      "name": "poloai",
@@ -7525,6 +7559,13 @@
      "rate": 0.075
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.1194,
+     "out": 0.5954,
+     "rate": 0.079
+    },
+    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.135,
@@ -8649,6 +8690,13 @@
      "in": 0.1125,
      "out": 0.5625,
      "rate": 0.075
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.1194,
+     "out": 0.5954,
+     "rate": 0.079
     },
     {
      "name": "YunServer API",
@@ -9777,6 +9825,13 @@
    "official_cache_read": null,
    "rows": [
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.1194,
+     "out": 0.7141,
+     "rate": 0.079
+    },
+    {
      "name": "CodingRouter",
      "slug": "codingrouter",
      "in": 0.15,
@@ -10237,13 +10292,20 @@
    "model_key": "gemini-3.7-flash",
    "price_slug": "gemini-3-7-flash",
    "label": "Gemini 3.7 Flash",
-   "median_rate": 0.45,
+   "median_rate": 0.4,
    "own_page": false,
    "current": false,
    "official_in": 1.5,
    "official_out": 7.5,
    "official_cache_read": null,
    "rows": [
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.1192,
+     "out": 0.5961,
+     "rate": 0.079
+    },
     {
      "name": "CodingRouter",
      "slug": "codingrouter",
@@ -10668,6 +10730,16 @@
    }
   },
   {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.24,
+    "out": 1.19,
+    "rate": 0.079
+   }
+  },
+  {
    "name": "Z-API",
    "slug": "api-zicc-cc",
    "tier": "B",
@@ -10808,5 +10880,5 @@
    }
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

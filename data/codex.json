@@ -1,8 +1,8 @@
 {
  "vendor": "Codex",
- "site_count": 334,
+ "site_count": 335,
  "min_rate": 0.005,
- "median_rate": 0.241,
+ "median_rate": 0.233,
  "sites": [
   {
    "name": "DWON API",
@@ -15,6 +15,12 @@
    "slug": "api-yunserver-cn",
    "rate": 0.007,
    "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.009,
+   "model": "GPT-6.2 Astra"
   },
   {
    "name": "ergouzi",
@@ -2118,6 +2124,13 @@
      "in": 0.06,
      "out": 0.3,
      "rate": 0.03
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.064,
+     "out": 0.32,
+     "rate": 0.032
     },
     {
      "name": "OpenLux",
@@ -4329,6 +4342,13 @@
      "in": 0.06,
      "out": 0.3,
      "rate": 0.007
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0747,
+     "out": 0.3734,
+     "rate": 0.009
     },
     {
      "name": "ergouzi",
@@ -6850,6 +6870,16 @@
    }
   },
   {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.06,
+    "out": 0.32,
+    "rate": 0.032
+   }
+  },
+  {
    "name": "Ofapp API",
    "slug": "api-ofapp-cn",
    "tier": "B",
@@ -6930,5 +6960,5 @@
    }
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

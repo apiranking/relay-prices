@@ -1,9 +1,15 @@
 {
  "vendor": "Grok",
- "site_count": 200,
- "min_rate": 0.01,
+ "site_count": 201,
+ "min_rate": 0.004,
  "median_rate": 0.25,
  "sites": [
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.004,
+   "model": "Grok 4.7"
+  },
   {
    "name": "Code-Plan（内部站点）",
    "slug": "o-ai-me",
@@ -1217,6 +1223,13 @@
    "official_out": 6.0,
    "official_cache_read": null,
    "rows": [
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.008,
+     "out": 0.024,
+     "rate": 0.004
+    },
     {
      "name": "Code-Plan（内部站点）",
      "slug": "o-ai-me",
@@ -2631,6 +2644,13 @@
    "official_cache_read": null,
    "rows": [
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.008,
+     "out": 0.024,
+     "rate": 0.004
+    },
+    {
      "name": "PRY API",
      "slug": "bearlab-ai",
      "in": 0.04,
@@ -2965,13 +2985,20 @@
    "model_key": "grok-4.6",
    "price_slug": "grok-4-6",
    "label": "Grok 4.6",
-   "median_rate": 0.433,
+   "median_rate": 0.4,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
    "official_out": 6.0,
    "official_cache_read": null,
    "rows": [
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.008,
+     "out": 0.024,
+     "rate": 0.004
+    },
     {
      "name": "PRY API",
      "slug": "bearlab-ai",
@@ -3588,6 +3615,16 @@
    }
   },
   {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.01,
+    "out": 0.02,
+    "rate": 0.004
+   }
+  },
+  {
    "name": "API VibeCoding",
    "slug": "apiclaude-cc",
    "tier": "B",
@@ -3698,5 +3735,5 @@
    }
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

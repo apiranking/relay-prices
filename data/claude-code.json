@@ -1,6 +1,6 @@
 {
  "vendor": "Claude Code",
- "site_count": 345,
+ "site_count": 346,
  "min_rate": 0.015,
  "median_rate": 0.467,
  "sites": [
@@ -80,6 +80,12 @@
    "name": "AI 搬运工",
    "slug": "aimover-cc",
    "rate": 0.053,
+   "model": "Claude Sonnet 5.5"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.056,
    "model": "Claude Sonnet 5.5"
   },
   {
@@ -2233,6 +2239,13 @@
      "in": 0.25,
      "out": 1.25,
      "rate": 0.062
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.2616,
+     "out": 1.3082,
+     "rate": 0.065
     },
     {
      "name": "Meinianda AI",
@@ -4615,6 +4628,13 @@
      "rate": 0.053
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.112,
+     "out": 0.5601,
+     "rate": 0.056
+    },
+    {
      "name": "Jasper",
      "slug": "yjs-im",
      "in": 0.12,
@@ -6750,6 +6770,16 @@
    "wait_s": 6.3
   },
   {
+   "name": "皮卡丘token商店",
+   "slug": "pikaqiu-shop",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 3.5
+  },
+  {
    "name": "ByteCat",
    "slug": "bytecatcode-org",
    "model": "Claude Opus 5.5",
@@ -7213,6 +7243,16 @@
    }
   },
   {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.26,
+    "out": 1.31,
+    "rate": 0.065
+   }
+  },
+  {
    "name": "Z-API",
    "slug": "api-zicc-cc",
    "tier": "B",
@@ -7303,5 +7343,5 @@
    }
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

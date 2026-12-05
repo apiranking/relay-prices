@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 439,
+ "site_count": 441,
  "rows": [
   {
    "name": "12API",
@@ -76,6 +76,17 @@
     "gemini": 0.25,
     "grok": 0.25,
     "deepseek": 0.1
+   }
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rates": {
+    "claude": 0.047,
+    "openai": 0.009,
+    "gemini": 0.079,
+    "grok": 0.004,
+    "deepseek": 0.006
    }
   },
   {
@@ -4017,6 +4028,13 @@
    }
   },
   {
+   "name": "幻龙科技API",
+   "slug": "huanlong-dpdns-org",
+   "rates": {
+    "openai": 1.0
+   }
+  },
+  {
    "name": "悠米AI中转",
    "slug": "umapis-com",
    "rates": {
@@ -4229,5 +4247,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

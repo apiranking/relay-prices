@@ -1,6 +1,6 @@
 {
  "vendor": "GPT",
- "site_count": 389,
+ "site_count": 391,
  "min_rate": 0.0,
  "median_rate": 0.134,
  "sites": [
@@ -63,6 +63,12 @@
    "slug": "laysoai-com",
    "rate": 0.008,
    "model": "GPT-6 Luna"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.009,
+   "model": "GPT-6.2 Astra"
   },
   {
    "name": "XINGYI API",
@@ -2051,6 +2057,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "幻龙科技API",
+   "slug": "huanlong-dpdns-org",
+   "rate": 1.0,
+   "model": "GPT-5.6 Terra"
+  },
+  {
    "name": "通API",
    "slug": "tongapi-com",
    "rate": 1.0,
@@ -2448,6 +2460,13 @@
      "in": 0.06,
      "out": 0.3,
      "rate": 0.03
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.064,
+     "out": 0.32,
+     "rate": 0.032
     },
     {
      "name": "OpenLux",
@@ -4659,6 +4678,13 @@
      "in": 0.06,
      "out": 0.3,
      "rate": 0.007
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0747,
+     "out": 0.3734,
+     "rate": 0.009
     },
     {
      "name": "ergouzi",
@@ -7062,6 +7088,13 @@
      "rate": 0.044
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.024,
+     "out": 0.12,
+     "rate": 0.048
+    },
+    {
      "name": "AIHub",
      "slug": "aihub-dog",
      "in": 0.025,
@@ -8426,6 +8459,13 @@
      "rate": 0.03
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.16,
+     "out": 0.9601,
+     "rate": 0.032
+    },
+    {
      "name": "合聚API",
      "slug": "hejuapi-com",
      "in": 0.2,
@@ -9046,6 +9086,13 @@
      "in": 0.05,
      "out": 0.3,
      "rate": 0.02
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0559,
+     "out": 0.3357,
+     "rate": 0.023
     },
     {
      "name": "Code-Plan（内部站点）",
@@ -10903,6 +10950,13 @@
      "rate": 1.0
     },
     {
+     "name": "幻龙科技API",
+     "slug": "huanlong-dpdns-org",
+     "in": 2.5,
+     "out": 15.0,
+     "rate": 1.0
+    },
+    {
      "name": "ToAPIs",
      "slug": "toapis-cn",
      "in": 2.6671,
@@ -11250,6 +11304,13 @@
      "in": 0.0714,
      "out": 0.4284,
      "rate": 0.014
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0799,
+     "out": 0.4796,
+     "rate": 0.016
     },
     {
      "name": "SixthSense LLM",
@@ -12778,6 +12839,13 @@
      "rate": 1.0
     },
     {
+     "name": "幻龙科技API",
+     "slug": "huanlong-dpdns-org",
+     "in": 5.0,
+     "out": 30.0,
+     "rate": 1.0
+    },
+    {
      "name": "星期天AI",
      "slug": "weekly-day-top",
      "in": 5.0007,
@@ -13174,6 +13242,13 @@
      "in": 0.06,
      "out": 0.3,
      "rate": 0.03
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.064,
+     "out": 0.32,
+     "rate": 0.032
     },
     {
      "name": "OpenLux",
@@ -15004,6 +15079,13 @@
    "official_cache_read": null,
    "rows": [
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.096,
+     "out": 0.4801,
+     "rate": 0.009
+    },
+    {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
      "in": 0.15,
@@ -16739,6 +16821,13 @@
      "rate": 0.03
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.064,
+     "out": 0.32,
+     "rate": 0.032
+    },
+    {
      "name": "合聚API",
      "slug": "hejuapi-com",
      "in": 0.08,
@@ -17290,7 +17379,7 @@
    "model_key": "gpt-5.6-luna",
    "price_slug": "gpt-5-6-luna",
    "label": "GPT-5.6 Luna",
-   "median_rate": 0.275,
+   "median_rate": 0.25,
    "own_page": false,
    "current": false,
    "official_in": 1.0,
@@ -17373,6 +17462,13 @@
      "in": 0.04,
      "out": 0.24,
      "rate": 0.04
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.048,
+     "out": 0.288,
+     "rate": 0.048
     },
     {
      "name": "黑黑",
@@ -18185,6 +18281,16 @@
    }
   },
   {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.06,
+    "out": 0.32,
+    "rate": 0.032
+   }
+  },
+  {
    "name": "Ofapp API",
    "slug": "api-ofapp-cn",
    "tier": "B",
@@ -18265,5 +18371,5 @@
    }
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

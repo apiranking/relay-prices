@@ -1,6 +1,6 @@
 {
  "vendor": "Claude",
- "site_count": 367,
+ "site_count": 368,
  "min_rate": 0.014,
  "median_rate": 0.45,
  "sites": [
@@ -87,6 +87,12 @@
    "slug": "api-bbww-top",
    "rate": 0.042,
    "model": "Claude Sonnet 4.6"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.047,
+   "model": "Claude Haiku 5.5"
   },
   {
    "name": "TK API",
@@ -2365,6 +2371,13 @@
      "in": 0.25,
      "out": 1.25,
      "rate": 0.062
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.2616,
+     "out": 1.3082,
+     "rate": 0.065
     },
     {
      "name": "Meinianda AI",
@@ -4754,6 +4767,13 @@
      "rate": 0.062
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.5761,
+     "out": 2.8804,
+     "rate": 0.072
+    },
+    {
      "name": "gods",
      "slug": "meisgold-top",
      "in": 0.64,
@@ -6910,6 +6930,13 @@
      "rate": 0.053
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.112,
+     "out": 0.5601,
+     "rate": 0.056
+    },
+    {
      "name": "Jasper",
      "slug": "yjs-im",
      "in": 0.12,
@@ -8896,7 +8923,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 0.817,
+   "median_rate": 0.8,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -8916,6 +8943,13 @@
      "in": 0.0038,
      "out": 0.0192,
      "rate": 0.038
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0047,
+     "out": 0.024,
+     "rate": 0.047
     },
     {
      "name": "KiosAPI",
@@ -10511,6 +10545,13 @@
      "in": 0.625,
      "out": 3.125,
      "rate": 0.062
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.7201,
+     "out": 3.6005,
+     "rate": 0.072
     },
     {
      "name": "gods",
@@ -12255,6 +12296,13 @@
      "rate": 0.05
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.168,
+     "out": 0.8401,
+     "rate": 0.056
+    },
+    {
      "name": "537 AI",
      "slug": "537-ai-net",
      "in": 0.18,
@@ -13143,6 +13191,13 @@
      "rate": 0.05
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.3267,
+     "out": 1.6336,
+     "rate": 0.065
+    },
+    {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
      "in": 0.4,
@@ -13989,6 +14044,13 @@
      "rate": 0.05
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.3267,
+     "out": 1.6336,
+     "rate": 0.065
+    },
+    {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
      "in": 0.4,
@@ -14813,7 +14875,7 @@
    "model_key": "claude-fable-5",
    "price_slug": "claude-fable-5",
    "label": "Claude Fable 5",
-   "median_rate": 1.08,
+   "median_rate": 1.04,
    "own_page": true,
    "current": false,
    "official_in": 10.0,
@@ -14826,6 +14888,13 @@
      "in": 0.5,
      "out": 2.5,
      "rate": 0.05
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.7201,
+     "out": 3.6005,
+     "rate": 0.072
     },
     {
      "name": "SixthSense LLM",
@@ -15456,6 +15525,13 @@
    "official_out": 10.0,
    "official_cache_read": null,
    "rows": [
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.112,
+     "out": 0.5601,
+     "rate": 0.056
+    },
     {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
@@ -16383,6 +16459,16 @@
    }
   },
   {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.26,
+    "out": 1.31,
+    "rate": 0.065
+   }
+  },
+  {
    "name": "Z-API",
    "slug": "api-zicc-cc",
    "tier": "B",
@@ -16625,6 +16711,16 @@
    "wait_s": 6.3
   },
   {
+   "name": "皮卡丘token商店",
+   "slug": "pikaqiu-shop",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 3.5
+  },
+  {
    "name": "ByteCat",
    "slug": "bytecatcode-org",
    "model": "Claude Opus 5.5",
@@ -16675,5 +16771,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
