@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 441,
+ "site_count": 442,
  "rows": [
   {
    "name": "12API",
@@ -2690,6 +2690,15 @@
    }
   },
   {
+   "name": "Yourapi",
+   "slug": "yourapi-cn",
+   "rates": {
+    "claude": 0.6,
+    "openai": 0.175,
+    "gemini": 0.4
+   }
+  },
+  {
    "name": "YunServer API",
    "slug": "api-yunserver-cn",
    "rates": {
@@ -3380,6 +3389,14 @@
    }
   },
   {
+   "name": "Undying",
+   "slug": "vip-undyingapi-com",
+   "rates": {
+    "claude": 6.668,
+    "gemini": 13.335
+   }
+  },
+  {
    "name": "V-API",
    "slug": "v-api-de5-net",
    "rates": {
@@ -4028,13 +4045,6 @@
    }
   },
   {
-   "name": "幻龙科技API",
-   "slug": "huanlong-dpdns-org",
-   "rates": {
-    "openai": 1.0
-   }
-  },
-  {
    "name": "悠米AI中转",
    "slug": "umapis-com",
    "rates": {
@@ -4247,5 +4257,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }

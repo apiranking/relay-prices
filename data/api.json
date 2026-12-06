@@ -1,10 +1,10 @@
 {
- "site_count": 441,
+ "site_count": 442,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 370,
+   "count": 372,
    "rows": [
     {
      "name": "Prism API",
@@ -118,7 +118,7 @@
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 264,
+   "count": 266,
    "rows": [
     {
      "name": "BudgetAI",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }

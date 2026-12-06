@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 368,
+ "site_count": 370,
  "min_rate": 0.014,
- "median_rate": 0.45,
+ "median_rate": 0.456,
  "sites": [
   {
    "name": "Prism API",
@@ -1283,6 +1283,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "Yourapi",
+   "slug": "yourapi-cn",
+   "rate": 0.6,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "LMU AI · 灵眸",
    "slug": "api-lmuai-com",
    "rate": 0.639,
@@ -2085,6 +2091,12 @@
    "slug": "ominigate-ai",
    "rate": 6.668,
    "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "Undying",
+   "slug": "vip-undyingapi-com",
+   "rate": 6.668,
+   "model": "Claude Sonnet 4.6"
   },
   {
    "name": "api.code-relay.com",
@@ -3566,6 +3578,13 @@
     {
      "name": "TryAllAI",
      "slug": "api-tryallai-com",
+     "in": 2.4,
+     "out": 12.0,
+     "rate": 0.6
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
      "in": 2.4,
      "out": 12.0,
      "rate": 0.6
@@ -5533,6 +5552,13 @@
     {
      "name": "TryAllAI",
      "slug": "api-tryallai-com",
+     "in": 4.8,
+     "out": 24.0,
+     "rate": 0.6
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
      "in": 4.8,
      "out": 24.0,
      "rate": 0.6
@@ -7965,6 +7991,13 @@
      "rate": 0.6
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 1.2,
+     "out": 6.0,
+     "rate": 0.6
+    },
+    {
      "name": "卡皮巴拉API",
      "slug": "kapibala-asia",
      "in": 1.2,
@@ -9563,6 +9596,13 @@
     {
      "name": "4Router",
      "slug": "4router-net",
+     "in": 0.06,
+     "out": 0.3,
+     "rate": 0.6
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
      "in": 0.06,
      "out": 0.3,
      "rate": 0.6
@@ -11177,6 +11217,13 @@
      "rate": 0.6
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 6.0,
+     "out": 30.0,
+     "rate": 0.6
+    },
+    {
      "name": "deepkey",
      "slug": "deepkey-top",
      "in": 6.0,
@@ -12681,6 +12728,13 @@
      "rate": 0.6
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 1.8,
+     "out": 9.0,
+     "rate": 0.6
+    },
+    {
      "name": "卡皮巴拉API",
      "slug": "kapibala-asia",
      "in": 1.8,
@@ -13099,6 +13153,13 @@
      "in": 16.0024,
      "out": 80.0118,
      "rate": 5.334
+    },
+    {
+     "name": "Undying",
+     "slug": "vip-undyingapi-com",
+     "in": 20.0029,
+     "out": 100.0148,
+     "rate": 6.668
     },
     {
      "name": "api.code-relay.com",
@@ -13564,6 +13625,13 @@
     {
      "name": "TryAllAI",
      "slug": "api-tryallai-com",
+     "in": 3.0,
+     "out": 15.0,
+     "rate": 0.6
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
      "in": 3.0,
      "out": 15.0,
      "rate": 0.6
@@ -14429,6 +14497,13 @@
      "rate": 0.6
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 3.0,
+     "out": 15.0,
+     "rate": 0.6
+    },
+    {
      "name": "菜菜中转站",
      "slug": "rapi-asia",
      "in": 3.0,
@@ -14875,7 +14950,7 @@
    "model_key": "claude-fable-5",
    "price_slug": "claude-fable-5",
    "label": "Claude Fable 5",
-   "median_rate": 1.04,
+   "median_rate": 1.0,
    "own_page": true,
    "current": false,
    "official_in": 10.0,
@@ -15074,6 +15149,13 @@
     {
      "name": "TryAllAI",
      "slug": "api-tryallai-com",
+     "in": 6.0,
+     "out": 30.0,
+     "rate": 0.6
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
      "in": 6.0,
      "out": 30.0,
      "rate": 0.6
@@ -15846,6 +15928,13 @@
      "in": 1.6,
      "out": 8.0,
      "rate": 0.8
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 1.8,
+     "out": 1.8,
+     "rate": 0.9
     },
     {
      "name": "LMU AI · 灵眸",
@@ -16771,5 +16860,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }

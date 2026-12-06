@@ -1,6 +1,6 @@
 {
  "vendor": "Claude Code",
- "site_count": 346,
+ "site_count": 347,
  "min_rate": 0.015,
  "median_rate": 0.467,
  "sites": [
@@ -1189,6 +1189,12 @@
   {
    "name": "TryAllAI",
    "slug": "api-tryallai-com",
+   "rate": 0.6,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "Yourapi",
+   "slug": "yourapi-cn",
    "rate": 0.6,
    "model": "Claude Opus 5.5"
   },
@@ -3439,6 +3445,13 @@
      "rate": 0.6
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 2.4,
+     "out": 12.0,
+     "rate": 0.6
+    },
+    {
      "name": "菜菜中转站",
      "slug": "rapi-asia",
      "in": 2.4,
@@ -5663,6 +5676,13 @@
      "rate": 0.6
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 1.2,
+     "out": 6.0,
+     "rate": 0.6
+    },
+    {
      "name": "卡皮巴拉API",
      "slug": "kapibala-asia",
      "in": 1.2,
@@ -7343,5 +7363,5 @@
    }
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }

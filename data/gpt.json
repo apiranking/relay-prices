@@ -1313,6 +1313,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "Yourapi",
+   "slug": "yourapi-cn",
+   "rate": 0.175,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "To-Tokens",
    "slug": "totokens-cc",
    "rate": 0.178,
@@ -2055,12 +2061,6 @@
    "slug": "synterolink",
    "rate": 1.0,
    "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "幻龙科技API",
-   "slug": "huanlong-dpdns-org",
-   "rate": 1.0,
-   "model": "GPT-5.6 Terra"
   },
   {
    "name": "通API",
@@ -3272,6 +3272,13 @@
      "in": 0.34,
      "out": 1.7,
      "rate": 0.17
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 0.35,
+     "out": 1.75,
+     "rate": 0.175
     },
     {
      "name": "H API",
@@ -5640,6 +5647,13 @@
      "rate": 0.17
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 1.4,
+     "out": 7.0,
+     "rate": 0.175
+    },
+    {
      "name": "H API",
      "slug": "h-api",
      "in": 1.44,
@@ -7851,6 +7865,13 @@
      "rate": 0.333
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 0.175,
+     "out": 0.2625,
+     "rate": 0.35
+    },
+    {
      "name": "ccgo",
      "slug": "ccgoai-club",
      "in": 0.175,
@@ -8604,6 +8625,13 @@
      "in": 0.85,
      "out": 5.1,
      "rate": 0.17
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 0.875,
+     "out": 7.0,
+     "rate": 0.175
     },
     {
      "name": "H API",
@@ -10831,6 +10859,13 @@
      "rate": 0.7
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 1.75,
+     "out": 14.0,
+     "rate": 0.7
+    },
+    {
      "name": "aixj",
      "slug": "aixj-vip",
      "in": 1.75,
@@ -10945,13 +10980,6 @@
     {
      "name": "synterolink",
      "slug": "synterolink",
-     "in": 2.5,
-     "out": 15.0,
-     "rate": 1.0
-    },
-    {
-     "name": "幻龙科技API",
-     "slug": "huanlong-dpdns-org",
      "in": 2.5,
      "out": 15.0,
      "rate": 1.0
@@ -12377,6 +12405,13 @@
      "rate": 0.35
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 1.75,
+     "out": 10.5,
+     "rate": 0.35
+    },
+    {
      "name": "ccgo",
      "slug": "ccgoai-club",
      "in": 1.75,
@@ -12834,13 +12869,6 @@
     {
      "name": "synterolink",
      "slug": "synterolink",
-     "in": 5.0,
-     "out": 30.0,
-     "rate": 1.0
-    },
-    {
-     "name": "幻龙科技API",
-     "slug": "huanlong-dpdns-org",
      "in": 5.0,
      "out": 30.0,
      "rate": 1.0
@@ -13844,6 +13872,13 @@
      "in": 0.34,
      "out": 1.7,
      "rate": 0.17
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 0.35,
+     "out": 1.75,
+     "rate": 0.175
     },
     {
      "name": "H API",
@@ -15772,6 +15807,13 @@
      "rate": 0.17
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 1.75,
+     "out": 8.75,
+     "rate": 0.175
+    },
+    {
      "name": "H API",
      "slug": "h-api",
      "in": 1.8,
@@ -16961,6 +17003,13 @@
      "rate": 0.17
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 0.35,
+     "out": 1.75,
+     "rate": 0.175
+    },
+    {
      "name": "H API",
      "slug": "h-api",
      "in": 0.36,
@@ -17379,7 +17428,7 @@
    "model_key": "gpt-5.6-luna",
    "price_slug": "gpt-5-6-luna",
    "label": "GPT-5.6 Luna",
-   "median_rate": 0.25,
+   "median_rate": 0.275,
    "own_page": false,
    "current": false,
    "official_in": 1.0,
@@ -17665,6 +17714,13 @@
      "in": 0.3334,
      "out": 2.0003,
      "rate": 0.333
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 0.35,
+     "out": 2.8,
+     "rate": 0.35
     },
     {
      "name": "EasyAI",
@@ -18371,5 +18427,5 @@
    }
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }

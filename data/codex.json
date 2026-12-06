@@ -1,8 +1,8 @@
 {
  "vendor": "Codex",
- "site_count": 335,
+ "site_count": 336,
  "min_rate": 0.005,
- "median_rate": 0.233,
+ "median_rate": 0.227,
  "sites": [
   {
    "name": "DWON API",
@@ -878,6 +878,12 @@
    "name": "jojocode",
    "slug": "jojocode",
    "rate": 0.17,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "Yourapi",
+   "slug": "yourapi-cn",
+   "rate": 0.175,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2936,6 +2942,13 @@
      "in": 0.34,
      "out": 1.7,
      "rate": 0.17
+    },
+    {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 0.35,
+     "out": 1.75,
+     "rate": 0.175
     },
     {
      "name": "H API",
@@ -5304,6 +5317,13 @@
      "rate": 0.17
     },
     {
+     "name": "Yourapi",
+     "slug": "yourapi-cn",
+     "in": 1.4,
+     "out": 7.0,
+     "rate": 0.175
+    },
+    {
      "name": "H API",
      "slug": "h-api",
      "in": 1.44,
@@ -6960,5 +6980,5 @@
    }
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }
