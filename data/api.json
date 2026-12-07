@@ -61,7 +61,7 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 394,
+   "count": 395,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 206,
+   "count": 205,
    "rows": [
     {
      "name": "高效中转站",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }

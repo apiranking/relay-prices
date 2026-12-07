@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 205,
+ "site_count": 204,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -584,12 +584,6 @@
    "name": "RunAPI",
    "slug": "runapi-co",
    "rate": 0.247,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "GoAI",
-   "slug": "goai-im",
-   "rate": 0.25,
    "model": "DeepSeek V4.1 Flash"
   },
   {
@@ -1240,7 +1234,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.274,
+   "median_rate": 0.287,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -1896,13 +1890,6 @@
      "slug": "flyrouter-ai",
      "in": 0.5001,
      "out": 2.0003,
-     "rate": 0.25
-    },
-    {
-     "name": "GoAI",
-     "slug": "goai-im",
-     "in": 0.5,
-     "out": 1.0,
      "rate": 0.25
     },
     {
@@ -2689,7 +2676,7 @@
    "model_key": "deepseek-v4-pro",
    "price_slug": "deepseek-v4-pro",
    "label": "DeepSeek V4 Pro",
-   "median_rate": 0.254,
+   "median_rate": 0.25,
    "own_page": true,
    "current": false,
    "official_in": 9.0,
@@ -3608,14 +3595,6 @@
      "rate": 0.66
     },
     {
-     "name": "GoAI",
-     "slug": "goai-im",
-     "in": 6.0,
-     "out": 12.0,
-     "rate": 0.667,
-     "cache_x": "0.25倍"
-    },
-    {
      "name": "ToAPIs",
      "slug": "toapis-cn",
      "in": 6.0009,
@@ -4080,16 +4059,6 @@
    }
   },
   {
-   "name": "GoAI",
-   "slug": "goai-im",
-   "tier": "B",
-   "price": {
-    "in": 0.5,
-    "out": 1.0,
-    "rate": 0.25
-   }
-  },
-  {
    "name": "RunAPI",
    "slug": "runapi-co",
    "tier": "B",
@@ -4360,5 +4329,5 @@
    }
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-07"
 }

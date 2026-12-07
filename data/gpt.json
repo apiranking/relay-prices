@@ -1,8 +1,8 @@
 {
  "vendor": "GPT",
- "site_count": 391,
+ "site_count": 392,
  "min_rate": 0.0,
- "median_rate": 0.134,
+ "median_rate": 0.137,
  "sites": [
   {
    "name": "嘀嘀嘀 AI",
@@ -2061,6 +2061,12 @@
    "slug": "synterolink",
    "rate": 1.0,
    "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "幻龙科技API",
+   "slug": "huanlong-dpdns-org",
+   "rate": 1.0,
+   "model": "GPT-5.6 Terra"
   },
   {
    "name": "通API",
@@ -10985,6 +10991,13 @@
      "rate": 1.0
     },
     {
+     "name": "幻龙科技API",
+     "slug": "huanlong-dpdns-org",
+     "in": 2.5,
+     "out": 15.0,
+     "rate": 1.0
+    },
+    {
      "name": "ToAPIs",
      "slug": "toapis-cn",
      "in": 2.6671,
@@ -12869,6 +12882,13 @@
     {
      "name": "synterolink",
      "slug": "synterolink",
+     "in": 5.0,
+     "out": 30.0,
+     "rate": 1.0
+    },
+    {
+     "name": "幻龙科技API",
+     "slug": "huanlong-dpdns-org",
      "in": 5.0,
      "out": 30.0,
      "rate": 1.0
@@ -18427,5 +18447,5 @@
    }
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }

@@ -3835,13 +3835,6 @@
    }
   },
   {
-   "name": "GoAI",
-   "slug": "goai-im",
-   "rates": {
-    "deepseek": 0.25
-   }
-  },
-  {
    "name": "HaryAI",
    "slug": "haryai-com",
    "rates": {
@@ -4042,6 +4035,13 @@
    "slug": "gensoukyou-xyz",
    "rates": {
     "deepseek": 0.2
+   }
+  },
+  {
+   "name": "幻龙科技API",
+   "slug": "huanlong-dpdns-org",
+   "rates": {
+    "openai": 1.0
    }
   },
   {
@@ -4257,5 +4257,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }
