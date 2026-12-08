@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 370,
+ "site_count": 365,
  "min_rate": 0.014,
- "median_rate": 0.456,
+ "median_rate": 0.45,
  "sites": [
   {
    "name": "Prism API",
@@ -791,12 +791,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "皮卡丘token商店",
-   "slug": "pikaqiu-shop",
-   "rate": 0.25,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "TokenDuo",
    "slug": "tokenduo-cc",
    "rate": 0.251,
@@ -1331,12 +1325,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "88API-Token聚合平台",
-   "slug": "88api-ai",
-   "rate": 0.7,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "LingxiCode",
    "slug": "new-050602-xyz",
    "rate": 0.7,
@@ -1493,12 +1481,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "aixj",
-   "slug": "aixj-vip",
-   "rate": 0.9,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "For API",
    "slug": "foropencode-com",
    "rate": 0.95,
@@ -1537,12 +1519,6 @@
   {
    "name": "Cooper-API",
    "slug": "cooper-api-com",
-   "rate": 1.0,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "Grox",
-   "slug": "mcgrox-top",
    "rate": 1.0,
    "model": "Claude Opus 5.5"
   },
@@ -2174,12 +2150,6 @@
    "name": "NassaAPI",
    "slug": "nassaapi-xyz",
    "rate": 9.001,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "HeyRoute",
-   "slug": "heyroute-ai",
-   "rate": 10.001,
    "model": "Claude Opus 5.5"
   },
   {
@@ -3064,13 +3034,6 @@
      "rate": 0.25
     },
     {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
-     "in": 1.0,
-     "out": 5.0,
-     "rate": 0.25
-    },
-    {
      "name": "TokenDuo",
      "slug": "tokenduo-cc",
      "in": 1.003,
@@ -3618,13 +3581,6 @@
      "rate": 0.667
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 2.8,
-     "out": 14.0,
-     "rate": 0.7
-    },
-    {
      "name": "Omini API",
      "slug": "omini-ominiapi-top",
      "in": 2.8,
@@ -3793,13 +3749,6 @@
      "rate": 0.9
     },
     {
-     "name": "aixj",
-     "slug": "aixj-vip",
-     "in": 3.6,
-     "out": 18.0,
-     "rate": 0.9
-    },
-    {
      "name": "For API",
      "slug": "foropencode-com",
      "in": 3.8,
@@ -3846,13 +3795,6 @@
      "slug": "cooper-api-com",
      "in": 4.0006,
      "out": 20.0029,
-     "rate": 1.0
-    },
-    {
-     "name": "Grox",
-     "slug": "mcgrox-top",
-     "in": 4.0,
-     "out": 20.0,
      "rate": 1.0
     },
     {
@@ -4605,13 +4547,6 @@
      "rate": 10.0
     },
     {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 40.0059,
-     "out": 200.0295,
-     "rate": 10.001
-    },
-    {
      "name": "Sublyx",
      "slug": "sublyx",
      "in": 48.0071,
@@ -5248,13 +5183,6 @@
      "rate": 0.25
     },
     {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 0.25
-    },
-    {
      "name": "VideoCaptioner API",
      "slug": "videocaptioner-cn",
      "in": 2.2588,
@@ -5783,13 +5711,6 @@
     {
      "name": "Getezo中转",
      "slug": "getezo-com",
-     "in": 8.0,
-     "out": 40.0,
-     "rate": 1.0
-    },
-    {
-     "name": "Grox",
-     "slug": "mcgrox-top",
      "in": 8.0,
      "out": 40.0,
      "rate": 1.0
@@ -6341,13 +6262,6 @@
      "rate": 1.72
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 14.0,
-     "out": 70.0,
-     "rate": 1.75
-    },
-    {
      "name": "kksj",
      "slug": "cnapi-kksj-org",
      "in": 14.4,
@@ -6656,13 +6570,6 @@
      "rate": 5.334
     },
     {
-     "name": "aixj",
-     "slug": "aixj-vip",
-     "in": 44.0,
-     "out": 220.0,
-     "rate": 5.5
-    },
-    {
      "name": "ZZ OneAPI Console",
      "slug": "zzone-cc-cd",
      "in": 46.9403,
@@ -6822,13 +6729,6 @@
      "in": 320.0472,
      "out": 1600.236,
      "rate": 40.006
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 426.7296,
-     "out": 2133.648,
-     "rate": 53.341
     },
     {
      "name": "JuAPI 助力企业AI转型",
@@ -7583,13 +7483,6 @@
      "rate": 0.25
     },
     {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
-     "in": 0.5,
-     "out": 2.5,
-     "rate": 0.25
-    },
-    {
      "name": "TokenDuo",
      "slug": "tokenduo-cc",
      "in": 0.5015,
@@ -8056,13 +7949,6 @@
      "rate": 0.667
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 1.4,
-     "out": 7.0,
-     "rate": 0.7
-    },
-    {
      "name": "Omini API",
      "slug": "omini-ominiapi-top",
      "in": 1.4,
@@ -8263,13 +8149,6 @@
     {
      "name": "Die Ge",
      "slug": "die-ge",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 1.0
-    },
-    {
-     "name": "Grox",
-     "slug": "mcgrox-top",
      "in": 2.0,
      "out": 10.0,
      "rate": 1.0
@@ -8755,13 +8634,6 @@
      "rate": 5.334
     },
     {
-     "name": "aixj",
-     "slug": "aixj-vip",
-     "in": 11.0,
-     "out": 55.0,
-     "rate": 5.5
-    },
-    {
      "name": "Qiny API",
      "slug": "chatnewai-com",
      "in": 11.335,
@@ -8879,13 +8751,6 @@
      "in": 17.3359,
      "out": 86.6795,
      "rate": 8.668
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 20.0029,
-     "out": 100.0148,
-     "rate": 10.001
     },
     {
      "name": "MWAPI",
@@ -9839,13 +9704,6 @@
      "rate": 1.1
     },
     {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
-     "in": 0.11,
-     "out": 0.55,
-     "rate": 1.1
-    },
-    {
      "name": "APINebula",
      "slug": "apinebula-com",
      "in": 0.1133,
@@ -10089,13 +9947,6 @@
      "in": 0.174,
      "out": 0.8681,
      "rate": 1.74
-    },
-    {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 0.175,
-     "out": 0.875,
-     "rate": 1.75
     },
     {
      "name": "二道贩子API",
@@ -10383,13 +10234,6 @@
      "in": 0.9335,
      "out": 4.6674,
      "rate": 9.335
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 1.0001,
-     "out": 5.0007,
-     "rate": 10.001
     },
     {
      "name": "JuAPI 助力企业AI转型",
@@ -10944,13 +10788,6 @@
      "rate": 0.25
     },
     {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
-     "in": 2.5,
-     "out": 12.5,
-     "rate": 0.25
-    },
-    {
      "name": "VideoCaptioner API",
      "slug": "videocaptioner-cn",
      "in": 2.6471,
@@ -11385,13 +11222,6 @@
      "rate": 1.0
     },
     {
-     "name": "Grox",
-     "slug": "mcgrox-top",
-     "in": 10.0,
-     "out": 50.0,
-     "rate": 1.0
-    },
-    {
      "name": "Micu",
      "slug": "micuapi-ai",
      "in": 10.0,
@@ -11600,13 +11430,6 @@
      "in": 13.6,
      "out": 68.0,
      "rate": 1.36
-    },
-    {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 14.0,
-     "out": 70.0,
-     "rate": 1.4
     },
     {
      "name": "ApiPorter",
@@ -12113,13 +11936,6 @@
      "rate": 5.334
     },
     {
-     "name": "aixj",
-     "slug": "aixj-vip",
-     "in": 55.0,
-     "out": 275.0,
-     "rate": 5.5
-    },
-    {
      "name": "ZZ OneAPI Console",
      "slug": "zzone-cc-cd",
      "in": 58.6753,
@@ -12258,13 +12074,6 @@
      "in": 400.059,
      "out": 800.118,
      "rate": 40.006
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 533.412,
-     "out": 2667.06,
-     "rate": 53.341
     },
     {
      "name": "JuAPI 助力企业AI转型",
@@ -16618,16 +16427,6 @@
    }
   },
   {
-   "name": "Grox",
-   "slug": "mcgrox-top",
-   "tier": "B",
-   "price": {
-    "in": 4.0,
-    "out": 20.0,
-    "rate": 1.0
-   }
-  },
-  {
    "name": "gods",
    "slug": "meisgold-top",
    "tier": "B",
@@ -16635,16 +16434,6 @@
     "in": 0.32,
     "out": 1.6,
     "rate": 0.08
-   }
-  },
-  {
-   "name": "皮卡丘token商店",
-   "slug": "pikaqiu-shop",
-   "tier": "B",
-   "price": {
-    "in": 1.0,
-    "out": 5.0,
-    "rate": 0.25
    }
   }
  ],
@@ -16801,7 +16590,7 @@
   },
   {
    "name": "皮卡丘token商店",
-   "slug": "pikaqiu-shop",
+   "slug": null,
    "model": "Claude Opus 5.5",
    "cache": "缓存优秀",
    "billing": "完全对得上",
@@ -16860,5 +16649,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-08"
 }

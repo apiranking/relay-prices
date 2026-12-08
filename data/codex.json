@@ -1,8 +1,8 @@
 {
  "vendor": "Codex",
- "site_count": 336,
+ "site_count": 331,
  "min_rate": 0.005,
- "median_rate": 0.227,
+ "median_rate": 0.2,
  "sites": [
   {
    "name": "DWON API",
@@ -241,12 +241,6 @@
   {
    "name": "深空 API",
    "slug": "xkrelay-com",
-   "rate": 0.06,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "皮卡丘token商店",
-   "slug": "pikaqiu-shop",
    "rate": 0.06,
    "model": "GPT-6.2 Sol"
   },
@@ -1241,12 +1235,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "88API-Token聚合平台",
-   "slug": "88api-ai",
-   "rate": 0.35,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "哟词元",
    "slug": "yostoken-top",
    "rate": 0.35,
@@ -1841,12 +1829,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "aixj",
-   "slug": "aixj-vip",
-   "rate": 3.5,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "momoAPICodex",
    "slug": "momoai-asia",
    "rate": 4.0,
@@ -1862,12 +1844,6 @@
    "name": "ClaudeApi",
    "slug": "claudeapi-com",
    "rate": 4.334,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Grox",
-   "slug": "mcgrox-top",
-   "rate": 5.0,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -1959,12 +1935,6 @@
    "slug": "yumeapi-cn",
    "rate": 8.001,
    "model": "GPT-6.2 Astra"
-  },
-  {
-   "name": "HeyRoute",
-   "slug": "heyroute-ai",
-   "rate": 10.001,
-   "model": "GPT-6.2 Sol"
   },
   {
    "name": "NassaAPI",
@@ -2295,13 +2265,6 @@
     {
      "name": "深空 API",
      "slug": "xkrelay-com",
-     "in": 0.12,
-     "out": 0.6,
-     "rate": 0.06
-    },
-    {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
      "in": 0.12,
      "out": 0.6,
      "rate": 0.06
@@ -3371,13 +3334,6 @@
      "rate": 0.333
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 0.7,
-     "out": 3.5,
-     "rate": 0.35
-    },
-    {
      "name": "哟词元",
      "slug": "yostoken-top",
      "in": 0.7,
@@ -4113,13 +4069,6 @@
      "rate": 3.334
     },
     {
-     "name": "aixj",
-     "slug": "aixj-vip",
-     "in": 7.0,
-     "out": 35.0,
-     "rate": 3.5
-    },
-    {
      "name": "momoAPICodex",
      "slug": "momoai-asia",
      "in": 8.0,
@@ -4132,13 +4081,6 @@
      "in": 8.6679,
      "out": 43.3397,
      "rate": 4.334
-    },
-    {
-     "name": "Grox",
-     "slug": "mcgrox-top",
-     "in": 10.0,
-     "out": 50.0,
-     "rate": 5.0
     },
     {
      "name": "APIB",
@@ -4251,13 +4193,6 @@
      "in": 16.0024,
      "out": 80.0118,
      "rate": 8.001
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 20.0029,
-     "out": 100.0148,
-     "rate": 10.001
     },
     {
      "name": "龙虾计划",
@@ -4618,13 +4553,6 @@
     {
      "name": "深空 API",
      "slug": "xkrelay-com",
-     "in": 0.48,
-     "out": 2.4,
-     "rate": 0.06
-    },
-    {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
      "in": 0.48,
      "out": 2.4,
      "rate": 0.06
@@ -5702,13 +5630,6 @@
      "rate": 0.333
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 2.8,
-     "out": 14.0,
-     "rate": 0.35
-    },
-    {
      "name": "Wokey",
      "slug": "wokey-ai",
      "in": 2.9338,
@@ -6395,13 +6316,6 @@
      "rate": 8.001
     },
     {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 80.0118,
-     "out": 400.059,
-     "rate": 10.001
-    },
-    {
      "name": "NassaAPI",
      "slug": "nassaapi-xyz",
      "in": 80.0118,
@@ -6968,17 +6882,7 @@
     "out": 0.8,
     "rate": 0.08
    }
-  },
-  {
-   "name": "Grox",
-   "slug": "mcgrox-top",
-   "tier": "B",
-   "price": {
-    "in": 10.0,
-    "out": 50.0,
-    "rate": 5.0
-   }
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-08"
 }

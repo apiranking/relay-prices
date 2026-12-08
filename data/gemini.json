@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 264,
+ "site_count": 261,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -1145,12 +1145,6 @@
    "model": "Gemini 4 Neon"
   },
   {
-   "name": "88API-Token聚合平台",
-   "slug": "88api-ai",
-   "rate": 1.05,
-   "model": "Gemini 3.8 Flash"
-  },
-  {
    "name": "Qiny API",
    "slug": "chatnewai-com",
    "rate": 1.1,
@@ -1281,12 +1275,6 @@
    "slug": "flyrouter-ai",
    "rate": 2.0,
    "model": "Gemini 3.8 Flash"
-  },
-  {
-   "name": "Grox",
-   "slug": "mcgrox-top",
-   "rate": 2.0,
-   "model": "Gemini 4 Neon"
   },
   {
    "name": "OmniaKey",
@@ -1469,12 +1457,6 @@
    "model": "Gemini 4 Neon"
   },
   {
-   "name": "HeyRoute",
-   "slug": "heyroute-ai",
-   "rate": 6.668,
-   "model": "Gemini 4 Neon"
-  },
-  {
    "name": "PoloAPI",
    "slug": "poloapi-com",
    "rate": 6.668,
@@ -1594,7 +1576,7 @@
    "model_key": "gemini-4-neon",
    "price_slug": "gemini-4-neon",
    "label": "Gemini 4 Neon",
-   "median_rate": 0.667,
+   "median_rate": 0.65,
    "own_page": true,
    "current": true,
    "official_in": 3.0,
@@ -2960,13 +2942,6 @@
      "rate": 2.0
     },
     {
-     "name": "Grox",
-     "slug": "mcgrox-top",
-     "in": 6.0,
-     "out": 30.0,
-     "rate": 2.0
-    },
-    {
      "name": "OneChats",
      "slug": "chatapi-onechats-top",
      "in": 6.0,
@@ -2979,13 +2954,6 @@
      "in": 6.0009,
      "out": 30.0044,
      "rate": 2.0
-    },
-    {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 6.3,
-     "out": 31.5,
-     "rate": 2.1
     },
     {
      "name": "Krisphyn API",
@@ -3238,13 +3206,6 @@
      "in": 19.98,
      "out": 99.9,
      "rate": 6.66
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 20.0029,
-     "out": 100.0148,
-     "rate": 6.668
     },
     {
      "name": "PoloAPI",
@@ -4416,13 +4377,6 @@
      "rate": 2.0
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 4.2,
-     "out": 21.0,
-     "rate": 2.1
-    },
-    {
      "name": "Micu",
      "slug": "micuapi-ai",
      "in": 4.4,
@@ -4793,13 +4747,6 @@
      "in": 20.0,
      "out": 100.0,
      "rate": 10.0
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 26.6706,
-     "out": 133.353,
-     "rate": 13.335
     },
     {
      "name": "OminiGate",
@@ -6075,13 +6022,6 @@
      "rate": 4.001
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 8.4,
-     "out": 42.0,
-     "rate": 4.2
-    },
-    {
      "name": "Qiny API",
      "slug": "chatnewai-com",
      "in": 8.8013,
@@ -6271,13 +6211,6 @@
      "rate": 10.802
     },
     {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 26.6706,
-     "out": 133.353,
-     "rate": 13.335
-    },
-    {
      "name": "OminiGate",
      "slug": "ominigate-ai",
      "in": 26.6706,
@@ -6339,7 +6272,7 @@
    "model_key": "gemini-3.1-pro-preview",
    "price_slug": "gemini-3-1-pro",
    "label": "Gemini 3.1 Pro",
-   "median_rate": 0.725,
+   "median_rate": 0.7,
    "own_page": true,
    "current": true,
    "official_in": 2.0,
@@ -7250,13 +7183,6 @@
      "rate": 2.0
     },
     {
-     "name": "Grox",
-     "slug": "mcgrox-top",
-     "in": 4.0,
-     "out": 24.0,
-     "rate": 2.0
-    },
-    {
      "name": "OneChats",
      "slug": "chatapi-onechats-top",
      "in": 4.0,
@@ -7325,13 +7251,6 @@
      "in": 5.3341,
      "out": 32.0047,
      "rate": 2.667
-    },
-    {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 5.6,
-     "out": 33.6,
-     "rate": 2.8
     },
     {
      "name": "APIYI",
@@ -8446,13 +8365,6 @@
      "rate": 1.0
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 1.575,
-     "out": 7.875,
-     "rate": 1.05
-    },
-    {
      "name": "LantAPI",
      "slug": "gerlantapi",
      "in": 1.6,
@@ -8675,13 +8587,6 @@
      "in": 7.001,
      "out": 35.0052,
      "rate": 4.667
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 10.0015,
-     "out": 50.0074,
-     "rate": 6.668
     },
     {
      "name": "元衡 API",
@@ -9663,13 +9568,6 @@
      "rate": 2.0
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 3.15,
-     "out": 15.75,
-     "rate": 2.1
-    },
-    {
      "name": "维塔斯 AI",
      "slug": "aiwts-com",
      "in": 3.15,
@@ -9822,13 +9720,6 @@
      "in": 6.8238,
      "out": 34.119,
      "rate": 4.549
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 10.0015,
-     "out": 50.0074,
-     "rate": 6.668
     },
     {
      "name": "Runapi",
@@ -10862,16 +10753,6 @@
    }
   },
   {
-   "name": "Grox",
-   "slug": "mcgrox-top",
-   "tier": "B",
-   "price": {
-    "in": 6.0,
-    "out": 30.0,
-    "rate": 2.0
-   }
-  },
-  {
    "name": "gods",
    "slug": "meisgold-top",
    "tier": "B",
@@ -10962,5 +10843,5 @@
    }
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-08"
 }

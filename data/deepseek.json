@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 204,
+ "site_count": 202,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -229,12 +229,6 @@
   {
    "name": "x-llm",
    "slug": "x-llm-net",
-   "rate": 0.05,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "皮卡丘token商店",
-   "slug": "pikaqiu-shop",
    "rate": 0.05,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -587,6 +581,12 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
+   "name": "GoAI",
+   "slug": "goai-im",
+   "rate": 0.25,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
    "name": "Lumda AI",
    "slug": "lumdatech-com",
    "rate": 0.25,
@@ -860,12 +860,6 @@
    "name": "Mirgo",
    "slug": "mirgo-top",
    "rate": 0.469,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "88API-Token聚合平台",
-   "slug": "88api-ai",
-   "rate": 0.5,
    "model": "DeepSeek V4.1 Flash"
   },
   {
@@ -1205,12 +1199,6 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "HeyRoute",
-   "slug": "heyroute-ai",
-   "rate": 20.003,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
    "name": "JuAPI 助力企业AI转型",
    "slug": "juapi-net",
    "rate": 25.0,
@@ -1234,7 +1222,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.287,
+   "median_rate": 0.271,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -1475,13 +1463,6 @@
     {
      "name": "x-llm",
      "slug": "x-llm-net",
-     "in": 0.1,
-     "out": 0.4,
-     "rate": 0.05
-    },
-    {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
      "in": 0.1,
      "out": 0.4,
      "rate": 0.05
@@ -1893,6 +1874,13 @@
      "rate": 0.25
     },
     {
+     "name": "GoAI",
+     "slug": "goai-im",
+     "in": 0.5,
+     "out": 1.0,
+     "rate": 0.25
+    },
+    {
      "name": "Lumda AI",
      "slug": "lumdatech-com",
      "in": 0.5,
@@ -2220,13 +2208,6 @@
      "in": 0.9372,
      "out": 3.7559,
      "rate": 0.469
-    },
-    {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 1.0,
-     "out": 4.0,
-     "rate": 0.5
     },
     {
      "name": "Code-Plan（内部站点）",
@@ -2622,13 +2603,6 @@
      "rate": 13.335
     },
     {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 40.0059,
-     "out": 160.0236,
-     "rate": 20.003
-    },
-    {
      "name": "JuAPI 助力企业AI转型",
      "slug": "juapi-net",
      "in": 52.5,
@@ -2896,13 +2870,6 @@
     {
      "name": "璃梦API",
      "slug": "api-hakanaiktn-com",
-     "in": 0.45,
-     "out": 1.35,
-     "rate": 0.05
-    },
-    {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
      "in": 0.45,
      "out": 1.35,
      "rate": 0.05
@@ -3511,13 +3478,6 @@
      "rate": 0.494
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 4.5,
-     "out": 13.5,
-     "rate": 0.5
-    },
-    {
      "name": "Code-Plan（内部站点）",
      "slug": "o-ai-me",
      "in": 4.5,
@@ -3593,6 +3553,14 @@
      "in": 5.94,
      "out": 17.82,
      "rate": 0.66
+    },
+    {
+     "name": "GoAI",
+     "slug": "goai-im",
+     "in": 6.0,
+     "out": 12.0,
+     "rate": 0.667,
+     "cache_x": "0.25倍"
     },
     {
      "name": "ToAPIs",
@@ -3898,13 +3866,6 @@
      "rate": 10.0
     },
     {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
-     "in": 180.0266,
-     "out": 540.0797,
-     "rate": 20.003
-    },
-    {
      "name": "JuAPI 助力企业AI转型",
      "slug": "juapi-net",
      "in": 224.9992,
@@ -4059,6 +4020,16 @@
    }
   },
   {
+   "name": "GoAI",
+   "slug": "goai-im",
+   "tier": "B",
+   "price": {
+    "in": 0.5,
+    "out": 1.0,
+    "rate": 0.25
+   }
+  },
+  {
    "name": "RunAPI",
    "slug": "runapi-co",
    "tier": "B",
@@ -4176,16 +4147,6 @@
     "in": 2.4,
     "out": 9.6,
     "rate": 1.2
-   }
-  },
-  {
-   "name": "皮卡丘token商店",
-   "slug": "pikaqiu-shop",
-   "tier": "B",
-   "price": {
-    "in": 0.1,
-    "out": 0.4,
-    "rate": 0.05
    }
   },
   {
@@ -4329,5 +4290,5 @@
    }
   }
  ],
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 201,
+ "site_count": 198,
  "min_rate": 0.004,
  "median_rate": 0.25,
  "sites": [
@@ -521,12 +521,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "皮卡丘token商店",
-   "slug": "pikaqiu-shop",
-   "rate": 0.2,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "风乾API",
    "slug": "api-200395-xyz",
    "rate": 0.2,
@@ -1007,12 +1001,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "88API-Token聚合平台",
-   "slug": "88api-ai",
-   "rate": 1.4,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "Lumda AI",
    "slug": "lumdatech-com",
    "rate": 1.4,
@@ -1123,12 +1111,6 @@
   {
    "name": "APIYI",
    "slug": "apiyi-com",
-   "rate": 6.668,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "HeyRoute",
-   "slug": "heyroute-ai",
    "rate": 6.668,
    "model": "Grok 4.7"
   },
@@ -1826,13 +1808,6 @@
      "rate": 0.2
     },
     {
-     "name": "皮卡丘token商店",
-     "slug": "pikaqiu-shop",
-     "in": 0.4,
-     "out": 1.2,
-     "rate": 0.2
-    },
-    {
      "name": "风乾API",
      "slug": "api-200395-xyz",
      "in": 0.4,
@@ -2393,13 +2368,6 @@
      "rate": 1.334
     },
     {
-     "name": "88API-Token聚合平台",
-     "slug": "88api-ai",
-     "in": 2.8,
-     "out": 8.4,
-     "rate": 1.4
-    },
-    {
      "name": "Lumda AI",
      "slug": "lumdatech-com",
      "in": 2.8,
@@ -2528,13 +2496,6 @@
     {
      "name": "APIYI",
      "slug": "apiyi-com",
-     "in": 13.3353,
-     "out": 40.0059,
-     "rate": 6.668
-    },
-    {
-     "name": "HeyRoute",
-     "slug": "heyroute-ai",
      "in": 13.3353,
      "out": 40.0059,
      "rate": 6.668
@@ -3645,16 +3606,6 @@
    }
   },
   {
-   "name": "皮卡丘token商店",
-   "slug": "pikaqiu-shop",
-   "tier": "B",
-   "price": {
-    "in": 0.4,
-    "out": 1.2,
-    "rate": 0.2
-   }
-  },
-  {
    "name": "XINGYI API",
    "slug": "xingyi888-com",
    "tier": "B",
@@ -3735,5 +3686,5 @@
    }
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-08"
 }

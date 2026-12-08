@@ -179,6 +179,13 @@
    }
   },
   {
+   "name": "GoAI",
+   "slug": "goai-im",
+   "rates": {
+    "deepseek": 0.25
+   }
+  },
+  {
    "name": "黑黑",
    "slug": "heilovehei",
    "rates": {
@@ -306,17 +313,7 @@
     "gemini": 0.667,
     "deepseek": 0.905
    }
-  },
-  {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "rates": {
-    "openai": 0.12,
-    "claude": 0.18,
-    "deepseek": 0.525,
-    "grok": 0.75
-   }
   }
  ],
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }
