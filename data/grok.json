@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 198,
+ "site_count": 196,
  "min_rate": 0.004,
  "median_rate": 0.25,
  "sites": [
@@ -521,6 +521,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "皮卡丘token商店",
+   "slug": "pikaqiu-shop",
+   "rate": 0.2,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "风乾API",
    "slug": "api-200395-xyz",
    "rate": 0.2,
@@ -683,14 +689,14 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "Drag API",
-   "slug": "drag-api",
-   "rate": 0.4,
+   "name": "H API",
+   "slug": "h-api",
+   "rate": 0.32,
    "model": "Grok 4.7"
   },
   {
-   "name": "H API",
-   "slug": "h-api",
+   "name": "Drag API",
+   "slug": "drag-api",
    "rate": 0.4,
    "model": "Grok 4.7"
   },
@@ -715,12 +721,6 @@
   {
    "name": "万象智联",
    "slug": "api-5544-me",
-   "rate": 0.4,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "小丁AI",
-   "slug": "xdcn-top",
    "rate": 0.4,
    "model": "Grok 4.7"
   },
@@ -757,6 +757,12 @@
   {
    "name": "不吃坤肉",
    "slug": "yunfei-best",
+   "rate": 0.5,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "小丁AI",
+   "slug": "xdcn-top",
    "rate": 0.5,
    "model": "Grok 4.7"
   },
@@ -923,12 +929,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "Yili API",
-   "slug": "api-yili-top",
-   "rate": 1.0,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "comfly",
    "slug": "comfly-org",
    "rate": 1.0,
@@ -1028,12 +1028,6 @@
    "name": "星期天AI",
    "slug": "weekly-day-top",
    "rate": 2.0,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "Kie.ai",
-   "slug": "kie-ai",
-   "rate": 2.667,
    "model": "Grok 4.7"
   },
   {
@@ -1143,12 +1137,6 @@
    "slug": "api-sbbbbbbbbb-xyz",
    "rate": 8.335,
    "model": "Grok 4.5"
-  },
-  {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "rate": 10.668,
-   "model": "Grok 4.7"
   },
   {
    "name": "V-API",
@@ -1808,6 +1796,13 @@
      "rate": 0.2
     },
     {
+     "name": "皮卡丘token商店",
+     "slug": "pikaqiu-shop",
+     "in": 0.4,
+     "out": 1.2,
+     "rate": 0.2
+    },
+    {
      "name": "风乾API",
      "slug": "api-200395-xyz",
      "in": 0.4,
@@ -1997,15 +1992,15 @@
      "rate": 0.3
     },
     {
-     "name": "Drag API",
-     "slug": "drag-api",
-     "in": 0.8,
-     "out": 2.4,
-     "rate": 0.4
-    },
-    {
      "name": "H API",
      "slug": "h-api",
+     "in": 0.64,
+     "out": 1.92,
+     "rate": 0.32
+    },
+    {
+     "name": "Drag API",
+     "slug": "drag-api",
      "in": 0.8,
      "out": 2.4,
      "rate": 0.4
@@ -2034,13 +2029,6 @@
     {
      "name": "万象智联",
      "slug": "api-5544-me",
-     "in": 0.8,
-     "out": 2.4,
-     "rate": 0.4
-    },
-    {
-     "name": "小丁AI",
-     "slug": "xdcn-top",
      "in": 0.8,
      "out": 2.4,
      "rate": 0.4
@@ -2083,6 +2071,13 @@
     {
      "name": "不吃坤肉",
      "slug": "yunfei-best",
+     "in": 1.0,
+     "out": 3.0,
+     "rate": 0.5
+    },
+    {
+     "name": "小丁AI",
+     "slug": "xdcn-top",
      "in": 1.0,
      "out": 3.0,
      "rate": 0.5
@@ -2277,13 +2272,6 @@
      "rate": 1.0
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 2.0003,
-     "out": 6.0009,
-     "rate": 1.0
-    },
-    {
      "name": "comfly",
      "slug": "comfly-org",
      "in": 2.0,
@@ -2403,13 +2391,6 @@
      "rate": 2.0
     },
     {
-     "name": "Kie.ai",
-     "slug": "kie-ai",
-     "in": 5.3341,
-     "out": 16.0024,
-     "rate": 2.667
-    },
-    {
      "name": "Lanln",
      "slug": "venlacy-com",
      "in": 5.6,
@@ -2527,13 +2508,6 @@
      "in": 16.56,
      "out": 49.68,
      "rate": 8.28
-    },
-    {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 21.3365,
-     "out": 64.0094,
-     "rate": 10.668
     },
     {
      "name": "V-API",
@@ -2920,13 +2894,6 @@
      "rate": 8.335
     },
     {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 21.3365,
-     "out": 64.0094,
-     "rate": 10.668
-    },
-    {
      "name": "Sublyx",
      "slug": "sublyx",
      "in": 30.0044,
@@ -3262,13 +3229,6 @@
      "rate": 8.335
     },
     {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 21.3365,
-     "out": 64.0094,
-     "rate": 10.668
-    },
-    {
      "name": "Sublyx",
      "slug": "sublyx",
      "in": 30.0044,
@@ -3310,9 +3270,9 @@
    "slug": "h-api",
    "tier": "S",
    "price": {
-    "in": 0.8,
-    "out": 2.4,
-    "rate": 0.4
+    "in": 0.64,
+    "out": 1.92,
+    "rate": 0.32
    },
    "water": "模型为真",
    "anomaly": null,
@@ -3400,16 +3360,16 @@
    "slug": "xdcn-top",
    "tier": "S",
    "price": {
-    "in": 0.8,
-    "out": 2.4,
-    "rate": 0.4
+    "in": 1.0,
+    "out": 3.0,
+    "rate": 0.5
    },
    "water": "模型为真",
    "anomaly": null,
    "min_topup": "¥1",
    "bonus": "$0",
-   "invoice": "no",
-   "invoice_note": null,
+   "invoice": "yes",
+   "invoice_note": "200起开、普票免费、专票3%",
    "refund": "可退款",
    "bench": null
   },
@@ -3526,16 +3486,6 @@
    }
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "tier": "B",
-   "price": {
-    "in": 21.34,
-    "out": 64.01,
-    "rate": 10.668
-   }
-  },
-  {
    "name": "Die Ge",
    "slug": "die-ge",
    "tier": "B",
@@ -3603,6 +3553,16 @@
     "in": 0.12,
     "out": 0.36,
     "rate": 0.06
+   }
+  },
+  {
+   "name": "皮卡丘token商店",
+   "slug": "pikaqiu-shop",
+   "tier": "B",
+   "price": {
+    "in": 0.4,
+    "out": 1.2,
+    "rate": 0.2
    }
   },
   {
@@ -3686,5 +3646,5 @@
    }
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }

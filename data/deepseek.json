@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 202,
+ "site_count": 201,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -229,6 +229,12 @@
   {
    "name": "x-llm",
    "slug": "x-llm-net",
+   "rate": 0.05,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
+   "name": "皮卡丘token商店",
+   "slug": "pikaqiu-shop",
    "rate": 0.05,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -557,6 +563,12 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
+   "name": "小丁AI",
+   "slug": "xdcn-top",
+   "rate": 0.2,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
    "name": "幻想乡公益站",
    "slug": "gensoukyou-xyz",
    "rate": 0.2,
@@ -689,20 +701,8 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "rate": 0.322,
-   "model": "DeepSeek V4 Pro"
-  },
-  {
    "name": "SoleAPI",
    "slug": "soleapi-com",
-   "rate": 0.325,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "UU API",
-   "slug": "uuapi-net",
    "rate": 0.325,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -793,12 +793,6 @@
   {
    "name": "4Router",
    "slug": "4router-net",
-   "rate": 0.4,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "Kie.ai",
-   "slug": "kie-ai",
    "rate": 0.4,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -949,6 +943,12 @@
   {
    "name": "RPG8",
    "slug": "api-rpg8-cn",
+   "rate": 0.6,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
+   "name": "UU API",
+   "slug": "uuapi-net",
    "rate": 0.6,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -1121,12 +1121,6 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "Yili API",
-   "slug": "api-yili-top",
-   "rate": 1.296,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
    "name": "ZZ OneAPI Console",
    "slug": "zzone-cc-cd",
    "rate": 1.734,
@@ -1222,7 +1216,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.271,
+   "median_rate": 0.25,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -1463,6 +1457,13 @@
     {
      "name": "x-llm",
      "slug": "x-llm-net",
+     "in": 0.1,
+     "out": 0.4,
+     "rate": 0.05
+    },
+    {
+     "name": "皮卡丘token商店",
+     "slug": "pikaqiu-shop",
      "in": 0.1,
      "out": 0.4,
      "rate": 0.05
@@ -1832,6 +1833,13 @@
      "rate": 0.2
     },
     {
+     "name": "小丁AI",
+     "slug": "xdcn-top",
+     "in": 0.4,
+     "out": 1.6,
+     "rate": 0.2
+    },
+    {
      "name": "幻想乡公益站",
      "slug": "gensoukyou-xyz",
      "in": 0.4,
@@ -2014,13 +2022,6 @@
      "rate": 0.325
     },
     {
-     "name": "UU API",
-     "slug": "uuapi-net",
-     "in": 0.65,
-     "out": 2.6,
-     "rate": 0.325
-    },
-    {
      "name": "AIsa",
      "slug": "aisa-one",
      "in": 0.6668,
@@ -2116,13 +2117,6 @@
      "slug": "4router-net",
      "in": 0.8,
      "out": 3.2,
-     "rate": 0.4
-    },
-    {
-     "name": "Kie.ai",
-     "slug": "kie-ai",
-     "in": 0.8001,
-     "out": 3.1671,
      "rate": 0.4
     },
     {
@@ -2231,13 +2225,6 @@
      "rate": 0.5
     },
     {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 1.0001,
-     "out": 4.0006,
-     "rate": 0.5
-    },
-    {
      "name": "YCY API",
      "slug": "ycyapi-cn",
      "in": 1.0001,
@@ -2317,6 +2304,13 @@
     {
      "name": "RPG8",
      "slug": "api-rpg8-cn",
+     "in": 1.2,
+     "out": 4.8,
+     "rate": 0.6
+    },
+    {
+     "name": "UU API",
+     "slug": "uuapi-net",
      "in": 1.2,
      "out": 4.8,
      "rate": 0.6
@@ -2517,13 +2511,6 @@
      "in": 2.52,
      "out": 9.9,
      "rate": 1.26
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 2.5909,
-     "out": 10.3634,
-     "rate": 1.296
     },
     {
      "name": "hiapi",
@@ -2870,6 +2857,13 @@
     {
      "name": "璃梦API",
      "slug": "api-hakanaiktn-com",
+     "in": 0.45,
+     "out": 1.35,
+     "rate": 0.05
+    },
+    {
+     "name": "皮卡丘token商店",
+     "slug": "pikaqiu-shop",
      "in": 0.45,
      "out": 1.35,
      "rate": 0.05
@@ -3330,14 +3324,6 @@
      "rate": 0.3
     },
     {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 2.9004,
-     "out": 5.8009,
-     "rate": 0.322,
-     "cache_x": "0.25倍"
-    },
-    {
      "name": "SoleAPI",
      "slug": "soleapi-com",
      "in": 2.93,
@@ -3392,13 +3378,6 @@
      "in": 3.1685,
      "out": 9.5054,
      "rate": 0.352
-    },
-    {
-     "name": "UU API",
-     "slug": "uuapi-net",
-     "in": 3.37,
-     "out": 10.12,
-     "rate": 0.374
     },
     {
      "name": "APIB",
@@ -3529,6 +3508,13 @@
     {
      "name": "RPG8",
      "slug": "api-rpg8-cn",
+     "in": 5.4,
+     "out": 16.2,
+     "rate": 0.6
+    },
+    {
+     "name": "UU API",
+     "slug": "uuapi-net",
      "in": 5.4,
      "out": 16.2,
      "rate": 0.6
@@ -3760,13 +3746,6 @@
      "cache_x": "9倍"
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 11.6589,
-     "out": 34.9766,
-     "rate": 1.296
-    },
-    {
      "name": "球球Token",
      "slug": "qiuqiutoken-com",
      "in": 12.0,
@@ -3896,9 +3875,9 @@
    "slug": "uuapi-net",
    "tier": "S",
    "price": {
-    "in": 0.65,
-    "out": 2.6,
-    "rate": 0.325
+    "in": 1.2,
+    "out": 4.8,
+    "rate": 0.6
    },
    "water": "模型为真",
    "anomaly": null,
@@ -3943,6 +3922,24 @@
    "invoice": "yes",
    "invoice_note": null,
    "refund": "无手续费",
+   "bench": null
+  },
+  {
+   "name": "小丁AI",
+   "slug": "xdcn-top",
+   "tier": "S",
+   "price": {
+    "in": 0.4,
+    "out": 1.6,
+    "rate": 0.2
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "200起开、普票免费、专票3%",
+   "refund": "可退款",
    "bench": null
   },
   {
@@ -4080,16 +4077,6 @@
    }
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "tier": "B",
-   "price": {
-    "in": 1.0,
-    "out": 4.0,
-    "rate": 0.5
-   }
-  },
-  {
    "name": "球球Token",
    "slug": "qiuqiutoken-com",
    "tier": "B",
@@ -4147,6 +4134,16 @@
     "in": 2.4,
     "out": 9.6,
     "rate": 1.2
+   }
+  },
+  {
+   "name": "皮卡丘token商店",
+   "slug": "pikaqiu-shop",
+   "tier": "B",
+   "price": {
+    "in": 0.1,
+    "out": 0.4,
+    "rate": 0.05
    }
   },
   {
@@ -4290,5 +4287,5 @@
    }
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }

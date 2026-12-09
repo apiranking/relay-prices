@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 331,
+ "site_count": 330,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -239,8 +239,20 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "枢码AI",
+   "slug": "hubcodex-fun",
+   "rate": 0.06,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "深空 API",
    "slug": "xkrelay-com",
+   "rate": 0.06,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "皮卡丘token商店",
+   "slug": "pikaqiu-shop",
    "rate": 0.06,
    "model": "GPT-6.2 Sol"
   },
@@ -671,12 +683,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "rate": 0.1,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "浮生云算",
    "slug": "fushengyunsuan-cn",
    "rate": 0.1,
@@ -833,6 +839,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "H API",
+   "slug": "h-api",
+   "rate": 0.16,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "LantAPI",
    "slug": "gerlantapi",
    "rate": 0.16,
@@ -878,12 +890,6 @@
    "name": "Yourapi",
    "slug": "yourapi-cn",
    "rate": 0.175,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "H API",
-   "slug": "h-api",
-   "rate": 0.18,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -1493,12 +1499,6 @@
    "model": "GPT-6.2 Astra"
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "rate": 0.6,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "TryAllAI",
    "slug": "api-tryallai-com",
    "rate": 0.6,
@@ -1783,12 +1783,6 @@
   {
    "name": "Code Go",
    "slug": "codegoai-com",
-   "rate": 2.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Kie.ai",
-   "slug": "kie-ai",
    "rate": 2.0,
    "model": "GPT-6.2 Sol"
   },
@@ -2263,8 +2257,22 @@
      "rate": 0.06
     },
     {
+     "name": "枢码AI",
+     "slug": "hubcodex-fun",
+     "in": 0.12,
+     "out": 0.6,
+     "rate": 0.06
+    },
+    {
      "name": "深空 API",
      "slug": "xkrelay-com",
+     "in": 0.12,
+     "out": 0.6,
+     "rate": 0.06
+    },
+    {
+     "name": "皮卡丘token商店",
+     "slug": "pikaqiu-shop",
      "in": 0.12,
      "out": 0.6,
      "rate": 0.06
@@ -2669,13 +2677,6 @@
      "rate": 0.1
     },
     {
-     "name": "枢码AI",
-     "slug": "hubcodex-fun",
-     "in": 0.2,
-     "out": 1.0,
-     "rate": 0.1
-    },
-    {
      "name": "浮生云算",
      "slug": "fushengyunsuan-cn",
      "in": 0.2,
@@ -2865,6 +2866,13 @@
      "rate": 0.15
     },
     {
+     "name": "H API",
+     "slug": "h-api",
+     "in": 0.32,
+     "out": 1.6,
+     "rate": 0.16
+    },
+    {
      "name": "LantAPI",
      "slug": "gerlantapi",
      "in": 0.32,
@@ -2912,13 +2920,6 @@
      "in": 0.35,
      "out": 1.75,
      "rate": 0.175
-    },
-    {
-     "name": "H API",
-     "slug": "h-api",
-     "in": 0.36,
-     "out": 1.8,
-     "rate": 0.18
     },
     {
      "name": "Muze AI",
@@ -3628,13 +3629,6 @@
      "rate": 0.6
     },
     {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 1.2002,
-     "out": 6.0009,
-     "rate": 0.6
-    },
-    {
      "name": "TryAllAI",
      "slug": "api-tryallai-com",
      "in": 1.2,
@@ -4015,13 +4009,6 @@
     {
      "name": "Code Go",
      "slug": "codegoai-com",
-     "in": 4.0006,
-     "out": 20.0029,
-     "rate": 2.0
-    },
-    {
-     "name": "Kie.ai",
-     "slug": "kie-ai",
      "in": 4.0006,
      "out": 20.0029,
      "rate": 2.0
@@ -4551,8 +4538,22 @@
      "rate": 0.06
     },
     {
+     "name": "枢码AI",
+     "slug": "hubcodex-fun",
+     "in": 0.48,
+     "out": 2.4,
+     "rate": 0.06
+    },
+    {
      "name": "深空 API",
      "slug": "xkrelay-com",
+     "in": 0.48,
+     "out": 2.4,
+     "rate": 0.06
+    },
+    {
+     "name": "皮卡丘token商店",
+     "slug": "pikaqiu-shop",
      "in": 0.48,
      "out": 2.4,
      "rate": 0.06
@@ -5196,6 +5197,13 @@
      "rate": 0.15
     },
     {
+     "name": "H API",
+     "slug": "h-api",
+     "in": 1.28,
+     "out": 6.4,
+     "rate": 0.16
+    },
+    {
      "name": "LantAPI",
      "slug": "gerlantapi",
      "in": 1.28,
@@ -5252,13 +5260,6 @@
      "rate": 0.175
     },
     {
-     "name": "H API",
-     "slug": "h-api",
-     "in": 1.44,
-     "out": 7.2,
-     "rate": 0.18
-    },
-    {
      "name": "Muze AI",
      "slug": "api-muzeai-top",
      "in": 1.44,
@@ -5310,13 +5311,6 @@
     {
      "name": "Kuaipao API",
      "slug": "kuaipao-pro",
-     "in": 1.6,
-     "out": 8.0,
-     "rate": 0.2
-    },
-    {
-     "name": "LinkAI",
-     "slug": "linkai",
      "in": 1.6,
      "out": 8.0,
      "rate": 0.2
@@ -5418,6 +5412,14 @@
      "in": 2.0,
      "out": 10.0,
      "rate": 0.25
+    },
+    {
+     "name": "LinkAI",
+     "slug": "linkai",
+     "in": 2.0,
+     "out": 10.0,
+     "rate": 0.25,
+     "cache_x": "2倍"
     },
     {
      "name": "NowCoding - 即刻编码",
@@ -5842,13 +5844,6 @@
     {
      "name": "CC中转",
      "slug": "yancc-cloud",
-     "in": 4.8007,
-     "out": 24.0035,
-     "rate": 0.6
-    },
-    {
-     "name": "OmniaKey",
-     "slug": "omniakey",
      "in": 4.8007,
      "out": 24.0035,
      "rate": 0.6
@@ -6413,9 +6408,9 @@
    "slug": "h-api",
    "tier": "S",
    "price": {
-    "in": 0.36,
-    "out": 1.8,
-    "rate": 0.18
+    "in": 0.32,
+    "out": 1.6,
+    "rate": 0.16
    },
    "water": "模型为真",
    "anomaly": null,
@@ -6546,8 +6541,8 @@
    "anomaly": null,
    "min_topup": "¥1",
    "bonus": "$0",
-   "invoice": "no",
-   "invoice_note": null,
+   "invoice": "yes",
+   "invoice_note": "200起开、普票免费、专票3%",
    "refund": "可退款",
    "bench": {
     "model": "GPT-6.2 Sol",
@@ -6563,9 +6558,9 @@
    "slug": "hubcodex-fun",
    "tier": "S",
    "price": {
-    "in": 0.2,
-    "out": 1.0,
-    "rate": 0.1
+    "in": 0.12,
+    "out": 0.6,
+    "rate": 0.06
    },
    "water": "模型为真",
    "anomaly": null,
@@ -6744,16 +6739,6 @@
    }
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "tier": "B",
-   "price": {
-    "in": 1.2,
-    "out": 6.0,
-    "rate": 0.6
-   }
-  },
-  {
    "name": "Die Ge",
    "slug": "die-ge",
    "tier": "B",
@@ -6884,5 +6869,5 @@
    }
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }

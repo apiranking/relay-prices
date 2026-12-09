@@ -1,8 +1,8 @@
 {
  "vendor": "Claude Code",
- "site_count": 342,
+ "site_count": 340,
  "min_rate": 0.015,
- "median_rate": 0.464,
+ "median_rate": 0.456,
  "sites": [
   {
    "name": "MiloRouter",
@@ -593,12 +593,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "H API",
-   "slug": "h-api",
-   "rate": 0.2,
-   "model": "Claude Sonnet 5.5"
-  },
-  {
    "name": "Moyuu",
    "slug": "moyuu-cc",
    "rate": 0.2,
@@ -743,6 +737,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "皮卡丘token商店",
+   "slug": "pikaqiu-shop",
+   "rate": 0.25,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "TokenDuo",
    "slug": "tokenduo-cc",
    "rate": 0.251,
@@ -763,6 +763,12 @@
   {
    "name": "API SPACE",
    "slug": "apispace-top",
+   "rate": 0.3,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "H API",
+   "slug": "h-api",
    "rate": 0.3,
    "model": "Claude Opus 5.5"
   },
@@ -959,12 +965,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "UU API",
-   "slug": "uuapi-net",
-   "rate": 0.4,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "WAWA ZZ API",
    "slug": "wawazz-xyz",
    "rate": 0.4,
@@ -1099,6 +1099,12 @@
   {
    "name": "UNIKEY",
    "slug": "getunikey-ai",
+   "rate": 0.5,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "UU API",
+   "slug": "uuapi-net",
    "rate": 0.5,
    "model": "Claude Opus 5.5"
   },
@@ -1715,18 +1721,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "rate": 1.867,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "Yili API",
-   "slug": "api-yili-top",
-   "rate": 1.867,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "CoreCode",
    "slug": "corecode-live",
    "rate": 1.9,
@@ -1765,12 +1759,6 @@
   {
    "name": "BigModel",
    "slug": "bigmodel-ltd",
-   "rate": 2.667,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "Kie.ai",
-   "slug": "kie-ai",
    "rate": 2.667,
    "model": "Claude Opus 5.5"
   },
@@ -2062,7 +2050,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.5,
+   "median_rate": 0.484,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -2896,6 +2884,13 @@
      "rate": 0.25
     },
     {
+     "name": "皮卡丘token商店",
+     "slug": "pikaqiu-shop",
+     "in": 1.0,
+     "out": 5.0,
+     "rate": 0.25
+    },
+    {
      "name": "TokenDuo",
      "slug": "tokenduo-cc",
      "in": 1.003,
@@ -2907,8 +2902,7 @@
      "slug": "openox",
      "in": 1.1588,
      "out": 5.7942,
-     "rate": 0.29,
-     "cache_x": "2倍"
+     "rate": 0.29
     },
     {
      "name": "AI神鸡",
@@ -3170,13 +3164,6 @@
      "rate": 0.4
     },
     {
-     "name": "UU API",
-     "slug": "uuapi-net",
-     "in": 1.6,
-     "out": 8.0,
-     "rate": 0.4
-    },
-    {
      "name": "WAWA ZZ API",
      "slug": "wawazz-xyz",
      "in": 1.6,
@@ -3321,6 +3308,13 @@
      "slug": "getunikey-ai",
      "in": 2.0,
      "out": 40.0,
+     "rate": 0.5
+    },
+    {
+     "name": "UU API",
+     "slug": "uuapi-net",
+     "in": 2.0,
+     "out": 10.0,
      "rate": 0.5
     },
     {
@@ -4052,20 +4046,6 @@
      "rate": 1.814
     },
     {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 7.4678,
-     "out": 37.3388,
-     "rate": 1.867
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 7.4678,
-     "out": 37.3388,
-     "rate": 1.867
-    },
-    {
      "name": "ZeroCode",
      "slug": "zerocode-sbs",
      "in": 7.5,
@@ -4131,13 +4111,6 @@
     {
      "name": "BigModel",
      "slug": "bigmodel-ltd",
-     "in": 10.6682,
-     "out": 53.3412,
-     "rate": 2.667
-    },
-    {
-     "name": "Kie.ai",
-     "slug": "kie-ai",
      "in": 10.6682,
      "out": 53.3412,
      "rate": 2.667
@@ -4960,8 +4933,7 @@
      "slug": "xdcn-top",
      "in": 0.3,
      "out": 1.5,
-     "rate": 0.15,
-     "cache_x": "2倍"
+     "rate": 0.15
     },
     {
      "name": "汪汪の中转站",
@@ -5090,14 +5062,6 @@
      "rate": 0.2
     },
     {
-     "name": "H API",
-     "slug": "h-api",
-     "in": 0.4,
-     "out": 2.0,
-     "rate": 0.2,
-     "cache_x": "2倍"
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.4,
@@ -5203,6 +5167,13 @@
      "rate": 0.25
     },
     {
+     "name": "皮卡丘token商店",
+     "slug": "pikaqiu-shop",
+     "in": 0.5,
+     "out": 2.5,
+     "rate": 0.25
+    },
+    {
      "name": "TokenDuo",
      "slug": "tokenduo-cc",
      "in": 0.5015,
@@ -5214,8 +5185,7 @@
      "slug": "openox",
      "in": 0.5794,
      "out": 2.8971,
-     "rate": 0.29,
-     "cache_x": "2倍"
+     "rate": 0.29
     },
     {
      "name": "AI神鸡",
@@ -5223,6 +5193,14 @@
      "in": 0.6,
      "out": 3.0,
      "rate": 0.3
+    },
+    {
+     "name": "H API",
+     "slug": "h-api",
+     "in": 0.6,
+     "out": 3.0,
+     "rate": 0.3,
+     "cache_x": "2倍"
     },
     {
      "name": "Krisphyn API",
@@ -5477,6 +5455,14 @@
      "rate": 0.467
     },
     {
+     "name": "APINebula",
+     "slug": "apinebula-com",
+     "in": 1.0,
+     "out": 5.0,
+     "rate": 0.5,
+     "cache_x": "2倍"
+    },
+    {
      "name": "Claude API",
      "slug": "claude-api-org",
      "in": 1.0,
@@ -5517,6 +5503,14 @@
      "in": 1.0,
      "out": 5.0,
      "rate": 0.5
+    },
+    {
+     "name": "UU API",
+     "slug": "uuapi-net",
+     "in": 1.0,
+     "out": 5.0,
+     "rate": 0.5,
+     "cache_x": "2倍"
     },
     {
      "name": "deepkey",
@@ -6140,14 +6134,6 @@
      "rate": 1.5
     },
     {
-     "name": "APINebula",
-     "slug": "apinebula-com",
-     "in": 3.2,
-     "out": 16.0,
-     "rate": 1.6,
-     "cache_x": "2倍"
-    },
-    {
      "name": "Codeagent API",
      "slug": "codeagent-cloud",
      "in": 3.2,
@@ -6176,14 +6162,6 @@
      "rate": 1.667
     },
     {
-     "name": "UU API",
-     "slug": "uuapi-net",
-     "in": 3.4,
-     "out": 17.0,
-     "rate": 1.7,
-     "cache_x": "2倍"
-    },
-    {
      "name": "Xcode",
      "slug": "xcode-best",
      "in": 3.4,
@@ -6196,21 +6174,6 @@
      "in": 3.4,
      "out": 17.0,
      "rate": 1.7
-    },
-    {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 3.7339,
-     "out": 18.6694,
-     "rate": 1.867,
-     "cache_x": "2倍"
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 3.7339,
-     "out": 18.6694,
-     "rate": 1.867
     },
     {
      "name": "CoreCode",
@@ -6261,13 +6224,6 @@
      "in": 4.6674,
      "out": 23.3368,
      "rate": 2.334
-    },
-    {
-     "name": "Kie.ai",
-     "slug": "kie-ai",
-     "in": 5.3341,
-     "out": 26.6706,
-     "rate": 2.667
     },
     {
      "name": "Lanln",
@@ -6670,16 +6626,6 @@
    "wait_s": 2.5
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存优秀",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 4.5
-  },
-  {
    "name": "LinksAPI",
    "slug": "linksapi",
    "model": "Claude Opus 5.5",
@@ -6691,13 +6637,23 @@
   },
   {
    "name": "皮卡丘token商店",
-   "slug": null,
+   "slug": "pikaqiu-shop",
    "model": "Claude Opus 5.5",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 3.5
+  },
+  {
+   "name": "OmniaKey",
+   "slug": null,
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 4.5
   },
   {
    "name": "ByteCat",
@@ -6757,9 +6713,9 @@
    "slug": "uuapi-net",
    "tier": "S",
    "price": {
-    "in": 1.6,
-    "out": 8.0,
-    "rate": 0.4
+    "in": 2.0,
+    "out": 10.0,
+    "rate": 0.5
    },
    "water": "模型为真",
    "anomaly": null,
@@ -6915,8 +6871,8 @@
    "anomaly": null,
    "min_topup": "¥1",
    "bonus": "$0",
-   "invoice": "no",
-   "invoice_note": null,
+   "invoice": "yes",
+   "invoice_note": "200起开、普票免费、专票3%",
    "refund": "可退款",
    "bench": {
     "model": "Claude Opus 5.5",
@@ -7113,16 +7069,6 @@
    }
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "tier": "B",
-   "price": {
-    "in": 7.47,
-    "out": 37.34,
-    "rate": 1.867
-   }
-  },
-  {
    "name": "Die Ge",
    "slug": "die-ge",
    "tier": "B",
@@ -7241,7 +7187,17 @@
     "out": 1.6,
     "rate": 0.08
    }
+  },
+  {
+   "name": "皮卡丘token商店",
+   "slug": "pikaqiu-shop",
+   "tier": "B",
+   "price": {
+    "in": 1.0,
+    "out": 5.0,
+    "rate": 0.25
+   }
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
