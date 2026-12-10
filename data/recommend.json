@@ -66,16 +66,6 @@
    }
   },
   {
-   "name": "LinkAI",
-   "slug": "linkai",
-   "rates": {
-    "claude": 0.3,
-    "openai": 0.04,
-    "grok": 0.3,
-    "gemini": 0.3
-   }
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "rates": {
@@ -83,6 +73,16 @@
     "openai": 0.39,
     "grok": 0.5,
     "gemini": 0.4
+   }
+  },
+  {
+   "name": "LinkAI",
+   "slug": "linkai",
+   "rates": {
+    "claude": 0.3,
+    "openai": 0.04,
+    "grok": 0.3,
+    "gemini": 0.3
    }
   },
   {
@@ -127,14 +127,14 @@
    }
   },
   {
-   "name": "LantAPI",
-   "slug": "gerlantapi",
+   "name": "A6API",
+   "slug": "a6api",
    "rates": {
-    "claude": 0.8,
-    "openai": 0.16,
-    "grok": 0.1,
-    "gemini": 0.8,
-    "deepseek": 0.45
+    "claude": 0.047,
+    "openai": 0.009,
+    "gemini": 0.079,
+    "grok": 0.004,
+    "deepseek": 0.006
    }
   },
   {
@@ -145,14 +145,12 @@
    }
   },
   {
-   "name": "深空 API",
-   "slug": "xkrelay-com",
+   "name": "云影 API",
+   "slug": "yyapi-cloud",
    "rates": {
-    "claude": 0.2,
-    "openai": 0.048,
-    "gemini": 0.2,
-    "grok": 0.2,
-    "deepseek": 0.2
+    "claude": 0.15,
+    "gemini": 0.7,
+    "openai": 0.08
    }
   },
   {
@@ -218,6 +216,28 @@
    }
   },
   {
+   "name": "深空 API",
+   "slug": "xkrelay-com",
+   "rates": {
+    "claude": 0.2,
+    "openai": 0.048,
+    "gemini": 0.2,
+    "grok": 0.2,
+    "deepseek": 0.2
+   }
+  },
+  {
+   "name": "LantAPI",
+   "slug": "gerlantapi",
+   "rates": {
+    "claude": 0.8,
+    "openai": 0.16,
+    "grok": 0.1,
+    "gemini": 0.8,
+    "deepseek": 0.45
+   }
+  },
+  {
    "name": "Hi-Code",
    "slug": "hi-code-cc",
    "rates": {
@@ -274,6 +294,17 @@
    }
   },
   {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "rates": {
+    "claude": 1.867,
+    "openai": 0.6,
+    "gemini": 2.0,
+    "grok": 10.668,
+    "deepseek": 0.322
+   }
+  },
+  {
    "name": "Die Ge",
    "slug": "die-ge",
    "rates": {
@@ -282,39 +313,7 @@
     "gemini": 0.5,
     "grok": 1.0
    }
-  },
-  {
-   "name": "球球Token",
-   "slug": "qiuqiutoken-com",
-   "rates": {
-    "gemini": 1.0,
-    "claude": 0.7,
-    "openai": 0.32,
-    "grok": 0.25,
-    "deepseek": 1.0
-   }
-  },
-  {
-   "name": "三头牛",
-   "slug": "36niu-com",
-   "rates": {
-    "claude": 0.667,
-    "openai": 1.334,
-    "grok": 1.334,
-    "gemini": 0.667,
-    "deepseek": 0.905
-   }
-  },
-  {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "rates": {
-    "openai": 0.12,
-    "claude": 0.18,
-    "deepseek": 0.525,
-    "grok": 0.75
-   }
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }

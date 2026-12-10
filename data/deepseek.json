@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 201,
+ "site_count": 203,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -701,6 +701,12 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "rate": 0.322,
+   "model": "DeepSeek V4 Pro"
+  },
+  {
    "name": "SoleAPI",
    "slug": "soleapi-com",
    "rate": 0.325,
@@ -793,6 +799,12 @@
   {
    "name": "4Router",
    "slug": "4router-net",
+   "rate": 0.4,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
+   "name": "Kie.ai",
+   "slug": "kie-ai",
    "rate": 0.4,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -1216,7 +1228,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.25,
+   "median_rate": 0.263,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -2120,6 +2132,13 @@
      "rate": 0.4
     },
     {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
+     "in": 0.8001,
+     "out": 3.1671,
+     "rate": 0.4
+    },
+    {
      "name": "LinkAGI",
      "slug": "api-linktoagi-com",
      "in": 0.8,
@@ -2222,6 +2241,13 @@
      "slug": "novai-su",
      "in": 1.0,
      "out": 4.0,
+     "rate": 0.5
+    },
+    {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 1.0001,
+     "out": 4.0006,
      "rate": 0.5
     },
     {
@@ -3324,6 +3350,14 @@
      "rate": 0.3
     },
     {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 2.9004,
+     "out": 5.8009,
+     "rate": 0.322,
+     "cache_x": "0.25倍"
+    },
+    {
      "name": "SoleAPI",
      "slug": "soleapi-com",
      "in": 2.93,
@@ -3997,23 +4031,13 @@
    "bench": null
   },
   {
-   "name": "LantAPI",
-   "slug": "gerlantapi",
+   "name": "A6API",
+   "slug": "a6api",
    "tier": "B",
    "price": {
-    "in": 0.9,
-    "out": 3.6,
-    "rate": 0.45
-   }
-  },
-  {
-   "name": "深空 API",
-   "slug": "xkrelay-com",
-   "tier": "B",
-   "price": {
-    "in": 0.4,
-    "out": 1.6,
-    "rate": 0.2
+    "in": 0.01,
+    "out": 0.05,
+    "rate": 0.006
    }
   },
   {
@@ -4034,6 +4058,26 @@
     "in": 0.49,
     "out": 1.98,
     "rate": 0.247
+   }
+  },
+  {
+   "name": "深空 API",
+   "slug": "xkrelay-com",
+   "tier": "B",
+   "price": {
+    "in": 0.4,
+    "out": 1.6,
+    "rate": 0.2
+   }
+  },
+  {
+   "name": "LantAPI",
+   "slug": "gerlantapi",
+   "tier": "B",
+   "price": {
+    "in": 0.9,
+    "out": 3.6,
+    "rate": 0.45
    }
   },
   {
@@ -4077,6 +4121,16 @@
    }
   },
   {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "tier": "B",
+   "price": {
+    "in": 1.0,
+    "out": 4.0,
+    "rate": 0.5
+   }
+  },
+  {
    "name": "球球Token",
    "slug": "qiuqiutoken-com",
    "tier": "B",
@@ -4104,16 +4158,6 @@
     "in": 1.35,
     "out": 5.4,
     "rate": 0.675
-   }
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "tier": "B",
-   "price": {
-    "in": 0.01,
-    "out": 0.05,
-    "rate": 0.006
    }
   },
   {
@@ -4287,5 +4331,5 @@
    }
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }

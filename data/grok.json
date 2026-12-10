@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 196,
+ "site_count": 198,
  "min_rate": 0.004,
  "median_rate": 0.25,
  "sites": [
@@ -1031,6 +1031,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "Kie.ai",
+   "slug": "kie-ai",
+   "rate": 2.667,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "Lanln",
    "slug": "venlacy-com",
    "rate": 2.8,
@@ -1137,6 +1143,12 @@
    "slug": "api-sbbbbbbbbb-xyz",
    "rate": 8.335,
    "model": "Grok 4.5"
+  },
+  {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "rate": 10.668,
+   "model": "Grok 4.7"
   },
   {
    "name": "V-API",
@@ -2391,6 +2403,13 @@
      "rate": 2.0
     },
     {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
+     "in": 5.3341,
+     "out": 16.0024,
+     "rate": 2.667
+    },
+    {
      "name": "Lanln",
      "slug": "venlacy-com",
      "in": 5.6,
@@ -2508,6 +2527,13 @@
      "in": 16.56,
      "out": 49.68,
      "rate": 8.28
+    },
+    {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 21.3365,
+     "out": 64.0094,
+     "rate": 10.668
     },
     {
      "name": "V-API",
@@ -2894,6 +2920,13 @@
      "rate": 8.335
     },
     {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 21.3365,
+     "out": 64.0094,
+     "rate": 10.668
+    },
+    {
      "name": "Sublyx",
      "slug": "sublyx",
      "in": 30.0044,
@@ -3229,6 +3262,13 @@
      "rate": 8.335
     },
     {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 21.3365,
+     "out": 64.0094,
+     "rate": 10.668
+    },
+    {
      "name": "Sublyx",
      "slug": "sublyx",
      "in": 30.0044,
@@ -3320,24 +3360,6 @@
    "bench": null
   },
   {
-   "name": "LinkAI",
-   "slug": "linkai",
-   "tier": "S",
-   "price": {
-    "in": 0.6,
-    "out": 1.8,
-    "rate": 0.3
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥5",
-   "bonus": "进群赠送",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
-   "refund": "无手续费",
-   "bench": null
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -3352,6 +3374,24 @@
    "bonus": null,
    "invoice": "yes",
    "invoice_note": null,
+   "refund": "无手续费",
+   "bench": null
+  },
+  {
+   "name": "LinkAI",
+   "slug": "linkai",
+   "tier": "S",
+   "price": {
+    "in": 0.6,
+    "out": 1.8,
+    "rate": 0.3
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥5",
+   "bonus": "进群赠送",
+   "invoice": "yes",
+   "invoice_note": "200元起开",
    "refund": "无手续费",
    "bench": null
   },
@@ -3406,23 +3446,13 @@
    "bench": null
   },
   {
-   "name": "LantAPI",
-   "slug": "gerlantapi",
+   "name": "A6API",
+   "slug": "a6api",
    "tier": "B",
    "price": {
-    "in": 0.32,
-    "out": 0.96,
-    "rate": 0.16
-   }
-  },
-  {
-   "name": "深空 API",
-   "slug": "xkrelay-com",
-   "tier": "B",
-   "price": {
-    "in": 0.4,
-    "out": 1.2,
-    "rate": 0.2
+    "in": 0.01,
+    "out": 0.02,
+    "rate": 0.004
    }
   },
   {
@@ -3456,6 +3486,26 @@
    }
   },
   {
+   "name": "深空 API",
+   "slug": "xkrelay-com",
+   "tier": "B",
+   "price": {
+    "in": 0.4,
+    "out": 1.2,
+    "rate": 0.2
+   }
+  },
+  {
+   "name": "LantAPI",
+   "slug": "gerlantapi",
+   "tier": "B",
+   "price": {
+    "in": 0.32,
+    "out": 0.96,
+    "rate": 0.16
+   }
+  },
+  {
    "name": "Hi-Code",
    "slug": "hi-code-cc",
    "tier": "B",
@@ -3483,6 +3533,16 @@
     "in": 2.4,
     "out": 7.2,
     "rate": 1.2
+   }
+  },
+  {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "tier": "B",
+   "price": {
+    "in": 21.34,
+    "out": 64.01,
+    "rate": 10.668
    }
   },
   {
@@ -3523,16 +3583,6 @@
     "in": 1.5,
     "out": 9.0,
     "rate": 0.75
-   }
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "tier": "B",
-   "price": {
-    "in": 0.01,
-    "out": 0.02,
-    "rate": 0.004
    }
   },
   {
@@ -3646,5 +3696,5 @@
    }
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }

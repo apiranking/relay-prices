@@ -1,8 +1,8 @@
 {
  "vendor": "Claude Code",
- "site_count": 340,
+ "site_count": 341,
  "min_rate": 0.015,
- "median_rate": 0.456,
+ "median_rate": 0.467,
  "sites": [
   {
    "name": "MiloRouter",
@@ -1013,12 +1013,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "DawCode",
-   "slug": "dawclaudecode-com",
-   "rate": 0.45,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "ZeroCat",
    "slug": "zero-cat",
    "rate": 0.45,
@@ -1721,6 +1715,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "rate": 1.867,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "CoreCode",
    "slug": "corecode-live",
    "rate": 1.9,
@@ -1759,6 +1759,12 @@
   {
    "name": "BigModel",
    "slug": "bigmodel-ltd",
+   "rate": 2.667,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "Kie.ai",
+   "slug": "kie-ai",
    "rate": 2.667,
    "model": "Claude Opus 5.5"
   },
@@ -2050,7 +2056,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.484,
+   "median_rate": 0.5,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -3220,13 +3226,6 @@
      "rate": 0.42
     },
     {
-     "name": "DawCode",
-     "slug": "dawclaudecode-com",
-     "in": 1.8,
-     "out": 9.0,
-     "rate": 0.45
-    },
-    {
      "name": "Micu",
      "slug": "micuapi-ai",
      "in": 1.8,
@@ -4046,6 +4045,13 @@
      "rate": 1.814
     },
     {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 7.4678,
+     "out": 37.3388,
+     "rate": 1.867
+    },
+    {
      "name": "ZeroCode",
      "slug": "zerocode-sbs",
      "in": 7.5,
@@ -4111,6 +4117,13 @@
     {
      "name": "BigModel",
      "slug": "bigmodel-ltd",
+     "in": 10.6682,
+     "out": 53.3412,
+     "rate": 2.667
+    },
+    {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
      "in": 10.6682,
      "out": 53.3412,
      "rate": 2.667
@@ -5413,13 +5426,6 @@
      "rate": 0.42
     },
     {
-     "name": "DawCode",
-     "slug": "dawclaudecode-com",
-     "in": 0.9,
-     "out": 4.5,
-     "rate": 0.45
-    },
-    {
      "name": "ZeroCat",
      "slug": "zero-cat",
      "in": 0.9,
@@ -6176,6 +6182,14 @@
      "rate": 1.7
     },
     {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 3.7339,
+     "out": 18.6694,
+     "rate": 1.867,
+     "cache_x": "2倍"
+    },
+    {
      "name": "CoreCode",
      "slug": "corecode-live",
      "in": 3.8,
@@ -6224,6 +6238,13 @@
      "in": 4.6674,
      "out": 23.3368,
      "rate": 2.334
+    },
+    {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
+     "in": 5.3341,
+     "out": 26.6706,
+     "rate": 2.667
     },
     {
      "name": "Lanln",
@@ -6536,16 +6557,6 @@
    "wait_s": 6.1
   },
   {
-   "name": "LinkAI",
-   "slug": "linkai",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存优秀",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 7.1
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "model": "Claude Opus 5.5",
@@ -6554,6 +6565,16 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 3.4
+  },
+  {
+   "name": "LinkAI",
+   "slug": "linkai",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 7.1
   },
   {
    "name": "小丁AI",
@@ -6626,6 +6647,16 @@
    "wait_s": 2.5
   },
   {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 4.5
+  },
+  {
    "name": "LinksAPI",
    "slug": "linksapi",
    "model": "Claude Opus 5.5",
@@ -6644,16 +6675,6 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 3.5
-  },
-  {
-   "name": "OmniaKey",
-   "slug": null,
-   "model": "Claude Opus 5.5",
-   "cache": "缓存优秀",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 4.5
   },
   {
    "name": "ByteCat",
@@ -6809,31 +6830,6 @@
    }
   },
   {
-   "name": "LinkAI",
-   "slug": "linkai",
-   "tier": "S",
-   "price": {
-    "in": 1.2,
-    "out": 6.0,
-    "rate": 0.3
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥5",
-   "bonus": "进群赠送",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
-   "refund": "无手续费",
-   "bench": {
-    "model": "Claude Opus 5.5",
-    "billing": "完全对得上",
-    "billing_color": "good",
-    "cache": "缓存优秀",
-    "cache_color": "good",
-    "wait_s": 7.1
-   }
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -6856,6 +6852,31 @@
     "cache": "缓存优秀",
     "cache_color": "good",
     "wait_s": 3.4
+   }
+  },
+  {
+   "name": "LinkAI",
+   "slug": "linkai",
+   "tier": "S",
+   "price": {
+    "in": 1.2,
+    "out": 6.0,
+    "rate": 0.3
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥5",
+   "bonus": "进群赠送",
+   "invoice": "yes",
+   "invoice_note": "200元起开",
+   "refund": "无手续费",
+   "bench": {
+    "model": "Claude Opus 5.5",
+    "billing": "完全对得上",
+    "billing_color": "good",
+    "cache": "缓存优秀",
+    "cache_color": "good",
+    "wait_s": 7.1
    }
   },
   {
@@ -6959,23 +6980,23 @@
    }
   },
   {
-   "name": "LantAPI",
-   "slug": "gerlantapi",
+   "name": "A6API",
+   "slug": "a6api",
    "tier": "B",
    "price": {
-    "in": 3.2,
-    "out": 16.0,
-    "rate": 0.8
+    "in": 0.26,
+    "out": 1.31,
+    "rate": 0.065
    }
   },
   {
-   "name": "深空 API",
-   "slug": "xkrelay-com",
+   "name": "云影 API",
+   "slug": "yyapi-cloud",
    "tier": "B",
    "price": {
-    "in": 0.8,
-    "out": 4.0,
-    "rate": 0.2
+    "in": 0.6,
+    "out": 3.0,
+    "rate": 0.15
    }
   },
   {
@@ -7039,6 +7060,26 @@
    }
   },
   {
+   "name": "深空 API",
+   "slug": "xkrelay-com",
+   "tier": "B",
+   "price": {
+    "in": 0.8,
+    "out": 4.0,
+    "rate": 0.2
+   }
+  },
+  {
+   "name": "LantAPI",
+   "slug": "gerlantapi",
+   "tier": "B",
+   "price": {
+    "in": 3.2,
+    "out": 16.0,
+    "rate": 0.8
+   }
+  },
+  {
    "name": "Hi-Code",
    "slug": "hi-code-cc",
    "tier": "B",
@@ -7066,6 +7107,16 @@
     "in": 7.6,
     "out": 38.0,
     "rate": 1.9
+   }
+  },
+  {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "tier": "B",
+   "price": {
+    "in": 7.47,
+    "out": 37.34,
+    "rate": 1.867
    }
   },
   {
@@ -7106,16 +7157,6 @@
     "in": 0.72,
     "out": 3.6,
     "rate": 0.18
-   }
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "tier": "B",
-   "price": {
-    "in": 0.26,
-    "out": 1.31,
-    "rate": 0.065
    }
   },
   {
@@ -7187,17 +7228,7 @@
     "out": 1.6,
     "rate": 0.08
    }
-  },
-  {
-   "name": "皮卡丘token商店",
-   "slug": "pikaqiu-shop",
-   "tier": "B",
-   "price": {
-    "in": 1.0,
-    "out": 5.0,
-    "rate": 0.25
-   }
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }

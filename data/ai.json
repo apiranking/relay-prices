@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 433,
+ "site_count": 437,
  "rows": [
   {
    "name": "12API",
@@ -310,6 +310,17 @@
    }
   },
   {
+   "name": "Kie.ai",
+   "slug": "kie-ai",
+   "rates": {
+    "claude": 2.667,
+    "gemini": 1.0,
+    "grok": 2.667,
+    "openai": 0.4,
+    "deepseek": 0.4
+   }
+  },
+  {
    "name": "KiosAPI",
    "slug": "kiosapi-com",
    "rates": {
@@ -505,6 +516,17 @@
     "grok": 6.668,
     "gemini": 3.334,
     "deepseek": 1.0
+   }
+  },
+  {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "rates": {
+    "claude": 1.867,
+    "openai": 0.6,
+    "gemini": 2.0,
+    "grok": 10.668,
+    "deepseek": 0.322
    }
   },
   {
@@ -2268,15 +2290,6 @@
    }
   },
   {
-   "name": "DawCode",
-   "slug": "dawclaudecode-com",
-   "rates": {
-    "claude": 0.45,
-    "openai": 0.3,
-    "gemini": 1.0
-   }
-  },
-  {
    "name": "EastX",
    "slug": "eastx-ai",
    "rates": {
@@ -3933,6 +3946,13 @@
    }
   },
   {
+   "name": "luccc",
+   "slug": "api-luccc-uk",
+   "rates": {
+    "openai": 0.2
+   }
+  },
+  {
    "name": "xeduapi",
    "slug": "xeduapi-com",
    "rates": {
@@ -3965,6 +3985,13 @@
    "slug": "gensoukyou-xyz",
    "rates": {
     "deepseek": 0.2
+   }
+  },
+  {
+   "name": "幻龙科技API",
+   "slug": "huanlong-dpdns-org",
+   "rates": {
+    "openai": 1.0
    }
   },
   {
@@ -4029,6 +4056,13 @@
    "rates": {
     "openai": 0.361
    }
+  },
+  {
+   "name": "通API",
+   "slug": "tongapi-com",
+   "rates": {
+    "openai": 1.0
+   }
   }
  ],
  "ranking": [
@@ -4089,20 +4123,6 @@
    "bench": null
   },
   {
-   "name": "LinkAI",
-   "slug": "linkai",
-   "tier": "S",
-   "price": null,
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥5",
-   "bonus": "进群赠送",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
-   "refund": "无手续费",
-   "bench": null
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -4113,6 +4133,20 @@
    "bonus": null,
    "invoice": "yes",
    "invoice_note": null,
+   "refund": "无手续费",
+   "bench": null
+  },
+  {
+   "name": "LinkAI",
+   "slug": "linkai",
+   "tier": "S",
+   "price": null,
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥5",
+   "bonus": "进群赠送",
+   "invoice": "yes",
+   "invoice_note": "200元起开",
    "refund": "无手续费",
    "bench": null
   },
@@ -4173,5 +4207,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }

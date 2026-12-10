@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 259,
+ "site_count": 260,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -1031,14 +1031,14 @@
    "model": "Gemini 4 Neon"
   },
   {
-   "name": "DawCode",
-   "slug": "dawclaudecode-com",
+   "name": "Dualseason API",
+   "slug": "dualseason-com",
    "rate": 1.0,
    "model": "Gemini 4 Neon"
   },
   {
-   "name": "Dualseason API",
-   "slug": "dualseason-com",
+   "name": "Kie.ai",
+   "slug": "kie-ai",
    "rate": 1.0,
    "model": "Gemini 4 Neon"
   },
@@ -1267,6 +1267,12 @@
   {
    "name": "FlyRouter",
    "slug": "flyrouter-ai",
+   "rate": 2.0,
+   "model": "Gemini 3.8 Flash"
+  },
+  {
+   "name": "OmniaKey",
+   "slug": "omniakey",
    "rate": 2.0,
    "model": "Gemini 3.8 Flash"
   },
@@ -2636,13 +2642,6 @@
      "rate": 1.0
     },
     {
-     "name": "DawCode",
-     "slug": "dawclaudecode-com",
-     "in": 3.0,
-     "out": 15.0,
-     "rate": 1.0
-    },
-    {
      "name": "Dualseason API",
      "slug": "dualseason-com",
      "in": 3.0,
@@ -2654,6 +2653,13 @@
      "slug": "tryflux-net",
      "in": 3.0,
      "out": 15.0,
+     "rate": 1.0
+    },
+    {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
+     "in": 3.0004,
+     "out": 15.0022,
      "rate": 1.0
     },
     {
@@ -3117,6 +3123,13 @@
      "in": 10.5,
      "out": 52.5,
      "rate": 3.5
+    },
+    {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 10.6676,
+     "out": 53.3379,
+     "rate": 3.556
     },
     {
      "name": "小红马AIGS",
@@ -3972,13 +3985,6 @@
      "rate": 1.0
     },
     {
-     "name": "DawCode",
-     "slug": "dawclaudecode-com",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 1.0
-    },
-    {
      "name": "Dualseason API",
      "slug": "dualseason-com",
      "in": 2.0,
@@ -4425,6 +4431,20 @@
      "in": 5.2008,
      "out": 26.0038,
      "rate": 2.6
+    },
+    {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
+     "in": 5.3341,
+     "out": 26.6706,
+     "rate": 2.667
+    },
+    {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 5.3341,
+     "out": 26.6706,
+     "rate": 2.667
     },
     {
      "name": "V-API",
@@ -5449,13 +5469,6 @@
      "rate": 1.0
     },
     {
-     "name": "DawCode",
-     "slug": "dawclaudecode-com",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 1.0
-    },
-    {
      "name": "Dualseason API",
      "slug": "dualseason-com",
      "in": 2.0,
@@ -5868,6 +5881,20 @@
      "in": 5.2008,
      "out": 26.0038,
      "rate": 2.6
+    },
+    {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
+     "in": 5.3341,
+     "out": 26.6706,
+     "rate": 2.667
+    },
+    {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 5.3341,
+     "out": 26.6706,
+     "rate": 2.667
     },
     {
      "name": "V-API",
@@ -6926,13 +6953,6 @@
      "rate": 1.0
     },
     {
-     "name": "DawCode",
-     "slug": "dawclaudecode-com",
-     "in": 2.0,
-     "out": 12.0,
-     "rate": 1.0
-    },
-    {
      "name": "Dualseason API",
      "slug": "dualseason-com",
      "in": 2.0,
@@ -7215,6 +7235,13 @@
     {
      "name": "DIT.ai",
      "slug": "dit-ai",
+     "in": 5.3341,
+     "out": 32.0047,
+     "rate": 2.667
+    },
+    {
+     "name": "OmniaKey",
+     "slug": "omniakey",
      "in": 5.3341,
      "out": 32.0047,
      "rate": 2.667
@@ -8234,6 +8261,13 @@
      "rate": 1.0
     },
     {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
+     "in": 1.5002,
+     "out": 7.5011,
+     "rate": 1.0
+    },
+    {
      "name": "Kuaipao API",
      "slug": "kuaipao-pro",
      "in": 1.5,
@@ -8514,6 +8548,13 @@
      "rate": 3.334
     },
     {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 5.3341,
+     "out": 26.6706,
+     "rate": 3.556
+    },
+    {
      "name": "小红马AIGS",
      "slug": "aigs-cc",
      "in": 5.4,
@@ -8596,7 +8637,7 @@
    "model_key": "gemini-3.8-flash",
    "price_slug": "gemini-3-8-flash",
    "label": "Gemini 3.8 Flash",
-   "median_rate": 0.3,
+   "median_rate": 0.303,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -9451,6 +9492,13 @@
      "rate": 1.0
     },
     {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
+     "in": 1.5002,
+     "out": 7.5011,
+     "rate": 1.0
+    },
+    {
      "name": "Kuaipao API",
      "slug": "kuaipao-pro",
      "in": 1.5,
@@ -9593,6 +9641,13 @@
     {
      "name": "FlyRouter",
      "slug": "flyrouter-ai",
+     "in": 3.0004,
+     "out": 15.0022,
+     "rate": 2.0
+    },
+    {
+     "name": "OmniaKey",
+     "slug": "omniakey",
      "in": 3.0004,
      "out": 15.0022,
      "rate": 2.0
@@ -9989,13 +10044,6 @@
      "rate": 1.0
     },
     {
-     "name": "DawCode",
-     "slug": "dawclaudecode-com",
-     "in": 1.5,
-     "out": 9.0,
-     "rate": 1.0
-    },
-    {
      "name": "Dualseason API",
      "slug": "dualseason-com",
      "in": 1.5,
@@ -10122,6 +10170,13 @@
      "rate": 2.0
     },
     {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 3.0004,
+     "out": 18.0027,
+     "rate": 2.0
+    },
+    {
      "name": "OneChats",
      "slug": "chatapi-onechats-top",
      "in": 3.0,
@@ -10232,7 +10287,7 @@
    "model_key": "gemini-3.7-flash",
    "price_slug": "gemini-3-7-flash",
    "label": "Gemini 3.7 Flash",
-   "median_rate": 0.35,
+   "median_rate": 0.4,
    "own_page": false,
    "current": false,
    "official_in": 1.5,
@@ -10366,6 +10421,13 @@
      "rate": 1.262
     },
     {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 3.0004,
+     "out": 15.0022,
+     "rate": 2.0
+    },
+    {
      "name": "corealgos",
      "slug": "corealgos",
      "in": 3.0004,
@@ -10457,24 +10519,6 @@
    "bench": null
   },
   {
-   "name": "LinkAI",
-   "slug": "linkai",
-   "tier": "S",
-   "price": {
-    "in": 2.4,
-    "out": 12.0,
-    "rate": 0.8
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥5",
-   "bonus": "进群赠送",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
-   "refund": "无手续费",
-   "bench": null
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -10489,6 +10533,24 @@
    "bonus": null,
    "invoice": "yes",
    "invoice_note": null,
+   "refund": "无手续费",
+   "bench": null
+  },
+  {
+   "name": "LinkAI",
+   "slug": "linkai",
+   "tier": "S",
+   "price": {
+    "in": 2.4,
+    "out": 12.0,
+    "rate": 0.8
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥5",
+   "bonus": "进群赠送",
+   "invoice": "yes",
+   "invoice_note": "200元起开",
    "refund": "无手续费",
    "bench": null
   },
@@ -10561,23 +10623,23 @@
    "bench": null
   },
   {
-   "name": "LantAPI",
-   "slug": "gerlantapi",
+   "name": "A6API",
+   "slug": "a6api",
    "tier": "B",
    "price": {
-    "in": 3.2,
-    "out": 16.0,
-    "rate": 1.067
+    "in": 0.24,
+    "out": 1.19,
+    "rate": 0.079
    }
   },
   {
-   "name": "深空 API",
-   "slug": "xkrelay-com",
+   "name": "云影 API",
+   "slug": "yyapi-cloud",
    "tier": "B",
    "price": {
-    "in": 0.6,
-    "out": 3.0,
-    "rate": 0.2
+    "in": 2.1,
+    "out": 10.5,
+    "rate": 0.7
    }
   },
   {
@@ -10611,6 +10673,26 @@
    }
   },
   {
+   "name": "深空 API",
+   "slug": "xkrelay-com",
+   "tier": "B",
+   "price": {
+    "in": 0.6,
+    "out": 3.0,
+    "rate": 0.2
+   }
+  },
+  {
+   "name": "LantAPI",
+   "slug": "gerlantapi",
+   "tier": "B",
+   "price": {
+    "in": 3.2,
+    "out": 16.0,
+    "rate": 1.067
+   }
+  },
+  {
    "name": "27API",
    "slug": "27api-com",
    "tier": "B",
@@ -10641,6 +10723,16 @@
    }
   },
   {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "tier": "B",
+   "price": {
+    "in": 10.67,
+    "out": 53.34,
+    "rate": 3.556
+   }
+  },
+  {
    "name": "Die Ge",
    "slug": "die-ge",
    "tier": "B",
@@ -10668,16 +10760,6 @@
     "in": 2.0,
     "out": 10.0,
     "rate": 0.667
-   }
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "tier": "B",
-   "price": {
-    "in": 0.24,
-    "out": 1.19,
-    "rate": 0.079
    }
   },
   {
@@ -10799,17 +10881,7 @@
     "out": 12.0,
     "rate": 0.8
    }
-  },
-  {
-   "name": "Xcode",
-   "slug": "xcode-best",
-   "tier": "B",
-   "price": {
-    "in": 1.5,
-    "out": 7.5,
-    "rate": 0.5
-   }
   }
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
