@@ -138,19 +138,19 @@
    }
   },
   {
-   "name": "SubRouter",
-   "slug": "subrouter-ai",
-   "rates": {
-    "openai": 0.573
-   }
-  },
-  {
    "name": "云影 API",
    "slug": "yyapi-cloud",
    "rates": {
     "claude": 0.15,
     "gemini": 0.7,
     "openai": 0.08
+   }
+  },
+  {
+   "name": "SubRouter",
+   "slug": "subrouter-ai",
+   "rates": {
+    "openai": 0.573
    }
   },
   {
@@ -294,6 +294,16 @@
    }
   },
   {
+   "name": "LinksAPI",
+   "slug": "linksapi",
+   "rates": {
+    "claude": 0.128,
+    "openai": 0.08,
+    "deepseek": 1.2,
+    "gemini": 0.65
+   }
+  },
+  {
    "name": "OmniaKey",
    "slug": "omniakey",
    "rates": {
@@ -303,17 +313,7 @@
     "grok": 10.668,
     "deepseek": 0.322
    }
-  },
-  {
-   "name": "Die Ge",
-   "slug": "die-ge",
-   "rates": {
-    "claude": 0.25,
-    "openai": 0.03,
-    "gemini": 0.5,
-    "grok": 1.0
-   }
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

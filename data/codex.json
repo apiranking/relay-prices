@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 331,
+ "site_count": 329,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -1343,12 +1343,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "LaneAI",
-   "slug": "rjk66-cn",
-   "rate": 0.45,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "RayinAPI",
    "slug": "rayinai-com",
    "rate": 0.45,
@@ -1370,12 +1364,6 @@
    "name": "RunAPI",
    "slug": "runapi-co",
    "rate": 0.491,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "SU8 Codes",
-   "slug": "su8-codes",
-   "rate": 0.496,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -3467,13 +3455,6 @@
      "rate": 0.45
     },
     {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.9,
-     "out": 4.5,
-     "rate": 0.45
-    },
-    {
      "name": "Yunbay",
      "slug": "yunbay-xyz",
      "in": 0.9,
@@ -3500,13 +3481,6 @@
      "in": 0.9828,
      "out": 4.9141,
      "rate": 0.491
-    },
-    {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 0.9921,
-     "out": 4.9607,
-     "rate": 0.496
     },
     {
      "name": "4Router",
@@ -5715,13 +5689,6 @@
      "rate": 0.433
     },
     {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 3.6,
-     "out": 18.0,
-     "rate": 0.45
-    },
-    {
      "name": "RayinAPI",
      "slug": "rayinai-com",
      "in": 3.6,
@@ -5741,13 +5708,6 @@
      "in": 3.9312,
      "out": 19.6562,
      "rate": 0.491
-    },
-    {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 3.9686,
-     "out": 19.8429,
-     "rate": 0.496
     },
     {
      "name": "4Router",
@@ -6772,6 +6732,16 @@
    }
   },
   {
+   "name": "LinksAPI",
+   "slug": "linksapi",
+   "tier": "B",
+   "price": {
+    "in": 0.16,
+    "out": 0.8,
+    "rate": 0.08
+   }
+  },
+  {
    "name": "OmniaKey",
    "slug": "omniakey",
    "tier": "B",
@@ -6890,17 +6860,7 @@
     "out": 1.0,
     "rate": 0.1
    }
-  },
-  {
-   "name": "LinksAPI",
-   "slug": "linksapi",
-   "tier": "B",
-   "price": {
-    "in": 0.16,
-    "out": 0.8,
-    "rate": 0.08
-   }
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

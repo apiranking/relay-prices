@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 437,
+ "site_count": 434,
  "rows": [
   {
    "name": "12API",
@@ -373,17 +373,6 @@
     "openai": 0.404,
     "grok": 0.807,
     "deepseek": 0.388
-   }
-  },
-  {
-   "name": "LaneAI",
-   "slug": "rjk66-cn",
-   "rates": {
-    "claude": 0.16,
-    "openai": 0.36,
-    "gemini": 0.175,
-    "deepseek": 0.075,
-    "grok": 0.2
    }
   },
   {
@@ -2497,15 +2486,6 @@
    }
   },
   {
-   "name": "SU8 Codes",
-   "slug": "su8-codes",
-   "rates": {
-    "openai": 0.496,
-    "claude": 1.488,
-    "deepseek": 0.714
-   }
-  },
-  {
    "name": "SillyDream",
    "slug": "sillydream-top",
    "rates": {
@@ -3009,14 +2989,6 @@
    "rates": {
     "claude": 0.019,
     "openai": 0.008
-   }
-  },
-  {
-   "name": "AIApify",
-   "slug": "aiapify-com",
-   "rates": {
-    "claude": 1.0,
-    "openai": 1.0
    }
   },
   {
@@ -4207,5 +4179,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

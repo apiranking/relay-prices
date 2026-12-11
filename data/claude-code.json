@@ -1,6 +1,6 @@
 {
  "vendor": "Claude Code",
- "site_count": 341,
+ "site_count": 339,
  "min_rate": 0.015,
  "median_rate": 0.467,
  "sites": [
@@ -488,12 +488,6 @@
    "name": "Aitechflux API",
    "slug": "aitechflux-com",
    "rate": 0.152,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "LaneAI",
-   "slug": "rjk66-cn",
-   "rate": 0.16,
    "model": "Claude Opus 5.5"
   },
   {
@@ -1595,12 +1589,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "SU8 Codes",
-   "slug": "su8-codes",
-   "rate": 1.488,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "UnoRouter",
    "slug": "unorouter-com",
    "rate": 1.49,
@@ -2622,13 +2610,6 @@
      "in": 0.608,
      "out": 3.04,
      "rate": 0.152
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.64,
-     "out": 3.2,
-     "rate": 0.16
     },
     {
      "name": "xfastapi",
@@ -3877,13 +3858,6 @@
      "rate": 1.44
     },
     {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 5.9533,
-     "out": 29.7663,
-     "rate": 1.488
-    },
-    {
      "name": "UnoRouter",
      "slug": "unorouter-com",
      "in": 5.9609,
@@ -4970,13 +4944,6 @@
      "rate": 0.16
     },
     {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.32,
-     "out": 1.6,
-     "rate": 0.16
-    },
-    {
      "name": "xfastapi",
      "slug": "xfastapi-ai",
      "in": 0.32,
@@ -6056,13 +6023,6 @@
      "rate": 1.4
     },
     {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 2.9766,
-     "out": 14.8831,
-     "rate": 1.488
-    },
-    {
      "name": "UnoRouter",
      "slug": "unorouter-com",
      "in": 2.9804,
@@ -6647,16 +6607,6 @@
    "wait_s": 2.5
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存优秀",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 4.5
-  },
-  {
    "name": "LinksAPI",
    "slug": "linksapi",
    "model": "Claude Opus 5.5",
@@ -6665,6 +6615,16 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 6.3
+  },
+  {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 4.5
   },
   {
    "name": "皮卡丘token商店",
@@ -7110,6 +7070,16 @@
    }
   },
   {
+   "name": "LinksAPI",
+   "slug": "linksapi",
+   "tier": "B",
+   "price": {
+    "in": 0.76,
+    "out": 3.8,
+    "rate": 0.19
+   }
+  },
+  {
    "name": "OmniaKey",
    "slug": "omniakey",
    "tier": "B",
@@ -7210,16 +7180,6 @@
    }
   },
   {
-   "name": "LinksAPI",
-   "slug": "linksapi",
-   "tier": "B",
-   "price": {
-    "in": 0.76,
-    "out": 3.8,
-    "rate": 0.19
-   }
-  },
-  {
    "name": "gods",
    "slug": "meisgold-top",
    "tier": "B",
@@ -7230,5 +7190,5 @@
    }
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

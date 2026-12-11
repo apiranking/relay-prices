@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 198,
+ "site_count": 197,
  "min_rate": 0.004,
  "median_rate": 0.25,
  "sites": [
@@ -421,12 +421,6 @@
   {
    "name": "GGUU AI",
    "slug": "gguuai-com",
-   "rate": 0.2,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "LaneAI",
-   "slug": "rjk66-cn",
    "rate": 0.2,
    "model": "Grok 4.7"
   },
@@ -1691,13 +1685,6 @@
     {
      "name": "GGUU AI",
      "slug": "gguuai-com",
-     "in": 0.4,
-     "out": 1.2,
-     "rate": 0.2
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
      "in": 0.4,
      "out": 1.2,
      "rate": 0.2
@@ -3696,5 +3683,5 @@
    }
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

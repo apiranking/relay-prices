@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 260,
+ "site_count": 259,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -362,12 +362,6 @@
    "name": "Nova AI",
    "slug": "novai-su",
    "rate": 0.167,
-   "model": "Gemini 4 Neon"
-  },
-  {
-   "name": "LaneAI",
-   "slug": "rjk66-cn",
-   "rate": 0.175,
    "model": "Gemini 4 Neon"
   },
   {
@@ -1884,13 +1878,6 @@
      "in": 0.5001,
      "out": 2.5005,
      "rate": 0.167
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.525,
-     "out": 2.625,
-     "rate": 0.175
     },
     {
      "name": "WAWA ZZ API",
@@ -4006,13 +3993,6 @@
      "rate": 1.0
     },
     {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 1.0
-    },
-    {
      "name": "OpenOx",
      "slug": "openox",
      "in": 2.0,
@@ -5487,13 +5467,6 @@
      "slug": "kuaipao-pro",
      "in": 2.0,
      "out": 10.0,
-     "rate": 1.0
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 2.0,
-     "out": 9.0,
      "rate": 1.0
     },
     {
@@ -7750,13 +7723,6 @@
      "rate": 0.167
     },
     {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.2625,
-     "out": 1.3125,
-     "rate": 0.175
-    },
-    {
      "name": "WAWA ZZ API",
      "slug": "wawazz-xyz",
      "in": 0.2625,
@@ -8637,7 +8603,7 @@
    "model_key": "gemini-3.8-flash",
    "price_slug": "gemini-3-8-flash",
    "label": "Gemini 3.8 Flash",
-   "median_rate": 0.303,
+   "median_rate": 0.312,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -9000,13 +8966,6 @@
      "in": 0.25,
      "out": 1.5,
      "rate": 0.167
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.2625,
-     "out": 1.3125,
-     "rate": 0.175
     },
     {
      "name": "WAWA ZZ API",
@@ -10723,6 +10682,16 @@
    }
   },
   {
+   "name": "LinksAPI",
+   "slug": "linksapi",
+   "tier": "B",
+   "price": {
+    "in": 1.95,
+    "out": 9.75,
+    "rate": 0.65
+   }
+  },
+  {
    "name": "OmniaKey",
    "slug": "omniakey",
    "tier": "B",
@@ -10790,16 +10759,6 @@
     "in": 0.45,
     "out": 2.25,
     "rate": 0.15
-   }
-  },
-  {
-   "name": "LinksAPI",
-   "slug": "linksapi",
-   "tier": "B",
-   "price": {
-    "in": 1.95,
-    "out": 9.75,
-    "rate": 0.65
    }
   },
   {
@@ -10883,5 +10842,5 @@
    }
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

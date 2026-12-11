@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 364,
+ "site_count": 361,
  "min_rate": 0.014,
- "median_rate": 0.413,
+ "median_rate": 0.406,
  "sites": [
   {
    "name": "Prism API",
@@ -536,12 +536,6 @@
    "name": "Aitechflux API",
    "slug": "aitechflux-com",
    "rate": 0.152,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "LaneAI",
-   "slug": "rjk66-cn",
-   "rate": 0.16,
    "model": "Claude Opus 5.5"
   },
   {
@@ -1499,12 +1493,6 @@
    "model": "Claude Sonnet 5.5"
   },
   {
-   "name": "AIApify",
-   "slug": "aiapify-com",
-   "rate": 1.0,
-   "model": "Claude Sonnet 4.6"
-  },
-  {
    "name": "CCTQ",
    "slug": "cctq",
    "rate": 1.0,
@@ -1712,12 +1700,6 @@
    "name": "Codeagent API",
    "slug": "codeagent-cloud",
    "rate": 1.44,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "SU8 Codes",
-   "slug": "su8-codes",
-   "rate": 1.488,
    "model": "Claude Opus 5.5"
   },
   {
@@ -2760,13 +2742,6 @@
      "in": 0.608,
      "out": 3.04,
      "rate": 0.152
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.64,
-     "out": 3.2,
-     "rate": 0.16
     },
     {
      "name": "xfastapi",
@@ -4015,13 +3990,6 @@
      "rate": 1.44
     },
     {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 5.9533,
-     "out": 29.7663,
-     "rate": 1.488
-    },
-    {
      "name": "UnoRouter",
      "slug": "unorouter-com",
      "in": 5.9609,
@@ -4936,13 +4904,6 @@
      "in": 1.2,
      "out": 6.0,
      "rate": 0.15
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 1.28,
-     "out": 6.4,
-     "rate": 0.16
     },
     {
      "name": "ergouzi",
@@ -5993,13 +5954,6 @@
      "in": 11.6,
      "out": 58.0,
      "rate": 1.45
-    },
-    {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 11.9058,
-     "out": 59.5288,
-     "rate": 1.488
     },
     {
      "name": "UnoRouter",
@@ -7242,13 +7196,6 @@
      "rate": 0.16
     },
     {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.32,
-     "out": 1.6,
-     "rate": 0.16
-    },
-    {
      "name": "xfastapi",
      "slug": "xfastapi-ai",
      "in": 0.32,
@@ -8328,13 +8275,6 @@
      "rate": 1.4
     },
     {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 2.9766,
-     "out": 14.8831,
-     "rate": 1.488
-    },
-    {
      "name": "UnoRouter",
      "slug": "unorouter-com",
      "in": 2.9804,
@@ -8790,7 +8730,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 0.8,
+   "median_rate": 0.778,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -9827,13 +9767,6 @@
      "rate": 1.4
     },
     {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 0.1488,
-     "out": 0.7442,
-     "rate": 1.488
-    },
-    {
      "name": "Code0.ai",
      "slug": "code0-ai",
      "in": 0.15,
@@ -9902,13 +9835,6 @@
      "in": 0.1667,
      "out": 0.8335,
      "rate": 1.667
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.168,
-     "out": 0.84,
-     "rate": 1.68
     },
     {
      "name": "YesCode",
@@ -10566,13 +10492,6 @@
      "in": 1.5,
      "out": 7.5,
      "rate": 0.15
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 1.6,
-     "out": 8.0,
-     "rate": 0.16
     },
     {
      "name": "xfastapi",
@@ -11420,13 +11339,6 @@
      "in": 14.0,
      "out": 70.0,
      "rate": 1.4
-    },
-    {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 14.8831,
-     "out": 74.4157,
-     "rate": 1.488
     },
     {
      "name": "UnoRouter",
@@ -12609,13 +12521,6 @@
      "in": 2.9883,
      "out": 14.9413,
      "rate": 0.996
-    },
-    {
-     "name": "AIApify",
-     "slug": "aiapify-com",
-     "in": 3.0,
-     "out": 15.0,
-     "rate": 1.0
     },
     {
      "name": "CCTQ",
@@ -16261,6 +16166,16 @@
    }
   },
   {
+   "name": "LinksAPI",
+   "slug": "linksapi",
+   "tier": "B",
+   "price": {
+    "in": 0.76,
+    "out": 3.8,
+    "rate": 0.19
+   }
+  },
+  {
    "name": "OmniaKey",
    "slug": "omniakey",
    "tier": "B",
@@ -16358,16 +16273,6 @@
     "in": 0.12,
     "out": 0.6,
     "rate": 0.03
-   }
-  },
-  {
-   "name": "LinksAPI",
-   "slug": "linksapi",
-   "tier": "B",
-   "price": {
-    "in": 0.76,
-    "out": 3.8,
-    "rate": 0.19
    }
   },
   {
@@ -16513,16 +16418,6 @@
    "wait_s": 2.5
   },
   {
-   "name": "OmniaKey",
-   "slug": "omniakey",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存优秀",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 4.5
-  },
-  {
    "name": "LinksAPI",
    "slug": "linksapi",
    "model": "Claude Opus 5.5",
@@ -16531,6 +16426,16 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 6.3
+  },
+  {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 4.5
   },
   {
    "name": "皮卡丘token商店",
@@ -16593,5 +16498,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

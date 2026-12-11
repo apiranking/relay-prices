@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 203,
+ "site_count": 201,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -325,12 +325,6 @@
   {
    "name": "2xapi",
    "slug": "2xa-cc-cd",
-   "rate": 0.075,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "LaneAI",
-   "slug": "rjk66-cn",
    "rate": 0.075,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -1025,12 +1019,6 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "SU8 Codes",
-   "slug": "su8-codes",
-   "rate": 0.714,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
    "name": "Api.Airforce",
    "slug": "api-airforce",
    "rate": 0.741,
@@ -1574,13 +1562,6 @@
     {
      "name": "AutoRouter",
      "slug": "autorouter-top",
-     "in": 0.15,
-     "out": 0.6,
-     "rate": 0.075
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
      "in": 0.15,
      "out": 0.6,
      "rate": 0.075
@@ -2412,13 +2393,6 @@
      "rate": 0.7
     },
     {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 1.4288,
-     "out": 5.7151,
-     "rate": 0.714
-    },
-    {
      "name": "Xcode",
      "slug": "xcode-best",
      "in": 1.5,
@@ -2984,13 +2958,6 @@
      "in": 0.66,
      "out": 1.98,
      "rate": 0.073
-    },
-    {
-     "name": "LaneAI",
-     "slug": "rjk66-cn",
-     "in": 0.675,
-     "out": 2.025,
-     "rate": 0.075
     },
     {
      "name": "ZeroCat",
@@ -3674,13 +3641,6 @@
      "rate": 0.905
     },
     {
-     "name": "SU8 Codes",
-     "slug": "su8-codes",
-     "in": 8.2869,
-     "out": 16.5739,
-     "rate": 0.921
-    },
-    {
      "name": "APIYI",
      "slug": "apiyi-com",
      "in": 8.3612,
@@ -4121,6 +4081,16 @@
    }
   },
   {
+   "name": "LinksAPI",
+   "slug": "linksapi",
+   "tier": "B",
+   "price": {
+    "in": 2.4,
+    "out": 9.6,
+    "rate": 1.2
+   }
+  },
+  {
    "name": "OmniaKey",
    "slug": "omniakey",
    "tier": "B",
@@ -4168,16 +4138,6 @@
     "in": 0.5,
     "out": 2.0,
     "rate": 0.25
-   }
-  },
-  {
-   "name": "LinksAPI",
-   "slug": "linksapi",
-   "tier": "B",
-   "price": {
-    "in": 2.4,
-    "out": 9.6,
-    "rate": 1.2
    }
   },
   {
@@ -4331,5 +4291,5 @@
    }
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
