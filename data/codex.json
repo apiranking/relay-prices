@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 329,
+ "site_count": 322,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -1049,12 +1049,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "xiaojing",
-   "slug": "open-xiaojingai-com",
-   "rate": 0.25,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "不吃坤肉",
    "slug": "yunfei-best",
    "rate": 0.25,
@@ -1117,12 +1111,6 @@
   {
    "name": "537 AI",
    "slug": "537-ai-net",
-   "rate": 0.3,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "9527CODE",
-   "slug": "9527-codes",
    "rate": 0.3,
    "model": "GPT-6.2 Sol"
   },
@@ -1227,12 +1215,6 @@
    "slug": "aixlau-me",
    "rate": 0.324,
    "model": "GPT-6.2 Astra"
-  },
-  {
-   "name": "Pateway",
-   "slug": "pateway",
-   "rate": 0.333,
-   "model": "GPT-6.2 Sol"
   },
   {
    "name": "哟词元",
@@ -1343,6 +1325,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "LaneAI",
+   "slug": "rjk66-cn",
+   "rate": 0.45,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "RayinAPI",
    "slug": "rayinai-com",
    "rate": 0.45,
@@ -1358,12 +1346,6 @@
    "name": "可乐AI",
    "slug": "code28-ccwu-cc",
    "rate": 0.48,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "rate": 0.491,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -1393,12 +1375,6 @@
   {
    "name": "Ofapp API",
    "slug": "api-ofapp-cn",
-   "rate": 0.5,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "PackyCode",
-   "slug": "packyapi-com",
    "rate": 0.5,
    "model": "GPT-6.2 Sol"
   },
@@ -1615,12 +1591,6 @@
   {
    "name": "Apilio",
    "slug": "apilio-ai",
-   "rate": 1.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Code0.ai",
-   "slug": "code0-ai",
    "rate": 1.0,
    "model": "GPT-6.2 Sol"
   },
@@ -1913,12 +1883,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "Sublyx",
-   "slug": "sublyx",
-   "rate": 8.001,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "yume API",
    "slug": "yumeapi-cn",
    "rate": 8.001,
@@ -1945,12 +1909,6 @@
   {
    "name": "睿库API",
    "slug": "rkapi-com",
-   "rate": 13.335,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "知界API",
-   "slug": "zjapi-com",
    "rate": 13.335,
    "model": "GPT-6.2 Sol"
   },
@@ -3119,13 +3077,6 @@
      "rate": 0.25
     },
     {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
-     "in": 0.5,
-     "out": 2.5,
-     "rate": 0.25
-    },
-    {
      "name": "不吃坤肉",
      "slug": "yunfei-best",
      "in": 0.5,
@@ -3191,13 +3142,6 @@
     {
      "name": "537 AI",
      "slug": "537-ai-net",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.3
-    },
-    {
-     "name": "9527CODE",
-     "slug": "9527-codes",
      "in": 0.6,
      "out": 3.0,
      "rate": 0.3
@@ -3313,13 +3257,6 @@
      "in": 0.6,
      "out": 3.0,
      "rate": 0.3
-    },
-    {
-     "name": "Pateway",
-     "slug": "pateway",
-     "in": 0.6668,
-     "out": 3.3338,
-     "rate": 0.333
     },
     {
      "name": "哟词元",
@@ -3455,6 +3392,13 @@
      "rate": 0.45
     },
     {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 0.9,
+     "out": 4.5,
+     "rate": 0.45
+    },
+    {
      "name": "Yunbay",
      "slug": "yunbay-xyz",
      "in": 0.9,
@@ -3474,13 +3418,6 @@
      "in": 0.96,
      "out": 4.8,
      "rate": 0.48
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 0.9828,
-     "out": 4.9141,
-     "rate": 0.491
     },
     {
      "name": "4Router",
@@ -3513,13 +3450,6 @@
     {
      "name": "Ofapp API",
      "slug": "api-ofapp-cn",
-     "in": 1.0,
-     "out": 5.0,
-     "rate": 0.5
-    },
-    {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
      "in": 1.0,
      "out": 5.0,
      "rate": 0.5
@@ -3786,13 +3716,6 @@
     {
      "name": "Apilio",
      "slug": "apilio-ai",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 1.0
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 2.0,
      "out": 10.0,
      "rate": 1.0
@@ -4162,13 +4085,6 @@
      "rate": 8.0
     },
     {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 16.0024,
-     "out": 80.0118,
-     "rate": 8.001
-    },
-    {
      "name": "龙虾计划",
      "slug": "openclawplan-com",
      "in": 20.0029,
@@ -4192,13 +4108,6 @@
     {
      "name": "睿库API",
      "slug": "rkapi-com",
-     "in": 26.6706,
-     "out": 133.353,
-     "rate": 13.335
-    },
-    {
-     "name": "知界API",
-     "slug": "zjapi-com",
      "in": 26.6706,
      "out": 133.353,
      "rate": 13.335
@@ -5423,13 +5332,6 @@
      "rate": 0.25
     },
     {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 0.25
-    },
-    {
      "name": "不吃坤肉",
      "slug": "yunfei-best",
      "in": 2.0,
@@ -5481,13 +5383,6 @@
     {
      "name": "537 AI",
      "slug": "537-ai-net",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.3
-    },
-    {
-     "name": "9527CODE",
-     "slug": "9527-codes",
      "in": 2.4,
      "out": 12.0,
      "rate": 0.3
@@ -5605,13 +5500,6 @@
      "rate": 0.324
     },
     {
-     "name": "Pateway",
-     "slug": "pateway",
-     "in": 2.6671,
-     "out": 13.3353,
-     "rate": 0.333
-    },
-    {
      "name": "Wokey",
      "slug": "wokey-ai",
      "in": 2.9338,
@@ -5689,6 +5577,13 @@
      "rate": 0.433
     },
     {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 3.6,
+     "out": 18.0,
+     "rate": 0.45
+    },
+    {
      "name": "RayinAPI",
      "slug": "rayinai-com",
      "in": 3.6,
@@ -5701,13 +5596,6 @@
      "in": 3.84,
      "out": 19.2,
      "rate": 0.48
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 3.9312,
-     "out": 19.6562,
-     "rate": 0.491
     },
     {
      "name": "4Router",
@@ -5740,13 +5628,6 @@
     {
      "name": "Ofapp API",
      "slug": "api-ofapp-cn",
-     "in": 4.0,
-     "out": 20.0,
-     "rate": 0.5
-    },
-    {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
      "in": 4.0,
      "out": 20.0,
      "rate": 0.5
@@ -5950,13 +5831,6 @@
     {
      "name": "Apilio",
      "slug": "apilio-ai",
-     "in": 8.0,
-     "out": 40.0,
-     "rate": 1.0
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 8.0,
      "out": 40.0,
      "rate": 1.0
@@ -6270,13 +6144,6 @@
      "rate": 7.5
     },
     {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 64.0094,
-     "out": 320.0472,
-     "rate": 8.001
-    },
-    {
      "name": "yume API",
      "slug": "yumeapi-cn",
      "in": 64.0094,
@@ -6307,13 +6174,6 @@
     {
      "name": "睿库API",
      "slug": "rkapi-com",
-     "in": 106.6824,
-     "out": 533.412,
-     "rate": 13.335
-    },
-    {
-     "name": "知界API",
-     "slug": "zjapi-com",
      "in": 106.6824,
      "out": 533.412,
      "rate": 13.335
@@ -6461,7 +6321,7 @@
     "rate": 0.39
    },
    "water": "模型为真",
-   "anomaly": null,
+   "anomaly": "国内IP不能访问",
    "min_topup": "¥20",
    "bonus": null,
    "invoice": "yes",
@@ -6524,31 +6384,6 @@
     "cache": "缓存优秀",
     "cache_color": "good",
     "wait_s": 4.0
-   }
-  },
-  {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "tier": "S",
-   "price": {
-    "in": 0.12,
-    "out": 0.6,
-    "rate": 0.06
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "yes",
-   "invoice_note": "充值满500可开票、8%税费",
-   "refund": "10%手续费",
-   "bench": {
-    "model": "GPT-6.2 Sol",
-    "billing": "完全对得上",
-    "billing_color": "good",
-    "cache": "缓存优秀",
-    "cache_color": "good",
-    "wait_s": 6.4
    }
   },
   {
@@ -6622,6 +6457,16 @@
    }
   },
   {
+   "name": "枢码AI",
+   "slug": "hubcodex-fun",
+   "tier": "B",
+   "price": {
+    "in": 0.12,
+    "out": 0.6,
+    "rate": 0.06
+   }
+  },
+  {
    "name": "boxying",
    "slug": "boxying",
    "tier": "B",
@@ -6659,16 +6504,6 @@
     "in": 0.1,
     "out": 0.5,
     "rate": 0.05
-   }
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "tier": "B",
-   "price": {
-    "in": 0.98,
-    "out": 4.91,
-    "rate": 0.491
    }
   },
   {
@@ -6850,17 +6685,7 @@
     "out": 3.0,
     "rate": 0.3
    }
-  },
-  {
-   "name": "Kun-Api",
-   "slug": "kunkun666-com",
-   "tier": "B",
-   "price": {
-    "in": 0.2,
-    "out": 1.0,
-    "rate": 0.1
-   }
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

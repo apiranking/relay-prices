@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 197,
+ "site_count": 192,
  "min_rate": 0.004,
  "median_rate": 0.25,
  "sites": [
@@ -167,12 +167,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "PackyCode",
-   "slug": "packyapi-com",
-   "rate": 0.1,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "RightCode",
    "slug": "right-codes",
    "rate": 0.1,
@@ -187,12 +181,6 @@
   {
    "name": "XINGYI API",
    "slug": "xingyi888-com",
-   "rate": 0.1,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "xiaojing",
-   "slug": "open-xiaojingai-com",
    "rate": 0.1,
    "model": "Grok 4.7"
   },
@@ -425,6 +413,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "LaneAI",
+   "slug": "rjk66-cn",
+   "rate": 0.2,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "LinkAGI",
    "slug": "api-linktoagi-com",
    "rate": 0.2,
@@ -553,12 +547,6 @@
   {
    "name": "2Y API",
    "slug": "yyapis-com",
-   "rate": 0.25,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "9527CODE",
-   "slug": "9527-codes",
    "rate": 0.25,
    "model": "Grok 4.7"
   },
@@ -722,12 +710,6 @@
    "name": "旺旺中转站",
    "slug": "api-bbww-top",
    "rate": 0.4,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "rate": 0.467,
    "model": "Grok 4.7"
   },
   {
@@ -1157,18 +1139,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "知界API",
-   "slug": "zjapi-com",
-   "rate": 13.335,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "Sublyx",
-   "slug": "sublyx",
-   "rate": 15.002,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "Dualseason API",
    "slug": "dualseason-com",
    "rate": 18.375,
@@ -1382,13 +1352,6 @@
      "rate": 0.1
     },
     {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 0.2,
-     "out": 0.6,
-     "rate": 0.1
-    },
-    {
      "name": "RightCode",
      "slug": "right-codes",
      "in": 0.2,
@@ -1405,13 +1368,6 @@
     {
      "name": "XINGYI API",
      "slug": "xingyi888-com",
-     "in": 0.2,
-     "out": 0.6,
-     "rate": 0.1
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 0.2,
      "out": 0.6,
      "rate": 0.1
@@ -1690,6 +1646,13 @@
      "rate": 0.2
     },
     {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 0.4,
+     "out": 1.2,
+     "rate": 0.2
+    },
+    {
      "name": "LinkAGI",
      "slug": "api-linktoagi-com",
      "in": 0.4,
@@ -1839,13 +1802,6 @@
     {
      "name": "2Y API",
      "slug": "yyapis-com",
-     "in": 0.5,
-     "out": 1.5,
-     "rate": 0.25
-    },
-    {
-     "name": "9527CODE",
-     "slug": "9527-codes",
      "in": 0.5,
      "out": 1.5,
      "rate": 0.25
@@ -2038,13 +1994,6 @@
      "in": 0.8,
      "out": 2.4,
      "rate": 0.4
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 0.9335,
-     "out": 2.8004,
-     "rate": 0.467
     },
     {
      "name": "APINebula",
@@ -2537,20 +2486,6 @@
      "rate": 13.335
     },
     {
-     "name": "知界API",
-     "slug": "zjapi-com",
-     "in": 26.6706,
-     "out": 80.0118,
-     "rate": 13.335
-    },
-    {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 30.0044,
-     "out": 150.0221,
-     "rate": 15.002
-    },
-    {
      "name": "Dualseason API",
      "slug": "dualseason-com",
      "in": 36.75,
@@ -2641,22 +2576,8 @@
      "rate": 0.1
     },
     {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 0.2,
-     "out": 0.6,
-     "rate": 0.1
-    },
-    {
      "name": "RightCode",
      "slug": "right-codes",
-     "in": 0.2,
-     "out": 0.6,
-     "rate": 0.1
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 0.2,
      "out": 0.6,
      "rate": 0.1
@@ -2765,13 +2686,6 @@
      "in": 0.8,
      "out": 2.4,
      "rate": 0.4
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 0.9335,
-     "out": 2.8004,
-     "rate": 0.467
     },
     {
      "name": "APINebula",
@@ -2912,13 +2826,6 @@
      "in": 21.3365,
      "out": 64.0094,
      "rate": 10.668
-    },
-    {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 30.0044,
-     "out": 150.0221,
-     "rate": 15.002
     },
     {
      "name": "Dualseason API",
@@ -2983,22 +2890,8 @@
      "rate": 0.08
     },
     {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 0.2,
-     "out": 0.6,
-     "rate": 0.1
-    },
-    {
      "name": "RightCode",
      "slug": "right-codes",
-     "in": 0.2,
-     "out": 0.6,
-     "rate": 0.1
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 0.2,
      "out": 0.6,
      "rate": 0.1
@@ -3107,13 +3000,6 @@
      "in": 0.8,
      "out": 2.4,
      "rate": 0.4
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 0.9335,
-     "out": 2.8004,
-     "rate": 0.467
     },
     {
      "name": "APINebula",
@@ -3254,13 +3140,6 @@
      "in": 21.3365,
      "out": 64.0094,
      "rate": 10.668
-    },
-    {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 30.0044,
-     "out": 150.0221,
-     "rate": 15.002
     },
     {
      "name": "Dualseason API",
@@ -3356,7 +3235,7 @@
     "rate": 0.5
    },
    "water": "模型为真",
-   "anomaly": null,
+   "anomaly": "国内IP不能访问",
    "min_topup": "¥20",
    "bonus": null,
    "invoice": "yes",
@@ -3401,24 +3280,6 @@
    "bench": null
   },
   {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "tier": "S",
-   "price": {
-    "in": 0.5,
-    "out": 1.5,
-    "rate": 0.25
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "yes",
-   "invoice_note": "充值满500可开票、8%税费",
-   "refund": "10%手续费",
-   "bench": null
-  },
-  {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
    "tier": "S",
@@ -3443,6 +3304,16 @@
    }
   },
   {
+   "name": "枢码AI",
+   "slug": "hubcodex-fun",
+   "tier": "B",
+   "price": {
+    "in": 0.5,
+    "out": 1.5,
+    "rate": 0.25
+   }
+  },
+  {
    "name": "黑黑",
    "slug": "heilovehei",
    "tier": "B",
@@ -3450,16 +3321,6 @@
     "in": 0.4,
     "out": 1.2,
     "rate": 0.2
-   }
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "tier": "B",
-   "price": {
-    "in": 0.93,
-    "out": 2.8,
-    "rate": 0.467
    }
   },
   {
@@ -3643,16 +3504,6 @@
    }
   },
   {
-   "name": "PackyCode",
-   "slug": "packyapi-com",
-   "tier": "B",
-   "price": {
-    "in": 0.2,
-    "out": 0.6,
-    "rate": 0.1
-   }
-  },
-  {
    "name": "Kuaipao API",
    "slug": "kuaipao-pro",
    "tier": "B",
@@ -3671,17 +3522,7 @@
     "out": 0.6,
     "rate": 0.1
    }
-  },
-  {
-   "name": "xiaojing",
-   "slug": "open-xiaojingai-com",
-   "tier": "B",
-   "price": {
-    "in": 0.2,
-    "out": 0.6,
-    "rate": 0.1
-   }
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

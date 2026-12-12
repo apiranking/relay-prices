@@ -97,17 +97,6 @@
    }
   },
   {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "rates": {
-    "openai": 0.012,
-    "claude": 0.031,
-    "gemini": 0.35,
-    "deepseek": 0.3,
-    "grok": 0.25
-   }
-  },
-  {
    "name": "维塔斯 AI",
    "slug": "aiwts-com",
    "rates": {
@@ -154,6 +143,17 @@
    }
   },
   {
+   "name": "枢码AI",
+   "slug": "hubcodex-fun",
+   "rates": {
+    "openai": 0.012,
+    "claude": 0.031,
+    "gemini": 0.35,
+    "deepseek": 0.3,
+    "grok": 0.25
+   }
+  },
+  {
    "name": "boxying",
    "slug": "boxying",
    "rates": {
@@ -192,17 +192,6 @@
     "claude": 0.1,
     "openai": 0.05,
     "grok": 0.2
-   }
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "rates": {
-    "claude": 0.778,
-    "openai": 0.393,
-    "gemini": 0.7,
-    "grok": 0.467,
-    "deepseek": 0.247
    }
   },
   {
@@ -313,7 +302,17 @@
     "grok": 10.668,
     "deepseek": 0.322
    }
+  },
+  {
+   "name": "Die Ge",
+   "slug": "die-ge",
+   "rates": {
+    "claude": 0.25,
+    "openai": 0.03,
+    "gemini": 0.5,
+    "grok": 1.0
+   }
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

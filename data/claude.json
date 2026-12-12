@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 361,
+ "site_count": 353,
  "min_rate": 0.014,
- "median_rate": 0.406,
+ "median_rate": 0.4,
  "sites": [
   {
    "name": "Prism API",
@@ -539,6 +539,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "LaneAI",
+   "slug": "rjk66-cn",
+   "rate": 0.16,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "xfastapi",
    "slug": "xfastapi-ai",
    "rate": 0.16,
@@ -779,12 +785,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "xiaojing",
-   "slug": "open-xiaojingai-com",
-   "rate": 0.25,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "皮卡丘token商店",
    "slug": "pikaqiu-shop",
    "rate": 0.25,
@@ -855,12 +855,6 @@
    "slug": "micuapi-ai",
    "rate": 0.3,
    "model": "Claude Sonnet 5.5"
-  },
-  {
-   "name": "PackyCode",
-   "slug": "packyapi-com",
-   "rate": 0.3,
-   "model": "Claude Sonnet 4.6"
   },
   {
    "name": "RayinAPI",
@@ -951,12 +945,6 @@
    "slug": "synterolink",
    "rate": 0.333,
    "model": "Claude Sonnet 5.5"
-  },
-  {
-   "name": "9527CODE",
-   "slug": "9527-codes",
-   "rate": 0.35,
-   "model": "Claude Opus 5.5"
   },
   {
    "name": "AutoRouter",
@@ -1295,12 +1283,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "Pateway",
-   "slug": "pateway",
-   "rate": 0.667,
-   "model": "Claude Sonnet 5.5"
-  },
-  {
    "name": "三头牛",
    "slug": "36niu-com",
    "rate": 0.667,
@@ -1370,12 +1352,6 @@
    "name": "Zerouter",
    "slug": "zerouter-ai",
    "rate": 0.773,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "rate": 0.778,
    "model": "Claude Opus 5.5"
   },
   {
@@ -1497,12 +1473,6 @@
    "slug": "cctq",
    "rate": 1.0,
    "model": "Claude Sonnet 5.5"
-  },
-  {
-   "name": "ClaudeCN",
-   "slug": "claudecn-top",
-   "rate": 1.0,
-   "model": "Claude Opus 5.5"
   },
   {
    "name": "Cooper-API",
@@ -1709,12 +1679,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "Code0.ai",
-   "slug": "code0-ai",
-   "rate": 1.5,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "Factory.pub",
    "slug": "factory-pub",
    "rate": 1.5,
@@ -1893,12 +1857,6 @@
    "slug": "juxingai-top",
    "rate": 3.2,
    "model": "Claude Fable 5.2"
-  },
-  {
-   "name": "xinsuanai",
-   "slug": "xinsuanai",
-   "rate": 3.333,
-   "model": "Claude Sonnet 4.6"
   },
   {
    "name": "APIYI",
@@ -2087,12 +2045,6 @@
    "model": "Claude Fable 5.2"
   },
   {
-   "name": "Sublyx",
-   "slug": "sublyx",
-   "rate": 8.001,
-   "model": "Claude Sonnet 5.5"
-  },
-  {
    "name": "ai.bytonsec.com",
    "slug": "ai-bytonsec-com",
    "rate": 8.001,
@@ -2176,7 +2128,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.5,
+   "median_rate": 0.461,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -2744,6 +2696,13 @@
      "rate": 0.152
     },
     {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 0.64,
+     "out": 3.2,
+     "rate": 0.16
+    },
+    {
      "name": "xfastapi",
      "slug": "xfastapi-ai",
      "in": 0.64,
@@ -2989,13 +2948,6 @@
      "rate": 0.25
     },
     {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
-     "in": 1.0,
-     "out": 5.0,
-     "rate": 0.25
-    },
-    {
      "name": "柏API",
      "slug": "byeapi-top",
      "in": 1.0,
@@ -3176,13 +3128,6 @@
      "in": 1.248,
      "out": 6.24,
      "rate": 0.312
-    },
-    {
-     "name": "9527CODE",
-     "slug": "9527-codes",
-     "in": 1.4,
-     "out": 7.0,
-     "rate": 0.35
     },
     {
      "name": "AutoRouter",
@@ -3633,13 +3578,6 @@
      "rate": 0.773
     },
     {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 3.1116,
-     "out": 15.5578,
-     "rate": 0.778
-    },
-    {
      "name": "12API",
      "slug": "12ai-org",
      "in": 3.2,
@@ -3663,13 +3601,6 @@
     {
      "name": "LantAPI",
      "slug": "gerlantapi",
-     "in": 3.2,
-     "out": 16.0,
-     "rate": 0.8
-    },
-    {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
      "in": 3.2,
      "out": 16.0,
      "rate": 0.8
@@ -3752,13 +3683,6 @@
      "rate": 1.0
     },
     {
-     "name": "ClaudeCN",
-     "slug": "claudecn-top",
-     "in": 4.0,
-     "out": 20.0,
-     "rate": 1.0
-    },
-    {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
      "in": 4.0006,
@@ -3770,13 +3694,6 @@
      "slug": "kkaiapi-com",
      "in": 4.0,
      "out": 20.0,
-     "rate": 1.0
-    },
-    {
-     "name": "Pateway",
-     "slug": "pateway",
-     "in": 4.0006,
-     "out": 20.0029,
      "rate": 1.0
     },
     {
@@ -4006,13 +3923,6 @@
     {
      "name": "CCTQ",
      "slug": "cctq",
-     "in": 6.0,
-     "out": 30.0,
-     "rate": 1.5
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 6.0,
      "out": 30.0,
      "rate": 1.5
@@ -4326,13 +4236,6 @@
      "rate": 3.65
     },
     {
-     "name": "xinsuanai",
-     "slug": "xinsuanai",
-     "in": 16.0,
-     "out": 80.0,
-     "rate": 4.0
-    },
-    {
      "name": "无限API",
      "slug": "infai-cc",
      "in": 16.0,
@@ -4501,13 +4404,6 @@
      "rate": 10.0
     },
     {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 48.0071,
-     "out": 240.0354,
-     "rate": 12.002
-    },
-    {
      "name": "JuAPI 助力企业AI转型",
      "slug": "juapi-net",
      "in": 60.0,
@@ -4576,7 +4472,7 @@
    "model_key": "claude-fable-5-2",
    "price_slug": "claude-fable-5-2",
    "label": "Claude Fable 5.2",
-   "median_rate": 1.0,
+   "median_rate": 0.9,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -4906,6 +4802,13 @@
      "rate": 0.15
     },
     {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 1.28,
+     "out": 6.4,
+     "rate": 0.16
+    },
+    {
      "name": "ergouzi",
      "slug": "ergouzi",
      "in": 1.28,
@@ -5118,13 +5021,6 @@
     {
      "name": "UNIKEY",
      "slug": "getunikey-ai",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 0.25
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 2.0,
      "out": 10.0,
      "rate": 0.25
@@ -5669,13 +5565,6 @@
      "rate": 1.0
     },
     {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 8.0,
-     "out": 40.0,
-     "rate": 1.0
-    },
-    {
      "name": "Xyusec API",
      "slug": "xyusec-com",
      "in": 8.0,
@@ -5949,13 +5838,6 @@
      "rate": 1.4
     },
     {
-     "name": "9527CODE",
-     "slug": "9527-codes",
-     "in": 11.6,
-     "out": 58.0,
-     "rate": 1.45
-    },
-    {
      "name": "UnoRouter",
      "slug": "unorouter-com",
      "in": 11.9218,
@@ -5972,13 +5854,6 @@
     {
      "name": "CCTQ",
      "slug": "cctq",
-     "in": 12.0,
-     "out": 60.0,
-     "rate": 1.5
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 12.0,
      "out": 60.0,
      "rate": 1.5
@@ -6238,13 +6113,6 @@
     {
      "name": "MoleAPI",
      "slug": "moleapi-com",
-     "in": 16.0024,
-     "out": 80.0118,
-     "rate": 2.0
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
      "in": 16.0024,
      "out": 80.0118,
      "rate": 2.0
@@ -6619,20 +6487,6 @@
      "in": 80.0,
      "out": 400.0,
      "rate": 10.0
-    },
-    {
-     "name": "xinsuanai",
-     "slug": "xinsuanai",
-     "in": 80.0,
-     "out": 400.0,
-     "rate": 10.0
-    },
-    {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 96.0142,
-     "out": 480.0708,
-     "rate": 12.002
     },
     {
      "name": "Qiny API",
@@ -7196,6 +7050,13 @@
      "rate": 0.16
     },
     {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 0.32,
+     "out": 1.6,
+     "rate": 0.16
+    },
+    {
      "name": "xfastapi",
      "slug": "xfastapi-ai",
      "in": 0.32,
@@ -7533,13 +7394,6 @@
      "rate": 0.333
     },
     {
-     "name": "9527CODE",
-     "slug": "9527-codes",
-     "in": 0.7,
-     "out": 3.5,
-     "rate": 0.35
-    },
-    {
      "name": "AutoRouter",
      "slug": "autorouter-top",
      "in": 0.7,
@@ -7781,13 +7635,6 @@
      "rate": 0.533
     },
     {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 1.0666,
-     "out": 5.333,
-     "rate": 0.533
-    },
-    {
      "name": "Uiuihao API",
      "slug": "api-uiuihao-com",
      "in": 1.0666,
@@ -7854,13 +7701,6 @@
     {
      "name": "GPTeam",
      "slug": "portal-gpteamservices-com",
-     "in": 1.3335,
-     "out": 6.6677,
-     "rate": 0.667
-    },
-    {
-     "name": "Pateway",
-     "slug": "pateway",
      "in": 1.3335,
      "out": 6.6677,
      "rate": 0.667
@@ -7943,13 +7783,6 @@
      "in": 1.5469,
      "out": 7.7345,
      "rate": 0.773
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 1.5558,
-     "out": 7.7789,
-     "rate": 0.778
     },
     {
      "name": "Mirgo",
@@ -8114,13 +7947,6 @@
      "rate": 1.0
     },
     {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 1.0
-    },
-    {
      "name": "星期天AI",
      "slug": "weekly-day-top",
      "in": 2.0003,
@@ -8280,13 +8106,6 @@
      "in": 2.9804,
      "out": 14.9022,
      "rate": 1.49
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
-     "in": 3.0,
-     "out": 15.0,
-     "rate": 1.5
     },
     {
      "name": "FastAI",
@@ -8634,13 +8453,6 @@
      "rate": 8.001
     },
     {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 16.0024,
-     "out": 80.0118,
-     "rate": 8.001
-    },
-    {
      "name": "小红马AIGS",
      "slug": "aigs-cc",
      "in": 16.56,
@@ -8730,7 +8542,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 0.778,
+   "median_rate": 0.8,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -9214,13 +9026,6 @@
      "rate": 0.333
     },
     {
-     "name": "9527CODE",
-     "slug": "9527-codes",
-     "in": 0.035,
-     "out": 0.175,
-     "rate": 0.35
-    },
-    {
      "name": "AutoRouter",
      "slug": "autorouter-top",
      "in": 0.035,
@@ -9361,13 +9166,6 @@
      "rate": 0.533
     },
     {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 0.0533,
-     "out": 0.2666,
-     "rate": 0.533
-    },
-    {
      "name": "Uiuihao API",
      "slug": "api-uiuihao-com",
      "in": 0.0533,
@@ -9424,13 +9222,6 @@
      "rate": 0.667
     },
     {
-     "name": "Pateway",
-     "slug": "pateway",
-     "in": 0.0667,
-     "out": 0.3334,
-     "rate": 0.667
-    },
-    {
      "name": "三头牛",
      "slug": "36niu-com",
      "in": 0.0667,
@@ -9478,13 +9269,6 @@
      "in": 0.075,
      "out": 0.375,
      "rate": 0.75
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 0.0778,
-     "out": 0.3889,
-     "rate": 0.778
     },
     {
      "name": "Krisphyn API",
@@ -9587,13 +9371,6 @@
     {
      "name": "SHUAI API",
      "slug": "shuaiapi-com",
-     "in": 0.1,
-     "out": 0.5,
-     "rate": 1.0
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 0.1,
      "out": 0.5,
      "rate": 1.0
@@ -9767,13 +9544,6 @@
      "rate": 1.4
     },
     {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
-     "in": 0.15,
-     "out": 0.75,
-     "rate": 1.5
-    },
-    {
      "name": "FastAI",
      "slug": "fastaitoken-com",
      "in": 0.15,
@@ -9835,6 +9605,13 @@
      "in": 0.1667,
      "out": 0.8335,
      "rate": 1.667
+    },
+    {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 0.168,
+     "out": 0.84,
+     "rate": 1.68
     },
     {
      "name": "YesCode",
@@ -10094,13 +9871,6 @@
      "in": 0.8,
      "out": 4.0,
      "rate": 8.0
-    },
-    {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 0.8001,
-     "out": 4.0006,
-     "rate": 8.001
     },
     {
      "name": "小红马AIGS",
@@ -10494,6 +10264,13 @@
      "rate": 0.15
     },
     {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 1.6,
+     "out": 8.0,
+     "rate": 0.16
+    },
+    {
      "name": "xfastapi",
      "slug": "xfastapi-ai",
      "in": 1.6,
@@ -10657,13 +10434,6 @@
     {
      "name": "Zeus-API",
      "slug": "zeusnorun-com",
-     "in": 2.5,
-     "out": 12.5,
-     "rate": 0.25
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 2.5,
      "out": 12.5,
      "rate": 0.25
@@ -11117,13 +10887,6 @@
      "rate": 1.0
     },
     {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 10.0,
-     "out": 75.0,
-     "rate": 1.0
-    },
-    {
      "name": "Xyusec API",
      "slug": "xyusec-com",
      "in": 10.0,
@@ -11362,13 +11125,6 @@
      "rate": 1.5
     },
     {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
-     "in": 15.0,
-     "out": 75.0,
-     "rate": 1.5
-    },
-    {
      "name": "Factory.pub",
      "slug": "factory-pub",
      "in": 15.0,
@@ -11595,13 +11351,6 @@
     {
      "name": "MoleAPI",
      "slug": "moleapi-com",
-     "in": 20.0029,
-     "out": 100.0148,
-     "rate": 2.0
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
      "in": 20.0029,
      "out": 100.0148,
      "rate": 2.0
@@ -11922,20 +11671,6 @@
      "rate": 10.0
     },
     {
-     "name": "xinsuanai",
-     "slug": "xinsuanai",
-     "in": 100.0,
-     "out": 100.0,
-     "rate": 10.0
-    },
-    {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 120.0177,
-     "out": 600.0885,
-     "rate": 12.002
-    },
-    {
      "name": "Qiny API",
      "slug": "chatnewai-com",
      "in": 166.6912,
@@ -11997,7 +11732,7 @@
    "model_key": "claude-sonnet-4-6",
    "price_slug": "claude-sonnet-4-6",
    "label": "Claude Sonnet 4.6",
-   "median_rate": 0.7,
+   "median_rate": 0.667,
    "own_page": true,
    "current": false,
    "official_in": 3.0,
@@ -12231,13 +11966,6 @@
     {
      "name": "ByteClaude",
      "slug": "claude-bestswifter-com",
-     "in": 0.9,
-     "out": 4.5,
-     "rate": 0.3
-    },
-    {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
      "in": 0.9,
      "out": 4.5,
      "rate": 0.3
@@ -12481,13 +12209,6 @@
      "rate": 0.75
     },
     {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 2.3343,
-     "out": 11.6717,
-     "rate": 0.778
-    },
-    {
      "name": "LinksAPI",
      "slug": "linksapi",
      "in": 2.4,
@@ -12530,13 +12251,6 @@
      "rate": 1.0
     },
     {
-     "name": "ClaudeCN",
-     "slug": "claudecn-top",
-     "in": 3.0,
-     "out": 15.0,
-     "rate": 1.0
-    },
-    {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
      "in": 3.0004,
@@ -12555,13 +12269,6 @@
      "slug": "platform-ope-ai",
      "in": 3.0,
      "out": 15.0,
-     "rate": 1.0
-    },
-    {
-     "name": "Pateway",
-     "slug": "pateway",
-     "in": 3.0004,
-     "out": 15.0022,
      "rate": 1.0
     },
     {
@@ -12602,13 +12309,6 @@
     {
      "name": "lyapunov-api",
      "slug": "api-lyapunov-vector-com",
-     "in": 3.0,
-     "out": 15.0,
-     "rate": 1.0
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 3.0,
      "out": 15.0,
      "rate": 1.0
@@ -12665,13 +12365,6 @@
     {
      "name": "AI8",
      "slug": "ai8-my",
-     "in": 4.5,
-     "out": 22.5,
-     "rate": 1.5
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 4.5,
      "out": 22.5,
      "rate": 1.5
@@ -12789,13 +12482,6 @@
      "rate": 3.034
     },
     {
-     "name": "xinsuanai",
-     "slug": "xinsuanai",
-     "in": 10.0,
-     "out": 50.0,
-     "rate": 3.333
-    },
-    {
      "name": "TimiCC",
      "slug": "timicc-com",
      "in": 10.0015,
@@ -12859,13 +12545,6 @@
      "rate": 10.0
     },
     {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 36.0053,
-     "out": 180.0266,
-     "rate": 12.002
-    },
-    {
      "name": "ZEN-AI",
      "slug": "zen-ai-top",
      "in": 36.0053,
@@ -12906,7 +12585,7 @@
    "model_key": "claude-opus-4-8",
    "price_slug": "claude-opus-4-8",
    "label": "Claude Opus 4.8",
-   "median_rate": 0.7,
+   "median_rate": 0.633,
    "own_page": true,
    "current": false,
    "official_in": 5.0,
@@ -13112,13 +12791,6 @@
     {
      "name": "Square API",
      "slug": "api-squarefaceicon-org",
-     "in": 1.25,
-     "out": 6.25,
-     "rate": 0.25
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 1.25,
      "out": 6.25,
      "rate": 0.25
@@ -13362,13 +13034,6 @@
      "rate": 0.75
     },
     {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 3.8906,
-     "out": 19.4529,
-     "rate": 0.778
-    },
-    {
      "name": "537 AI",
      "slug": "537-ai-net",
      "in": 4.0,
@@ -13385,13 +13050,6 @@
     {
      "name": "OpenOx",
      "slug": "openox",
-     "in": 4.0,
-     "out": 20.0,
-     "rate": 0.8
-    },
-    {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
      "in": 4.0,
      "out": 20.0,
      "rate": 0.8
@@ -13418,13 +13076,6 @@
      "rate": 0.997
     },
     {
-     "name": "ClaudeCN",
-     "slug": "claudecn-top",
-     "in": 5.0,
-     "out": 25.0,
-     "rate": 1.0
-    },
-    {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
      "in": 5.0007,
@@ -13436,13 +13087,6 @@
      "slug": "kkaiapi-com",
      "in": 5.0,
      "out": 25.0,
-     "rate": 1.0
-    },
-    {
-     "name": "Pateway",
-     "slug": "pateway",
-     "in": 5.0007,
-     "out": 25.0037,
      "rate": 1.0
     },
     {
@@ -13539,13 +13183,6 @@
     {
      "name": "CCTQ",
      "slug": "cctq",
-     "in": 7.5,
-     "out": 37.5,
-     "rate": 1.5
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 7.5,
      "out": 37.5,
      "rate": 1.5
@@ -13670,13 +13307,6 @@
      "rate": 3.6
     },
     {
-     "name": "xinsuanai",
-     "slug": "xinsuanai",
-     "in": 20.0,
-     "out": 100.0,
-     "rate": 4.0
-    },
-    {
      "name": "无限API",
      "slug": "infai-cc",
      "in": 20.0,
@@ -13724,13 +13354,6 @@
      "in": 50.0,
      "out": 250.0,
      "rate": 10.0
-    },
-    {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 60.0089,
-     "out": 300.0442,
-     "rate": 12.002
     },
     {
      "name": "Wytkt API",
@@ -13759,7 +13382,7 @@
    "model_key": "claude-opus-5",
    "price_slug": "claude-opus-5",
    "label": "Claude Opus 5",
-   "median_rate": 0.7,
+   "median_rate": 0.6,
    "own_page": true,
    "current": false,
    "official_in": 5.0,
@@ -13965,13 +13588,6 @@
     {
      "name": "Square API",
      "slug": "api-squarefaceicon-org",
-     "in": 1.25,
-     "out": 6.25,
-     "rate": 0.25
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 1.25,
      "out": 6.25,
      "rate": 0.25
@@ -14222,13 +13838,6 @@
      "rate": 0.75
     },
     {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 3.8906,
-     "out": 19.4529,
-     "rate": 0.778
-    },
-    {
      "name": "537 AI",
      "slug": "537-ai-net",
      "in": 4.0,
@@ -14245,13 +13854,6 @@
     {
      "name": "OpenOx",
      "slug": "openox",
-     "in": 4.0,
-     "out": 20.0,
-     "rate": 0.8
-    },
-    {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
      "in": 4.0,
      "out": 20.0,
      "rate": 0.8
@@ -14278,13 +13880,6 @@
      "rate": 0.997
     },
     {
-     "name": "ClaudeCN",
-     "slug": "claudecn-top",
-     "in": 5.0,
-     "out": 25.0,
-     "rate": 1.0
-    },
-    {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
      "in": 5.0007,
@@ -14296,13 +13891,6 @@
      "slug": "kkaiapi-com",
      "in": 5.0,
      "out": 25.0,
-     "rate": 1.0
-    },
-    {
-     "name": "Pateway",
-     "slug": "pateway",
-     "in": 5.0007,
-     "out": 25.0037,
      "rate": 1.0
     },
     {
@@ -14399,13 +13987,6 @@
     {
      "name": "CCTQ",
      "slug": "cctq",
-     "in": 7.5,
-     "out": 37.5,
-     "rate": 1.5
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 7.5,
      "out": 37.5,
      "rate": 1.5
@@ -14523,13 +14104,6 @@
      "rate": 3.6
     },
     {
-     "name": "xinsuanai",
-     "slug": "xinsuanai",
-     "in": 20.0,
-     "out": 100.0,
-     "rate": 4.0
-    },
-    {
      "name": "无限API",
      "slug": "infai-cc",
      "in": 20.0,
@@ -14579,13 +14153,6 @@
      "rate": 10.0
     },
     {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 60.0089,
-     "out": 300.0442,
-     "rate": 12.002
-    },
-    {
      "name": "Wytkt API",
      "slug": "wytkt-cn",
      "in": 75.0,
@@ -14612,7 +14179,7 @@
    "model_key": "claude-fable-5",
    "price_slug": "claude-fable-5",
    "label": "Claude Fable 5",
-   "median_rate": 1.04,
+   "median_rate": 1.0,
    "own_page": true,
    "current": false,
    "official_in": 10.0,
@@ -14699,13 +14266,6 @@
     {
      "name": "Die Ge",
      "slug": "die-ge",
-     "in": 2.5,
-     "out": 12.5,
-     "rate": 0.25
-    },
-    {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
      "in": 2.5,
      "out": 12.5,
      "rate": 0.25
@@ -14893,13 +14453,6 @@
      "rate": 1.0
     },
     {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 10.0,
-     "out": 75.0,
-     "rate": 1.0
-    },
-    {
      "name": "Xyusec API",
      "slug": "xyusec-com",
      "in": 10.0,
@@ -14986,13 +14539,6 @@
     {
      "name": "CCTQ",
      "slug": "cctq",
-     "in": 15.0,
-     "out": 75.0,
-     "rate": 1.5
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 15.0,
      "out": 75.0,
      "rate": 1.5
@@ -15087,13 +14633,6 @@
      "in": 18.6694,
      "out": 93.3471,
      "rate": 1.867
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 20.0029,
-     "out": 100.0148,
-     "rate": 2.0
     },
     {
      "name": "boxying",
@@ -15229,20 +14768,6 @@
      "rate": 10.0
     },
     {
-     "name": "xinsuanai",
-     "slug": "xinsuanai",
-     "in": 100.0,
-     "out": 100.0,
-     "rate": 10.0
-    },
-    {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 120.0177,
-     "out": 600.0885,
-     "rate": 12.002
-    },
-    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 1120.1652,
@@ -15255,7 +14780,7 @@
    "model_key": "claude-sonnet-5",
    "price_slug": "claude-sonnet-5",
    "label": "Claude Sonnet 5",
-   "median_rate": 0.7,
+   "median_rate": 0.683,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -15494,13 +15019,6 @@
      "rate": 0.667
     },
     {
-     "name": "Pateway",
-     "slug": "pateway",
-     "in": 1.3335,
-     "out": 6.6677,
-     "rate": 0.667
-    },
-    {
      "name": "三头牛",
      "slug": "36niu-com",
      "in": 1.3335,
@@ -15529,13 +15047,6 @@
      "rate": 0.7
     },
     {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 1.5562,
-     "out": 7.7811,
-     "rate": 0.778
-    },
-    {
      "name": "537 AI",
      "slug": "537-ai-net",
      "in": 1.6,
@@ -15552,13 +15063,6 @@
     {
      "name": "LinksAPI",
      "slug": "linksapi",
-     "in": 1.6,
-     "out": 8.0,
-     "rate": 0.8
-    },
-    {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
      "in": 1.6,
      "out": 8.0,
      "rate": 0.8
@@ -15620,13 +15124,6 @@
      "rate": 1.0
     },
     {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 1.0
-    },
-    {
      "name": "小马API",
      "slug": "xiaoma-best",
      "in": 2.0,
@@ -15660,13 +15157,6 @@
      "in": 2.9883,
      "out": 14.9413,
      "rate": 1.494
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
-     "in": 3.0,
-     "out": 15.0,
-     "rate": 1.5
     },
     {
      "name": "APINebula",
@@ -15751,13 +15241,6 @@
      "in": 16.0,
      "out": 80.0,
      "rate": 8.0
-    },
-    {
-     "name": "Sublyx",
-     "slug": "sublyx",
-     "in": 16.0024,
-     "out": 80.0118,
-     "rate": 8.001
     },
     {
      "name": "Xiamiapi",
@@ -15895,7 +15378,7 @@
     "rate": 0.5
    },
    "water": "模型为真",
-   "anomaly": null,
+   "anomaly": "国内IP不能访问",
    "min_topup": "¥20",
    "bonus": null,
    "invoice": "yes",
@@ -15958,31 +15441,6 @@
     "cache": "缓存优秀",
     "cache_color": "good",
     "wait_s": 2.8
-   }
-  },
-  {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "tier": "S",
-   "price": {
-    "in": 0.5,
-    "out": 2.5,
-    "rate": 0.125
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "yes",
-   "invoice_note": "充值满500可开票、8%税费",
-   "refund": "10%手续费",
-   "bench": {
-    "model": "Claude Opus 5.5",
-    "billing": "完全对得上",
-    "billing_color": "good",
-    "cache": "缓存优秀",
-    "cache_color": "good",
-    "wait_s": 7.1
    }
   },
   {
@@ -16056,6 +15514,16 @@
    }
   },
   {
+   "name": "枢码AI",
+   "slug": "hubcodex-fun",
+   "tier": "B",
+   "price": {
+    "in": 0.5,
+    "out": 2.5,
+    "rate": 0.125
+   }
+  },
+  {
    "name": "boxying",
    "slug": "boxying",
    "tier": "B",
@@ -16093,16 +15561,6 @@
     "in": 0.4,
     "out": 2.0,
     "rate": 0.1
-   }
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "tier": "B",
-   "price": {
-    "in": 3.11,
-    "out": 15.56,
-    "rate": 0.778
    }
   },
   {
@@ -16274,16 +15732,6 @@
     "out": 0.6,
     "rate": 0.03
    }
-  },
-  {
-   "name": "gods",
-   "slug": "meisgold-top",
-   "tier": "B",
-   "price": {
-    "in": 0.32,
-    "out": 1.6,
-    "rate": 0.08
-   }
   }
  ],
  "bench": [
@@ -16358,16 +15806,6 @@
    "wait_s": 2.8
   },
   {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存优秀",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 7.1
-  },
-  {
    "name": "维塔斯 AI",
    "slug": "aiwts-com",
    "model": "Claude Opus 5.5",
@@ -16388,6 +15826,16 @@
    "wait_s": 3.8
   },
   {
+   "name": "枢码AI",
+   "slug": "hubcodex-fun",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 7.1
+  },
+  {
    "name": "boxying",
    "slug": "boxying",
    "model": "Claude Opus 5.5",
@@ -16396,16 +15844,6 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 4.4
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "model": "Claude Opus 5",
-   "cache": "缓存优秀",
-   "billing": "比标价还便宜",
-   "cache_color": "good",
-   "billing_color": "info",
-   "wait_s": 3.3
   },
   {
    "name": "CoreCode",
@@ -16436,6 +15874,16 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 4.5
+  },
+  {
+   "name": "RunAPI",
+   "slug": null,
+   "model": "Claude Opus 5",
+   "cache": "缓存优秀",
+   "billing": "比标价还便宜",
+   "cache_color": "good",
+   "billing_color": "info",
+   "wait_s": 3.3
   },
   {
    "name": "皮卡丘token商店",
@@ -16479,7 +15927,7 @@
   },
   {
    "name": "Code0.ai",
-   "slug": "code0-ai",
+   "slug": null,
    "model": "Claude Opus 5.5",
    "cache": "缓存优秀",
    "billing": "完全对得上",
@@ -16498,5 +15946,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

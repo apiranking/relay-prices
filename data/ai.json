@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 434,
+ "site_count": 424,
  "rows": [
   {
    "name": "12API",
@@ -54,17 +54,6 @@
     "gemini": 0.3,
     "grok": 0.25,
     "deepseek": 0.2
-   }
-  },
-  {
-   "name": "9527CODE",
-   "slug": "9527-codes",
-   "rates": {
-    "claude": 0.35,
-    "openai": 0.08,
-    "gemini": 0.25,
-    "grok": 0.25,
-    "deepseek": 0.1
    }
   },
   {
@@ -376,6 +365,17 @@
    }
   },
   {
+   "name": "LaneAI",
+   "slug": "rjk66-cn",
+   "rates": {
+    "claude": 0.16,
+    "openai": 0.36,
+    "gemini": 0.175,
+    "deepseek": 0.075,
+    "grok": 0.2
+   }
+  },
+  {
    "name": "LantAPI",
    "slug": "gerlantapi",
    "rates": {
@@ -560,28 +560,6 @@
     "grok": 0.02,
     "gemini": 0.1,
     "deepseek": 0.05
-   }
-  },
-  {
-   "name": "PackyCode",
-   "slug": "packyapi-com",
-   "rates": {
-    "claude": 0.3,
-    "openai": 0.5,
-    "grok": 0.1,
-    "deepseek": 0.25,
-    "gemini": 7.0
-   }
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "rates": {
-    "claude": 0.778,
-    "openai": 0.393,
-    "gemini": 0.7,
-    "grok": 0.467,
-    "deepseek": 0.247
    }
   },
   {
@@ -934,17 +912,6 @@
     "grok": 0.5,
     "gemini": 0.25,
     "deepseek": 0.05
-   }
-  },
-  {
-   "name": "xiaojing",
-   "slug": "open-xiaojingai-com",
-   "rates": {
-    "claude": 0.25,
-    "openai": 0.1,
-    "grok": 0.1,
-    "gemini": 0.25,
-    "deepseek": 0.55
    }
   },
   {
@@ -1394,16 +1361,6 @@
     "openai": 0.5,
     "gemini": 1.8,
     "grok": 0.15
-   }
-  },
-  {
-   "name": "Code0.ai",
-   "slug": "code0-ai",
-   "rates": {
-    "claude": 1.5,
-    "openai": 0.8,
-    "gemini": 0.75,
-    "deepseek": 0.7
    }
   },
   {
@@ -2007,16 +1964,6 @@
    }
   },
   {
-   "name": "知界API",
-   "slug": "zjapi-com",
-   "rates": {
-    "openai": 10.668,
-    "gemini": 3.334,
-    "grok": 13.335,
-    "deepseek": 0.1
-   }
-  },
-  {
    "name": "神稳AI",
    "slug": "shenwenai-com",
    "rates": {
@@ -2513,15 +2460,6 @@
    }
   },
   {
-   "name": "Sublyx",
-   "slug": "sublyx",
-   "rates": {
-    "claude": 8.001,
-    "openai": 1.667,
-    "grok": 15.002
-   }
-  },
-  {
    "name": "TK API",
    "slug": "tkapi-cc-cd",
    "rates": {
@@ -2753,15 +2691,6 @@
     "claude": 1.25,
     "openai": 0.24,
     "gemini": 1.0
-   }
-  },
-  {
-   "name": "xinsuanai",
-   "slug": "xinsuanai",
-   "rates": {
-    "claude": 3.333,
-    "gemini": 5.0,
-    "openai": 2.0
    }
   },
   {
@@ -3048,14 +2977,6 @@
    }
   },
   {
-   "name": "ClaudeCN",
-   "slug": "claudecn-top",
-   "rates": {
-    "claude": 1.0,
-    "gemini": 7.0
-   }
-  },
-  {
    "name": "Codeagent API",
    "slug": "codeagent-cloud",
    "rates": {
@@ -3224,14 +3145,6 @@
    }
   },
   {
-   "name": "Pateway",
-   "slug": "pateway",
-   "rates": {
-    "claude": 0.667,
-    "openai": 0.333
-   }
-  },
-  {
    "name": "PingCode",
    "slug": "pingcode",
    "rates": {
@@ -3269,14 +3182,6 @@
    "rates": {
     "grok": 0.06,
     "deepseek": 0.016
-   }
-  },
-  {
-   "name": "STA1N API",
-   "slug": "sta1n-cn",
-   "rates": {
-    "gemini": 0.2,
-    "deepseek": 0.25
    }
   },
   {
@@ -4100,7 +4005,7 @@
    "tier": "S",
    "price": null,
    "water": "模型为真",
-   "anomaly": null,
+   "anomaly": "国内IP不能访问",
    "min_topup": "¥20",
    "bonus": null,
    "invoice": "yes",
@@ -4137,20 +4042,6 @@
    "bench": null
   },
   {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "tier": "S",
-   "price": null,
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "yes",
-   "invoice_note": "充值满500可开票、8%税费",
-   "refund": "10%手续费",
-   "bench": null
-  },
-  {
    "name": "维塔斯 AI",
    "slug": "aiwts-com",
    "tier": "S",
@@ -4179,5 +4070,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

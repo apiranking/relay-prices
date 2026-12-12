@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 201,
+ "site_count": 195,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -329,6 +329,12 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
+   "name": "LaneAI",
+   "slug": "rjk66-cn",
+   "rate": 0.075,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
    "name": "ZeroCat",
    "slug": "zero-cat",
    "rate": 0.075,
@@ -353,12 +359,6 @@
    "model": "DeepSeek V4 Pro"
   },
   {
-   "name": "9527CODE",
-   "slug": "9527-codes",
-   "rate": 0.1,
-   "model": "DeepSeek V4 Pro"
-  },
-  {
    "name": "Openai_",
    "slug": "aiooapi-com",
    "rate": 0.1,
@@ -379,12 +379,6 @@
   {
    "name": "寒鹤的小破站",
    "slug": "hanhegufei-online",
-   "rate": 0.1,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "知界API",
-   "slug": "zjapi-com",
    "rate": 0.1,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -581,12 +575,6 @@
    "model": "DeepSeek V4 Pro"
   },
   {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "rate": 0.247,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
    "name": "GoAI",
    "slug": "goai-im",
    "rate": 0.25,
@@ -595,18 +583,6 @@
   {
    "name": "Lumda AI",
    "slug": "lumdatech-com",
-   "rate": 0.25,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "PackyCode",
-   "slug": "packyapi-com",
-   "rate": 0.25,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "STA1N API",
-   "slug": "sta1n-cn",
    "rate": 0.25,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -917,12 +893,6 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "xiaojing",
-   "slug": "open-xiaojingai-com",
-   "rate": 0.55,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
    "name": "小红马AIGS",
    "slug": "aigs-cc",
    "rate": 0.585,
@@ -1003,12 +973,6 @@
   {
    "name": "CCTQ",
    "slug": "cctq",
-   "rate": 0.7,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "Code0.ai",
-   "slug": "code0-ai",
    "rate": 0.7,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -1567,6 +1531,13 @@
      "rate": 0.075
     },
     {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 0.15,
+     "out": 0.6,
+     "rate": 0.075
+    },
+    {
      "name": "PRY API",
      "slug": "bearlab-ai",
      "in": 0.15,
@@ -1641,13 +1612,6 @@
      "slug": "hanhegufei-online",
      "in": 0.2,
      "out": 0.8,
-     "rate": 0.1
-    },
-    {
-     "name": "知界API",
-     "slug": "zjapi-com",
-     "in": 0.2,
-     "out": 0.8001,
      "rate": 0.1
     },
     {
@@ -1861,13 +1825,6 @@
      "rate": 0.2
     },
     {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 0.4939,
-     "out": 1.9756,
-     "rate": 0.247
-    },
-    {
      "name": "FlyRouter",
      "slug": "flyrouter-ai",
      "in": 0.5001,
@@ -1884,20 +1841,6 @@
     {
      "name": "Lumda AI",
      "slug": "lumdatech-com",
-     "in": 0.5,
-     "out": 2.0,
-     "rate": 0.25
-    },
-    {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 0.5,
-     "out": 2.0,
-     "rate": 0.25
-    },
-    {
-     "name": "STA1N API",
-     "slug": "sta1n-cn",
      "in": 0.5,
      "out": 2.0,
      "rate": 0.25
@@ -2031,13 +1974,6 @@
     {
      "name": "12API",
      "slug": "12ai-org",
-     "in": 0.7,
-     "out": 2.8,
-     "rate": 0.35
-    },
-    {
-     "name": "9527CODE",
-     "slug": "9527-codes",
      "in": 0.7,
      "out": 2.8,
      "rate": 0.35
@@ -2274,13 +2210,6 @@
      "rate": 0.55
     },
     {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
-     "in": 1.1,
-     "out": 4.4,
-     "rate": 0.55
-    },
-    {
      "name": "小红马AIGS",
      "slug": "aigs-cc",
      "in": 1.17,
@@ -2374,13 +2303,6 @@
     {
      "name": "CCTQ",
      "slug": "cctq",
-     "in": 1.4,
-     "out": 5.6,
-     "rate": 0.7
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 1.4,
      "out": 5.6,
      "rate": 0.7
@@ -2637,7 +2559,7 @@
    "model_key": "deepseek-v4-pro",
    "price_slug": "deepseek-v4-pro",
    "label": "DeepSeek V4 Pro",
-   "median_rate": 0.25,
+   "median_rate": 0.245,
    "own_page": true,
    "current": false,
    "official_in": 9.0,
@@ -2960,6 +2882,13 @@
      "rate": 0.073
     },
     {
+     "name": "LaneAI",
+     "slug": "rjk66-cn",
+     "in": 0.675,
+     "out": 2.025,
+     "rate": 0.075
+    },
+    {
      "name": "ZeroCat",
      "slug": "zero-cat",
      "in": 0.675,
@@ -3000,13 +2929,6 @@
      "in": 0.87,
      "out": 1.74,
      "rate": 0.097
-    },
-    {
-     "name": "9527CODE",
-     "slug": "9527-codes",
-     "in": 0.9,
-     "out": 2.7,
-     "rate": 0.1
     },
     {
      "name": "Openai_",
@@ -3240,13 +3162,6 @@
      "rate": 0.25
     },
     {
-     "name": "PackyCode",
-     "slug": "packyapi-com",
-     "in": 2.25,
-     "out": 6.75,
-     "rate": 0.25
-    },
-    {
      "name": "deepkey",
      "slug": "deepkey-top",
      "in": 2.25,
@@ -3402,13 +3317,6 @@
      "rate": 0.4
     },
     {
-     "name": "STA1N API",
-     "slug": "sta1n-cn",
-     "in": 3.6,
-     "out": 10.8,
-     "rate": 0.4
-    },
-    {
      "name": "YeToken",
      "slug": "yetoken-vip",
      "in": 3.6,
@@ -3449,13 +3357,6 @@
      "in": 4.05,
      "out": 12.15,
      "rate": 0.45
-    },
-    {
-     "name": "RunAPI",
-     "slug": "runapi-co",
-     "in": 4.4451,
-     "out": 13.3353,
-     "rate": 0.494
     },
     {
      "name": "Code-Plan（内部站点）",
@@ -3535,13 +3436,6 @@
      "rate": 0.637
     },
     {
-     "name": "xiaojing",
-     "slug": "open-xiaojingai-com",
-     "in": 5.94,
-     "out": 17.82,
-     "rate": 0.66
-    },
-    {
      "name": "GoAI",
      "slug": "goai-im",
      "in": 6.0,
@@ -3566,13 +3460,6 @@
     {
      "name": "12API",
      "slug": "12ai-org",
-     "in": 6.3,
-     "out": 18.9,
-     "rate": 0.7
-    },
-    {
-     "name": "Code0.ai",
-     "slug": "code0-ai",
      "in": 6.3,
      "out": 18.9,
      "rate": 0.7
@@ -3680,13 +3567,6 @@
      "slug": "moleapi-com",
      "in": 8.8013,
      "out": 26.6706,
-     "rate": 0.978
-    },
-    {
-     "name": "知界API",
-     "slug": "zjapi-com",
-     "in": 8.8013,
-     "out": 26.4039,
      "rate": 0.978
     },
     {
@@ -3937,24 +3817,6 @@
    "bench": null
   },
   {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "tier": "S",
-   "price": {
-    "in": 0.6,
-    "out": 2.4,
-    "rate": 0.3
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "yes",
-   "invoice_note": "充值满500可开票、8%税费",
-   "refund": "10%手续费",
-   "bench": null
-  },
-  {
    "name": "维塔斯 AI",
    "slug": "aiwts-com",
    "tier": "S",
@@ -4001,6 +3863,16 @@
    }
   },
   {
+   "name": "枢码AI",
+   "slug": "hubcodex-fun",
+   "tier": "B",
+   "price": {
+    "in": 0.6,
+    "out": 2.4,
+    "rate": 0.3
+   }
+  },
+  {
    "name": "GoAI",
    "slug": "goai-im",
    "tier": "B",
@@ -4008,16 +3880,6 @@
     "in": 0.5,
     "out": 1.0,
     "rate": 0.25
-   }
-  },
-  {
-   "name": "RunAPI",
-   "slug": "runapi-co",
-   "tier": "B",
-   "price": {
-    "in": 0.49,
-    "out": 1.98,
-    "rate": 0.247
    }
   },
   {
@@ -4171,16 +4033,6 @@
    }
   },
   {
-   "name": "PackyCode",
-   "slug": "packyapi-com",
-   "tier": "B",
-   "price": {
-    "in": 0.5,
-    "out": 2.0,
-    "rate": 0.25
-   }
-  },
-  {
    "name": "Kuaipao API",
    "slug": "kuaipao-pro",
    "tier": "B",
@@ -4198,16 +4050,6 @@
     "in": 0.75,
     "out": 1.5,
     "rate": 0.375
-   }
-  },
-  {
-   "name": "xiaojing",
-   "slug": "open-xiaojingai-com",
-   "tier": "B",
-   "price": {
-    "in": 1.1,
-    "out": 4.4,
-    "rate": 0.55
    }
   },
   {
@@ -4279,17 +4121,7 @@
     "out": 2.0,
     "rate": 0.25
    }
-  },
-  {
-   "name": "PRY API",
-   "slug": "bearlab-ai",
-   "tier": "B",
-   "price": {
-    "in": 0.15,
-    "out": 0.6,
-    "rate": 0.075
-   }
   }
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
