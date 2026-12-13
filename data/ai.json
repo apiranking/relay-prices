@@ -810,9 +810,9 @@
    "rates": {
     "claude": 0.773,
     "deepseek": 0.4,
+    "openai": 0.076,
     "gemini": 0.303,
-    "grok": 0.995,
-    "openai": 0.076
+    "grok": 0.995
    }
   },
   {
@@ -2916,8 +2916,8 @@
    "name": "AI giá rẻ",
    "slug": "llm-trnhieu-dev",
    "rates": {
-    "claude": 0.019,
-    "openai": 0.008
+    "openai": 0.008,
+    "claude": 0.019
    }
   },
   {

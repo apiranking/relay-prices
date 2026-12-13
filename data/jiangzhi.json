@@ -8,16 +8,16 @@
   {
    "name": "UU API",
    "slug": "uuapi-net",
-   "model": "GPT-6.2 Astra",
+   "model": "GPT-6.3 Astra",
    "tier": "medium 档",
-   "image": 3596
+   "image": 6021
   },
   {
    "name": "H API",
    "slug": "h-api",
-   "model": "GPT-6.2 Astra",
+   "model": "GPT-6.3 Astra",
    "tier": "medium 档",
-   "image": 3597
+   "image": 5982
   },
   {
    "name": "OpenOx",
@@ -30,20 +30,20 @@
  "hidden": 0,
  "cases": [
   {
-   "model": "GPT-6 Astra",
-   "tier": "max / high 档",
-   "image": 23
+   "model": "GPT-6.3 Astra",
+   "tier": "medium 档",
+   "image": 5993
+  },
+  {
+   "model": "GPT-6.3 Astra",
+   "tier": "medium 档",
+   "image": 5989
   },
   {
    "model": "GPT-6 Astra",
    "tier": "max / high 档",
    "image": 26
-  },
-  {
-   "model": "GPT-6 Astra",
-   "tier": "max / high 档",
-   "image": 25
   }
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-13"
 }
