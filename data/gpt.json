@@ -19260,7 +19260,7 @@
     "rate": 0.39
    },
    "water": "模型为真",
-   "anomaly": "国内IP不能访问",
+   "anomaly": null,
    "min_topup": "¥20",
    "bonus": null,
    "invoice": "yes",
@@ -19626,5 +19626,5 @@
    }
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }
