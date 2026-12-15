@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 251,
+ "site_count": 253,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -56,12 +56,6 @@
    "name": "100 Hub",
    "slug": "aiboys-xyz",
    "rate": 0.075,
-   "model": "Gemini 4 Neon"
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "rate": 0.079,
    "model": "Gemini 4 Neon"
   },
   {
@@ -359,6 +353,12 @@
    "model": "Gemini 4 Neon"
   },
   {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.151,
+   "model": "Gemini 3.8 Flash"
+  },
+  {
    "name": "Nova AI",
    "slug": "novai-su",
    "rate": 0.167,
@@ -524,6 +524,12 @@
    "name": "Yuhe",
    "slug": "yuhe-win",
    "rate": 0.275,
+   "model": "Gemini 3.8 Flash"
+  },
+  {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "rate": 0.293,
    "model": "Gemini 3.8 Flash"
   },
   {
@@ -997,6 +1003,12 @@
   {
    "name": "AutoRouter",
    "slug": "autorouter-top",
+   "rate": 1.0,
+   "model": "Gemini 4 Neon"
+  },
+  {
+   "name": "DawCode",
+   "slug": "dawclaudecode-com",
    "rate": 1.0,
    "model": "Gemini 4 Neon"
   },
@@ -1545,13 +1557,6 @@
      "rate": 0.075
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.238,
-     "out": 1.1902,
-     "rate": 0.079
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.27,
@@ -2098,6 +2103,13 @@
      "rate": 0.322
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.9935,
+     "out": 4.9674,
+     "rate": 0.331
+    },
+    {
      "name": "AIHub",
      "slug": "aihub-dog",
      "in": 1.05,
@@ -2180,6 +2192,13 @@
      "in": 1.35,
      "out": 6.75,
      "rate": 0.45
+    },
+    {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 1.3878,
+     "out": 6.939,
+     "rate": 0.463
     },
     {
      "name": "AiHao - AI智能体的加油站",
@@ -2548,6 +2567,13 @@
     {
      "name": "AutoRouter",
      "slug": "autorouter-top",
+     "in": 3.0,
+     "out": 15.0,
+     "rate": 1.0
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 3.0,
      "out": 15.0,
      "rate": 1.0
@@ -3273,13 +3299,6 @@
      "rate": 0.111
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.272,
-     "out": 1.3602,
-     "rate": 0.136
-    },
-    {
      "name": "poloai",
      "slug": "poloai",
      "in": 0.274,
@@ -3502,6 +3521,13 @@
      "in": 0.7,
      "out": 3.5,
      "rate": 0.35
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.8001,
+     "out": 4.0006,
+     "rate": 0.4
     },
     {
      "name": "AI百宝箱",
@@ -3840,6 +3866,13 @@
      "rate": 0.9
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 1.8581,
+     "out": 9.2907,
+     "rate": 0.929
+    },
+    {
      "name": "AIAPI World",
      "slug": "aiapi-world",
      "in": 1.994,
@@ -3849,6 +3882,13 @@
     {
      "name": "Apilio",
      "slug": "apilio-ai",
+     "in": 2.0,
+     "out": 10.0,
+     "rate": 1.0
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 2.0,
      "out": 10.0,
      "rate": 1.0
@@ -4686,13 +4726,6 @@
      "rate": 0.111
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.272,
-     "out": 1.3602,
-     "rate": 0.136
-    },
-    {
      "name": "poloai",
      "slug": "poloai",
      "in": 0.274,
@@ -5015,6 +5048,13 @@
      "rate": 0.46
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.9335,
+     "out": 4.6674,
+     "rate": 0.467
+    },
+    {
      "name": "Die Ge",
      "slug": "die-ge",
      "in": 1.0,
@@ -5268,6 +5308,13 @@
      "rate": 0.9
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 1.9743,
+     "out": 9.8714,
+     "rate": 0.987
+    },
+    {
      "name": "AIAPI World",
      "slug": "aiapi-world",
      "in": 1.994,
@@ -5277,6 +5324,13 @@
     {
      "name": "Apilio",
      "slug": "apilio-ai",
+     "in": 2.0,
+     "out": 10.0,
+     "rate": 1.0
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 2.0,
      "out": 10.0,
      "rate": 1.0
@@ -6073,13 +6127,6 @@
      "rate": 0.111
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.272,
-     "out": 1.6322,
-     "rate": 0.136
-    },
-    {
      "name": "poloai",
      "slug": "poloai",
      "in": 0.274,
@@ -6106,6 +6153,13 @@
      "in": 0.3,
      "out": 1.8,
      "rate": 0.15
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.3567,
+     "out": 2.1403,
+     "rate": 0.178
     },
     {
      "name": "cicadas",
@@ -6710,6 +6764,13 @@
      "rate": 1.0
     },
     {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 2.0,
+     "out": 12.0,
+     "rate": 1.0
+    },
+    {
      "name": "Dualseason API",
      "slug": "dualseason-com",
      "in": 2.0,
@@ -7220,13 +7281,6 @@
      "rate": 0.075
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.1194,
-     "out": 0.5954,
-     "rate": 0.079
-    },
-    {
      "name": "YunServer API",
      "slug": "api-yunserver-cn",
      "in": 0.132,
@@ -7647,6 +7701,13 @@
      "rate": 0.301
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.4551,
+     "out": 2.2753,
+     "rate": 0.303
+    },
+    {
      "name": "BMCCA",
      "slug": "cca-maya-today",
      "in": 0.483,
@@ -7680,6 +7741,13 @@
      "in": 0.6,
      "out": 3.0,
      "rate": 0.4
+    },
+    {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.6097,
+     "out": 3.0485,
+     "rate": 0.407
     },
     {
      "name": "Kedaya AI 中转站",
@@ -8317,7 +8385,7 @@
    "model_key": "gemini-3.8-flash",
    "price_slug": "gemini-3-8-flash",
    "label": "Gemini 3.8 Flash",
-   "median_rate": 0.303,
+   "median_rate": 0.301,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -8386,13 +8454,6 @@
      "in": 0.1125,
      "out": 0.5625,
      "rate": 0.075
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.1194,
-     "out": 0.5954,
-     "rate": 0.079
     },
     {
      "name": "Moyuu",
@@ -8675,6 +8736,13 @@
      "rate": 0.15
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.2267,
+     "out": 1.1335,
+     "rate": 0.151
+    },
+    {
      "name": "Nova AI",
      "slug": "novai-su",
      "in": 0.25,
@@ -8841,6 +8909,13 @@
      "in": 0.4125,
      "out": 2.0625,
      "rate": 0.275
+    },
+    {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.4401,
+     "out": 2.2003,
+     "rate": 0.293
     },
     {
      "name": "2Y API",
@@ -9451,13 +9526,6 @@
    "official_cache_read": null,
    "rows": [
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.1194,
-     "out": 0.7141,
-     "rate": 0.079
-    },
-    {
      "name": "CodingRouter",
      "slug": "codingrouter",
      "in": 0.15,
@@ -9658,6 +9726,13 @@
      "slug": "aiapi-world",
      "in": 1.5005,
      "out": 9.0029,
+     "rate": 1.0
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 1.5,
+     "out": 9.0,
      "rate": 1.0
     },
     {
@@ -9904,20 +9979,13 @@
    "model_key": "gemini-3.7-flash",
    "price_slug": "gemini-3-7-flash",
    "label": "Gemini 3.7 Flash",
-   "median_rate": 0.35,
+   "median_rate": 0.4,
    "own_page": false,
    "current": false,
    "official_in": 1.5,
    "official_out": 7.5,
    "official_cache_read": null,
    "rows": [
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.1192,
-     "out": 0.5961,
-     "rate": 0.079
-    },
     {
      "name": "CodingRouter",
      "slug": "codingrouter",
@@ -10097,6 +10165,24 @@
    "bench": null
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "tier": "S",
+   "price": {
+    "in": 1.39,
+    "out": 6.94,
+    "rate": 0.463
+   },
+   "water": null,
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "100元起开，有手续费",
+   "refund": null,
+   "bench": null
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "tier": "S",
@@ -10205,9 +10291,9 @@
    "slug": "a6api",
    "tier": "B",
    "price": {
-    "in": 0.24,
-    "out": 1.19,
-    "rate": 0.079
+    "in": 0.99,
+    "out": 4.97,
+    "rate": 0.331
    }
   },
   {
@@ -10451,5 +10537,5 @@
    }
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

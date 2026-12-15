@@ -1,15 +1,9 @@
 {
  "vendor": "Grok",
- "site_count": 192,
- "min_rate": 0.004,
+ "site_count": 193,
+ "min_rate": 0.01,
  "median_rate": 0.25,
  "sites": [
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "rate": 0.004,
-   "model": "Grok 4.7"
-  },
   {
    "name": "Code-Plan（内部站点）",
    "slug": "o-ai-me",
@@ -26,6 +20,12 @@
    "name": "鑫旺Neko API",
    "slug": "790053500-com",
    "rate": 0.01,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.012,
    "model": "Grok 4.7"
   },
   {
@@ -116,6 +116,12 @@
    "name": "deepkey",
    "slug": "deepkey-top",
    "rate": 0.06,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "rate": 0.07,
    "model": "Grok 4.7"
   },
   {
@@ -1170,13 +1176,6 @@
    "official_cache_read": null,
    "rows": [
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.008,
-     "out": 0.024,
-     "rate": 0.004
-    },
-    {
      "name": "Code-Plan（内部站点）",
      "slug": "o-ai-me",
      "in": 0.02,
@@ -1196,6 +1195,13 @@
      "in": 0.02,
      "out": 0.06,
      "rate": 0.01
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.024,
+     "out": 0.072,
+     "rate": 0.012
     },
     {
      "name": "PRY API",
@@ -1301,6 +1307,13 @@
      "in": 0.12,
      "out": 0.36,
      "rate": 0.06
+    },
+    {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.1394,
+     "out": 0.4181,
+     "rate": 0.07
     },
     {
      "name": "OpenLux",
@@ -2527,13 +2540,6 @@
    "official_cache_read": null,
    "rows": [
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.008,
-     "out": 0.024,
-     "rate": 0.004
-    },
-    {
      "name": "PRY API",
      "slug": "bearlab-ai",
      "in": 0.04,
@@ -2840,20 +2846,13 @@
    "model_key": "grok-4.6",
    "price_slug": "grok-4-6",
    "label": "Grok 4.6",
-   "median_rate": 0.4,
+   "median_rate": 0.45,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
    "official_out": 6.0,
    "official_cache_read": null,
    "rows": [
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.008,
-     "out": 0.024,
-     "rate": 0.004
-    },
     {
      "name": "PRY API",
      "slug": "bearlab-ai",
@@ -3208,6 +3207,24 @@
    "bench": null
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "tier": "S",
+   "price": {
+    "in": 0.14,
+    "out": 0.42,
+    "rate": 0.07
+   },
+   "water": null,
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "100元起开，有手续费",
+   "refund": null,
+   "bench": null
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "tier": "S",
@@ -3298,9 +3315,9 @@
    "slug": "a6api",
    "tier": "B",
    "price": {
-    "in": 0.01,
-    "out": 0.02,
-    "rate": 0.004
+    "in": 0.02,
+    "out": 0.07,
+    "rate": 0.012
    }
   },
   {
@@ -3524,5 +3541,5 @@
    }
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

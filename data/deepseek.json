@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 195,
+ "site_count": 196,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -17,15 +17,15 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "UNIKEY",
-   "slug": "getunikey-ai",
-   "rate": 0.004,
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "rate": 0.002,
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "A6API",
-   "slug": "a6api",
-   "rate": 0.006,
+   "name": "UNIKEY",
+   "slug": "getunikey-ai",
+   "rate": 0.004,
    "model": "DeepSeek V4.1 Flash"
   },
   {
@@ -80,6 +80,12 @@
    "name": "小肥鱼",
    "slug": "caillo-icu",
    "rate": 0.01,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.011,
    "model": "DeepSeek V4.1 Flash"
   },
   {
@@ -1180,7 +1186,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.263,
+   "median_rate": 0.257,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -1192,6 +1198,13 @@
      "slug": "kedaya-ai",
      "in": 0.0044,
      "out": 0.0132,
+     "rate": 0.002
+    },
+    {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.004,
+     "out": 0.016,
      "rate": 0.002
     },
     {
@@ -1207,13 +1220,6 @@
      "in": 0.0088,
      "out": 0.0264,
      "rate": 0.004
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.0115,
-     "out": 0.0461,
-     "rate": 0.006
     },
     {
      "name": "MiloRouter",
@@ -1256,6 +1262,13 @@
      "in": 0.02,
      "out": 0.08,
      "rate": 0.01
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0212,
+     "out": 0.0848,
+     "rate": 0.011
     },
     {
      "name": "MZLynk",
@@ -2559,7 +2572,7 @@
    "model_key": "deepseek-v4-pro",
    "price_slug": "deepseek-v4-pro",
    "label": "DeepSeek V4 Pro",
-   "median_rate": 0.245,
+   "median_rate": 0.223,
    "own_page": true,
    "current": false,
    "official_in": 9.0,
@@ -2579,13 +2592,6 @@
      "in": 0.052,
      "out": 0.156,
      "rate": 0.006
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.064,
-     "out": 0.192,
-     "rate": 0.007
     },
     {
      "name": "MiloRouter",
@@ -2644,6 +2650,13 @@
      "rate": 0.019
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.1916,
+     "out": 0.5749,
+     "rate": 0.021
+    },
+    {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
      "in": 0.198,
@@ -2677,6 +2690,13 @@
      "in": 0.2475,
      "out": 0.7425,
      "rate": 0.028
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.256,
+     "out": 0.7681,
+     "rate": 0.029
     },
     {
      "name": "For API",
@@ -3799,6 +3819,24 @@
    "bench": null
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "tier": "S",
+   "price": {
+    "in": 0.0,
+    "out": 0.02,
+    "rate": 0.002
+   },
+   "water": null,
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "100元起开，有手续费",
+   "refund": null,
+   "bench": null
+  },
+  {
    "name": "小丁AI",
    "slug": "xdcn-top",
    "tier": "S",
@@ -3857,9 +3895,9 @@
    "slug": "a6api",
    "tier": "B",
    "price": {
-    "in": 0.01,
-    "out": 0.05,
-    "rate": 0.006
+    "in": 0.02,
+    "out": 0.08,
+    "rate": 0.011
    }
   },
   {
@@ -4123,5 +4161,5 @@
    }
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-15"
 }

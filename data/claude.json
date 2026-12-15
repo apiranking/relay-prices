@@ -1,6 +1,6 @@
 {
  "vendor": "Claude",
- "site_count": 353,
+ "site_count": 355,
  "min_rate": 0.014,
  "median_rate": 0.4,
  "sites": [
@@ -87,12 +87,6 @@
    "slug": "api-bbww-top",
    "rate": 0.042,
    "model": "Claude Sonnet 4.6"
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "rate": 0.047,
-   "model": "Claude Haiku 5.5"
   },
   {
    "name": "TK API",
@@ -293,6 +287,12 @@
    "model": "Claude Sonnet 5.5"
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "rate": 0.096,
+   "model": "Claude Sonnet 5.5"
+  },
+  {
    "name": "AI INPUT",
    "slug": "input-im",
    "rate": 0.1,
@@ -453,6 +453,12 @@
    "slug": "otterapi-top",
    "rate": 0.13,
    "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.133,
+   "model": "Claude Haiku 5.5"
   },
   {
    "name": "Codex2API",
@@ -1082,6 +1088,12 @@
    "name": "星链 AI",
    "slug": "aixlau-me",
    "rate": 0.42,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "DawCode",
+   "slug": "dawclaudecode-com",
+   "rate": 0.45,
    "model": "Claude Opus 5.5"
   },
   {
@@ -2128,7 +2140,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.461,
+   "median_rate": 0.45,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -2281,13 +2293,6 @@
      "in": 0.25,
      "out": 1.25,
      "rate": 0.062
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.2616,
-     "out": 1.3082,
-     "rate": 0.065
     },
     {
      "name": "Meinianda AI",
@@ -2484,6 +2489,13 @@
      "in": 0.44,
      "out": 2.2,
      "rate": 0.11
+    },
+    {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.4645,
+     "out": 2.3227,
+     "rate": 0.116
     },
     {
      "name": "2Y API",
@@ -3130,6 +3142,13 @@
      "rate": 0.312
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 1.3602,
+     "out": 6.801,
+     "rate": 0.34
+    },
+    {
      "name": "AutoRouter",
      "slug": "autorouter-top",
      "in": 1.4,
@@ -3282,6 +3301,13 @@
      "in": 1.68,
      "out": 8.4,
      "rate": 0.42
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 1.8,
+     "out": 9.0,
+     "rate": 0.45
     },
     {
      "name": "Micu",
@@ -4571,13 +4597,6 @@
      "rate": 0.062
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.5761,
-     "out": 2.8804,
-     "rate": 0.072
-    },
-    {
      "name": "gods",
      "slug": "meisgold-top",
      "in": 0.64,
@@ -4681,6 +4700,13 @@
      "in": 0.8,
      "out": 4.0,
      "rate": 0.1
+    },
+    {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.8801,
+     "out": 4.4006,
+     "rate": 0.11
     },
     {
      "name": "BudgetAI",
@@ -5131,6 +5157,13 @@
      "rate": 0.312
     },
     {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 2.5204,
+     "out": 12.6019,
+     "rate": 0.315
+    },
+    {
      "name": "AutoRouter",
      "slug": "autorouter-top",
      "in": 2.8,
@@ -5546,6 +5579,13 @@
     {
      "name": "DX API",
      "slug": "api-dxlingxiapi-top",
+     "in": 8.0,
+     "out": 40.0,
+     "rate": 1.0
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 8.0,
      "out": 40.0,
      "rate": 1.0
@@ -6642,13 +6682,6 @@
      "rate": 0.053
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.112,
-     "out": 0.5601,
-     "rate": 0.056
-    },
-    {
      "name": "Jasper",
      "slug": "yjs-im",
      "in": 0.12,
@@ -6816,6 +6849,13 @@
      "in": 0.1826,
      "out": 0.913,
      "rate": 0.091
+    },
+    {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.192,
+     "out": 0.9601,
+     "rate": 0.096
     },
     {
      "name": "AI INPUT",
@@ -7499,6 +7539,13 @@
      "rate": 0.42
     },
     {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 0.9,
+     "out": 4.5,
+     "rate": 0.45
+    },
+    {
      "name": "ZeroCat",
      "slug": "zero-cat",
      "in": 0.9,
@@ -7762,6 +7809,13 @@
      "out": 7.0,
      "rate": 0.7,
      "cache_x": "2倍"
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 1.4073,
+     "out": 7.0367,
+     "rate": 0.703
     },
     {
      "name": "CDNAI",
@@ -8542,7 +8596,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 0.8,
+   "median_rate": 0.75,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -8562,13 +8616,6 @@
      "in": 0.0038,
      "out": 0.0192,
      "rate": 0.038
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.0047,
-     "out": 0.024,
-     "rate": 0.047
     },
     {
      "name": "KiosAPI",
@@ -8751,6 +8798,13 @@
      "in": 0.0125,
      "out": 0.0625,
      "rate": 0.125
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0133,
+     "out": 0.0667,
+     "rate": 0.133
     },
     {
      "name": "Codex2API",
@@ -9019,6 +9073,13 @@
      "rate": 0.312
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.032,
+     "out": 0.16,
+     "rate": 0.32
+    },
+    {
      "name": "synterolink",
      "slug": "synterolink",
      "in": 0.0333,
@@ -9073,6 +9134,13 @@
      "in": 0.04,
      "out": 0.2,
      "rate": 0.4
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 0.045,
+     "out": 0.225,
+     "rate": 0.45
     },
     {
      "name": "LAYSO",
@@ -10096,13 +10164,6 @@
      "rate": 0.062
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.7201,
-     "out": 3.6005,
-     "rate": 0.072
-    },
-    {
      "name": "gods",
      "slug": "meisgold-top",
      "in": 0.8,
@@ -10868,6 +10929,13 @@
     {
      "name": "537 AI",
      "slug": "537-ai-net",
+     "in": 10.0,
+     "out": 50.0,
+     "rate": 1.0
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 10.0,
      "out": 50.0,
      "rate": 1.0
@@ -11768,13 +11836,6 @@
      "rate": 0.05
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.168,
-     "out": 0.8401,
-     "rate": 0.056
-    },
-    {
      "name": "537 AI",
      "slug": "537-ai-net",
      "in": 0.18,
@@ -12060,6 +12121,13 @@
      "in": 1.2,
      "out": 6.0,
      "rate": 0.4
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 1.35,
+     "out": 6.75,
+     "rate": 0.45
     },
     {
      "name": "Micu",
@@ -12607,13 +12675,6 @@
      "rate": 0.05
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.3267,
-     "out": 1.6336,
-     "rate": 0.065
-    },
-    {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
      "in": 0.4,
@@ -12906,6 +12967,13 @@
      "in": 2.0003,
      "out": 10.0015,
      "rate": 0.4
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 2.25,
+     "out": 11.25,
+     "rate": 0.45
     },
     {
      "name": "Micu",
@@ -13404,13 +13472,6 @@
      "rate": 0.05
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.3267,
-     "out": 1.6336,
-     "rate": 0.065
-    },
-    {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
      "in": 0.4,
@@ -13710,6 +13771,13 @@
      "in": 2.0003,
      "out": 10.0015,
      "rate": 0.4
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 2.25,
+     "out": 11.25,
+     "rate": 0.45
     },
     {
      "name": "Micu",
@@ -14194,13 +14262,6 @@
      "rate": 0.05
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.7201,
-     "out": 3.6005,
-     "rate": 0.072
-    },
-    {
      "name": "SixthSense LLM",
      "slug": "sixthsense-llm-com",
      "in": 1.3699,
@@ -14441,6 +14502,13 @@
     {
      "name": "537 AI",
      "slug": "537-ai-net",
+     "in": 10.0,
+     "out": 50.0,
+     "rate": 1.0
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 10.0,
      "out": 50.0,
      "rate": 1.0
@@ -14788,13 +14856,6 @@
    "official_cache_read": null,
    "rows": [
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.112,
-     "out": 0.5601,
-     "rate": 0.056
-    },
-    {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
      "in": 0.16,
@@ -14968,6 +15029,13 @@
      "in": 0.8,
      "out": 4.0,
      "rate": 0.4
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 0.9,
+     "out": 4.5,
+     "rate": 0.45
     },
     {
      "name": "Kuaipao API",
@@ -15344,6 +15412,24 @@
    }
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "tier": "S",
+   "price": {
+    "in": 0.46,
+    "out": 2.32,
+    "rate": 0.116
+   },
+   "water": null,
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "100元起开，有手续费",
+   "refund": null,
+   "bench": null
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "tier": "S",
@@ -15498,9 +15584,9 @@
    "slug": "a6api",
    "tier": "B",
    "price": {
-    "in": 0.26,
-    "out": 1.31,
-    "rate": 0.065
+    "in": 1.36,
+    "out": 6.8,
+    "rate": 0.34
    }
   },
   {
@@ -15946,5 +16032,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

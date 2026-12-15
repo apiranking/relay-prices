@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 424,
+ "site_count": 426,
  "rows": [
   {
    "name": "12API",
@@ -60,11 +60,11 @@
    "name": "A6API",
    "slug": "a6api",
    "rates": {
-    "claude": 0.047,
-    "openai": 0.009,
-    "gemini": 0.079,
-    "grok": 0.004,
-    "deepseek": 0.006
+    "claude": 0.133,
+    "openai": 0.037,
+    "grok": 0.012,
+    "gemini": 0.151,
+    "deepseek": 0.011
    }
   },
   {
@@ -1190,6 +1190,17 @@
    }
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "rates": {
+    "claude": 0.096,
+    "openai": 0.035,
+    "gemini": 0.293,
+    "grok": 0.07,
+    "deepseek": 0.002
+   }
+  },
+  {
    "name": "起源Gateway",
    "slug": "gateway-qiorigin-com",
    "rates": {
@@ -2223,6 +2234,15 @@
     "claude": 1.9,
     "openai": 0.64,
     "grok": 1.2
+   }
+  },
+  {
+   "name": "DawCode",
+   "slug": "dawclaudecode-com",
+   "rates": {
+    "claude": 0.45,
+    "openai": 0.3,
+    "gemini": 1.0
    }
   },
   {
@@ -3986,6 +4006,20 @@
    "bench": null
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "tier": "S",
+   "price": null,
+   "water": null,
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "100元起开，有手续费",
+   "refund": null,
+   "bench": null
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "tier": "S",
@@ -4070,5 +4104,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

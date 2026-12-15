@@ -1,6 +1,6 @@
 {
  "vendor": "GPT",
- "site_count": 375,
+ "site_count": 377,
  "min_rate": 0.0,
  "median_rate": 0.128,
  "sites": [
@@ -63,12 +63,6 @@
    "slug": "laysoai-com",
    "rate": 0.008,
    "model": "GPT-6 Luna"
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "rate": 0.009,
-   "model": "GPT-6.3 Astra"
   },
   {
    "name": "XINGYI API",
@@ -305,10 +299,22 @@
    "model": "GPT-6 Luna"
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "rate": 0.035,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "Muze AI",
    "slug": "api-muzeai-top",
    "rate": 0.036,
    "model": "GPT-6 Luna"
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "rate": 0.037,
+   "model": "GPT-6.2 Astra"
   },
   {
    "name": "TK API",
@@ -1523,6 +1529,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "DawCode",
+   "slug": "dawclaudecode-com",
+   "rate": 0.3,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "TokenDuo",
    "slug": "tokenduo-cc",
    "rate": 0.3,
@@ -2366,11 +2378,11 @@
      "rate": 0.03
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.064,
-     "out": 0.32,
-     "rate": 0.032
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.0697,
+     "out": 0.3484,
+     "rate": 0.035
     },
     {
      "name": "OpenLux",
@@ -2420,6 +2432,13 @@
      "in": 0.09,
      "out": 0.45,
      "rate": 0.045
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.0966,
+     "out": 0.4831,
+     "rate": 0.048
     },
     {
      "name": "鑫旺Neko API",
@@ -3465,6 +3484,13 @@
      "rate": 0.3
     },
     {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 0.6,
+     "out": 3.0,
+     "rate": 0.3
+    },
+    {
      "name": "KuaiAPI",
      "slug": "kuaiapi-net",
      "in": 0.6,
@@ -4493,13 +4519,6 @@
      "rate": 0.007
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.0747,
-     "out": 0.3734,
-     "rate": 0.009
-    },
-    {
      "name": "ergouzi",
      "slug": "ergouzi",
      "in": 0.088,
@@ -4780,11 +4799,25 @@
      "rate": 0.06
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.4801,
+     "out": 2.4004,
+     "rate": 0.06
+    },
+    {
      "name": "狸念API",
      "slug": "api-linianai-com",
      "in": 0.5,
      "out": 2.5,
      "rate": 0.062
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.5001,
+     "out": 2.5004,
+     "rate": 0.063
     },
     {
      "name": "Codex2API",
@@ -5706,6 +5739,13 @@
     {
      "name": "ApiPorter",
      "slug": "apiporter-cn",
+     "in": 2.4,
+     "out": 12.0,
+     "rate": 0.3
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 2.4,
      "out": 12.0,
      "rate": 0.3
@@ -6837,13 +6877,6 @@
      "rate": 0.044
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.024,
-     "out": 0.12,
-     "rate": 0.048
-    },
-    {
      "name": "AIHub",
      "slug": "aihub-dog",
      "in": 0.025,
@@ -6989,6 +7022,13 @@
      "in": 0.035,
      "out": 0.0525,
      "rate": 0.07
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.036,
+     "out": 0.18,
+     "rate": 0.072
     },
     {
      "name": "GetVibeAPI",
@@ -7299,6 +7339,13 @@
      "rate": 0.134
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.0697,
+     "out": 0.3484,
+     "rate": 0.139
+    },
+    {
      "name": "BMCCA",
      "slug": "cca-maya-today",
      "in": 0.07,
@@ -7520,6 +7567,13 @@
      "slug": "apiclaude-cc",
      "in": 0.15,
      "out": 0.9,
+     "rate": 0.3
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 0.15,
+     "out": 0.225,
      "rate": 0.3
     },
     {
@@ -8138,13 +8192,6 @@
      "rate": 0.03
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.16,
-     "out": 0.9601,
-     "rate": 0.032
-    },
-    {
      "name": "合聚API",
      "slug": "hejuapi-com",
      "in": 0.2,
@@ -8380,6 +8427,13 @@
      "slug": "537-ai-net",
      "in": 1.5,
      "out": 12.0,
+     "rate": 0.3
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 1.5,
+     "out": 9.0,
      "rate": 0.3
     },
     {
@@ -8725,13 +8779,6 @@
      "rate": 0.02
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.0559,
-     "out": 0.3357,
-     "rate": 0.023
-    },
-    {
      "name": "Code-Plan（内部站点）",
      "slug": "o-ai-me",
      "in": 0.06,
@@ -8961,6 +9008,13 @@
      "in": 0.13,
      "out": 0.78,
      "rate": 0.052
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.1357,
+     "out": 0.8144,
+     "rate": 0.054
     },
     {
      "name": "2xapi",
@@ -10111,6 +10165,13 @@
      "rate": 0.3
     },
     {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 0.75,
+     "out": 4.5,
+     "rate": 0.3
+    },
+    {
      "name": "Xiaoye API",
      "slug": "ai-xiaoye-io",
      "in": 0.75,
@@ -10852,13 +10913,6 @@
      "rate": 0.007
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.0747,
-     "out": 0.3734,
-     "rate": 0.009
-    },
-    {
      "name": "ergouzi",
      "slug": "ergouzi",
      "in": 0.088,
@@ -10941,6 +10995,13 @@
      "in": 0.24,
      "out": 1.2,
      "rate": 0.03
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.2987,
+     "out": 1.4936,
+     "rate": 0.037
     },
     {
      "name": "OpenLux",
@@ -12072,6 +12133,13 @@
      "rate": 0.3
     },
     {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 2.4,
+     "out": 12.0,
+     "rate": 0.3
+    },
+    {
      "name": "Luxery API",
      "slug": "luxery-api",
      "in": 2.4,
@@ -12889,7 +12957,7 @@
    "model_key": "gpt-5.5",
    "price_slug": "gpt-5-5",
    "label": "GPT-5.5",
-   "median_rate": 0.215,
+   "median_rate": 0.22,
    "own_page": true,
    "current": false,
    "official_in": 5.0,
@@ -12909,13 +12977,6 @@
      "in": 0.0714,
      "out": 0.4284,
      "rate": 0.014
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.0799,
-     "out": 0.4796,
-     "rate": 0.016
     },
     {
      "name": "SixthSense LLM",
@@ -13021,6 +13082,13 @@
      "in": 0.2,
      "out": 1.2,
      "rate": 0.04
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "in": 0.2267,
+     "out": 1.3602,
+     "rate": 0.045
     },
     {
      "name": "XINGYI API",
@@ -13886,6 +13954,13 @@
     {
      "name": "CallAI中转",
      "slug": "callai-one",
+     "in": 1.5,
+     "out": 9.0,
+     "rate": 0.3
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 1.5,
      "out": 9.0,
      "rate": 0.3
@@ -14765,13 +14840,6 @@
      "rate": 0.03
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.064,
-     "out": 0.32,
-     "rate": 0.032
-    },
-    {
      "name": "OpenLux",
      "slug": "openlux-ai",
      "in": 0.0735,
@@ -15565,6 +15633,13 @@
     {
      "name": "537 AI",
      "slug": "537-ai-net",
+     "in": 0.6,
+     "out": 3.0,
+     "rate": 0.3
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 0.6,
      "out": 3.0,
      "rate": 0.3
@@ -16508,20 +16583,13 @@
    "model_key": "gpt-6-astra",
    "price_slug": "gpt-6-astra",
    "label": "GPT-6 Astra",
-   "median_rate": 0.22,
+   "median_rate": 0.25,
    "own_page": true,
    "current": false,
    "official_in": 10.0,
    "official_out": 50.0,
    "official_cache_read": null,
    "rows": [
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.096,
-     "out": 0.4801,
-     "rate": 0.009
-    },
     {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
@@ -17412,6 +17480,13 @@
      "rate": 0.3
     },
     {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 3.0,
+     "out": 15.0,
+     "rate": 0.3
+    },
+    {
      "name": "Luxery API",
      "slug": "luxery-api",
      "in": 3.0,
@@ -18188,13 +18263,6 @@
      "rate": 0.03
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.064,
-     "out": 0.32,
-     "rate": 0.032
-    },
-    {
      "name": "合聚API",
      "slug": "hejuapi-com",
      "in": 0.08,
@@ -18421,6 +18489,13 @@
     {
      "name": "537 AI",
      "slug": "537-ai-net",
+     "in": 0.6,
+     "out": 3.0,
+     "rate": 0.3
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
      "in": 0.6,
      "out": 3.0,
      "rate": 0.3
@@ -18704,7 +18779,7 @@
    "model_key": "gpt-5.6-luna",
    "price_slug": "gpt-5-6-luna",
    "label": "GPT-5.6 Luna",
-   "median_rate": 0.225,
+   "median_rate": 0.25,
    "own_page": false,
    "current": false,
    "official_in": 1.0,
@@ -18787,13 +18862,6 @@
      "in": 0.04,
      "out": 0.24,
      "rate": 0.04
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.048,
-     "out": 0.288,
-     "rate": 0.048
     },
     {
      "name": "黑黑",
@@ -18947,6 +19015,13 @@
      "slug": "537-ai-net",
      "in": 0.3,
      "out": 2.4,
+     "rate": 0.3
+    },
+    {
+     "name": "DawCode",
+     "slug": "dawclaudecode-com",
+     "in": 0.3,
+     "out": 1.8,
      "rate": 0.3
     },
     {
@@ -19226,6 +19301,24 @@
    }
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "tier": "S",
+   "price": {
+    "in": 0.07,
+    "out": 0.35,
+    "rate": 0.035
+   },
+   "water": null,
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "100元起开，有手续费",
+   "refund": null,
+   "bench": null
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "tier": "S",
@@ -19380,9 +19473,9 @@
    "slug": "a6api",
    "tier": "B",
    "price": {
-    "in": 0.06,
-    "out": 0.32,
-    "rate": 0.032
+    "in": 0.1,
+    "out": 0.48,
+    "rate": 0.048
    }
   },
   {
@@ -19626,5 +19719,5 @@
    }
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

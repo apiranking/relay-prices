@@ -1,10 +1,10 @@
 {
- "site_count": 424,
+ "site_count": 426,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 355,
+   "count": 357,
    "rows": [
     {
      "name": "Prism API",
@@ -61,7 +61,7 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 378,
+   "count": 380,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -118,7 +118,7 @@
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 253,
+   "count": 255,
    "rows": [
     {
      "name": "BudgetAI",
@@ -166,22 +166,17 @@
      "rate": 0.075
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "rate": 0.079
+     "name": "YunServer API",
+     "slug": "api-yunserver-cn",
+     "rate": 0.088
     }
    ]
   },
   {
    "key": "grok",
    "label": "Grok",
-   "count": 192,
+   "count": 193,
    "rows": [
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "rate": 0.004
-    },
     {
      "name": "Code-Plan（内部站点）",
      "slug": "o-ai-me",
@@ -196,6 +191,11 @@
      "name": "鑫旺Neko API",
      "slug": "790053500-com",
      "rate": 0.01
+    },
+    {
+     "name": "A6API",
+     "slug": "a6api",
+     "rate": 0.012
     },
     {
      "name": "PRY API",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 196,
+   "count": 197,
    "rows": [
     {
      "name": "高效中转站",
@@ -245,14 +245,14 @@
      "rate": 0.002
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "rate": 0.002
+    },
+    {
      "name": "UNIKEY",
      "slug": "getunikey-ai",
      "rate": 0.004
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "rate": 0.006
     },
     {
      "name": "狸念API",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-15"
 }

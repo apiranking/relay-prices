@@ -56,6 +56,17 @@
    }
   },
   {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "rates": {
+    "claude": 0.096,
+    "openai": 0.035,
+    "gemini": 0.293,
+    "grok": 0.07,
+    "deepseek": 0.002
+   }
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
    "rates": {
@@ -119,11 +130,11 @@
    "name": "A6API",
    "slug": "a6api",
    "rates": {
-    "claude": 0.047,
-    "openai": 0.009,
-    "gemini": 0.079,
-    "grok": 0.004,
-    "deepseek": 0.006
+    "claude": 0.133,
+    "openai": 0.037,
+    "grok": 0.012,
+    "gemini": 0.151,
+    "deepseek": 0.011
    }
   },
   {
@@ -302,17 +313,7 @@
     "grok": 10.668,
     "deepseek": 0.322
    }
-  },
-  {
-   "name": "Die Ge",
-   "slug": "die-ge",
-   "rates": {
-    "claude": 0.25,
-    "openai": 0.03,
-    "gemini": 0.5,
-    "grok": 1.0
-   }
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-15"
 }
