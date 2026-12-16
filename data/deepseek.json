@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 196,
+ "site_count": 197,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -135,6 +135,12 @@
    "slug": "buddybackend-cloud",
    "rate": 0.022,
    "model": "DeepSeek V4 Pro"
+  },
+  {
+   "name": "66API",
+   "slug": "66api",
+   "rate": 0.028,
+   "model": "DeepSeek V4.1 Flash"
   },
   {
    "name": "cloudroute",
@@ -1186,7 +1192,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.257,
+   "median_rate": 0.25,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -1339,6 +1345,13 @@
      "in": 0.0542,
      "out": 0.2168,
      "rate": 0.027
+    },
+    {
+     "name": "66API",
+     "slug": "66api",
+     "in": 0.0558,
+     "out": 0.2232,
+     "rate": 0.028
     },
     {
      "name": "cloudroute",
@@ -2572,7 +2585,7 @@
    "model_key": "deepseek-v4-pro",
    "price_slug": "deepseek-v4-pro",
    "label": "DeepSeek V4 Pro",
-   "median_rate": 0.223,
+   "median_rate": 0.2,
    "own_page": true,
    "current": false,
    "official_in": 9.0,
@@ -2585,6 +2598,13 @@
      "in": 0.0087,
      "out": 0.0174,
      "rate": 0.001
+    },
+    {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.018,
+     "out": 0.054,
+     "rate": 0.002
     },
     {
      "name": "狸念API",
@@ -2650,13 +2670,6 @@
      "rate": 0.019
     },
     {
-     "name": "词元交易市场",
-     "slug": "tk1688-com",
-     "in": 0.1916,
-     "out": 0.5749,
-     "rate": 0.021
-    },
-    {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
      "in": 0.198,
@@ -2683,6 +2696,13 @@
      "in": 0.2,
      "out": 0.8,
      "rate": 0.022
+    },
+    {
+     "name": "66API",
+     "slug": "66api",
+     "in": 0.2511,
+     "out": 0.7533,
+     "rate": 0.028
     },
     {
      "name": "cloudroute",
@@ -3891,13 +3911,13 @@
    "bench": null
   },
   {
-   "name": "A6API",
-   "slug": "a6api",
+   "name": "66API",
+   "slug": "66api",
    "tier": "B",
    "price": {
-    "in": 0.02,
-    "out": 0.08,
-    "rate": 0.011
+    "in": 0.06,
+    "out": 0.22,
+    "rate": 0.028
    }
   },
   {
@@ -3908,6 +3928,16 @@
     "in": 0.6,
     "out": 2.4,
     "rate": 0.3
+   }
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.02,
+    "out": 0.08,
+    "rate": 0.011
    }
   },
   {
@@ -4149,17 +4179,7 @@
     "out": 3.11,
     "rate": 0.388
    }
-  },
-  {
-   "name": "apikl.ai",
-   "slug": "apikl-ai",
-   "tier": "B",
-   "price": {
-    "in": 0.5,
-    "out": 2.0,
-    "rate": 0.25
-   }
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

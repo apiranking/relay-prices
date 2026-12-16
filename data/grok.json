@@ -71,6 +71,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "66API",
+   "slug": "66api",
+   "rate": 0.05,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "AI 搬运工",
    "slug": "aimover-cc",
    "rate": 0.05,
@@ -749,12 +755,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "DGB 公益站",
-   "slug": "dgbmc-top",
-   "rate": 0.533,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "CDNAI",
    "slug": "cdnai-org",
    "rate": 0.588,
@@ -1253,6 +1253,13 @@
      "rate": 0.04
     },
     {
+     "name": "66API",
+     "slug": "66api",
+     "in": 0.1008,
+     "out": 0.3024,
+     "rate": 0.05
+    },
+    {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
      "in": 0.1,
@@ -1311,8 +1318,8 @@
     {
      "name": "词元交易市场",
      "slug": "tk1688-com",
-     "in": 0.1394,
-     "out": 0.4181,
+     "in": 0.14,
+     "out": 0.4201,
      "rate": 0.07
     },
     {
@@ -2044,13 +2051,6 @@
      "rate": 0.5
     },
     {
-     "name": "DGB 公益站",
-     "slug": "dgbmc-top",
-     "in": 1.0668,
-     "out": 1.6002,
-     "rate": 0.533
-    },
-    {
      "name": "CDNAI",
      "slug": "cdnai-org",
      "in": 1.1767,
@@ -2532,7 +2532,7 @@
    "model_key": "grok-4.5",
    "price_slug": "grok-4-5",
    "label": "Grok 4.5",
-   "median_rate": 0.4,
+   "median_rate": 0.45,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -2657,13 +2657,6 @@
      "in": 0.6,
      "out": 1.8,
      "rate": 0.3
-    },
-    {
-     "name": "H API",
-     "slug": "h-api",
-     "in": 0.8,
-     "out": 2.4,
-     "rate": 0.4
     },
     {
      "name": "OpenOx",
@@ -2846,7 +2839,7 @@
    "model_key": "grok-4.6",
    "price_slug": "grok-4-6",
    "label": "Grok 4.6",
-   "median_rate": 0.45,
+   "median_rate": 0.5,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -2964,13 +2957,6 @@
      "in": 0.6,
      "out": 1.8,
      "rate": 0.3
-    },
-    {
-     "name": "H API",
-     "slug": "h-api",
-     "in": 0.8,
-     "out": 2.4,
-     "rate": 0.4
     },
     {
      "name": "OpenOx",
@@ -3225,24 +3211,6 @@
    "bench": null
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": {
-    "in": 0.28,
-    "out": 0.84,
-    "rate": 0.14
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
-   "bench": null
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -3279,6 +3247,24 @@
    "bench": null
   },
   {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "tier": "S",
+   "price": {
+    "in": 0.28,
+    "out": 0.84,
+    "rate": 0.14
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": null,
+   "invoice": "no",
+   "invoice_note": null,
+   "refund": "48小时内可退",
+   "bench": null
+  },
+  {
    "name": "小丁AI",
    "slug": "xdcn-top",
    "tier": "S",
@@ -3311,13 +3297,13 @@
    "bench": null
   },
   {
-   "name": "A6API",
-   "slug": "a6api",
+   "name": "66API",
+   "slug": "66api",
    "tier": "B",
    "price": {
-    "in": 0.02,
-    "out": 0.07,
-    "rate": 0.012
+    "in": 0.1,
+    "out": 0.3,
+    "rate": 0.05
    }
   },
   {
@@ -3328,6 +3314,16 @@
     "in": 0.5,
     "out": 1.5,
     "rate": 0.25
+   }
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.02,
+    "out": 0.07,
+    "rate": 0.012
    }
   },
   {
@@ -3541,5 +3537,5 @@
    }
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

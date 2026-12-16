@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 426,
+ "site_count": 424,
  "rows": [
   {
    "name": "12API",
@@ -54,6 +54,17 @@
     "gemini": 0.3,
     "grok": 0.25,
     "deepseek": 0.2
+   }
+  },
+  {
+   "name": "66API",
+   "slug": "66api",
+   "rates": {
+    "claude": 0.419,
+    "openai": 0.062,
+    "gemini": 0.644,
+    "grok": 0.05,
+    "deepseek": 0.028
    }
   },
   {
@@ -2480,6 +2491,15 @@
    }
   },
   {
+   "name": "SubRouter",
+   "slug": "subrouter-ai",
+   "rates": {
+    "claude": 0.8,
+    "openai": 0.333,
+    "gemini": 0.4
+   }
+  },
+  {
    "name": "TK API",
    "slug": "tkapi-cc-cd",
    "rates": {
@@ -3598,13 +3618,6 @@
    }
   },
   {
-   "name": "CatRouter",
-   "slug": "catrouter-io",
-   "rates": {
-    "claude": 0.18
-   }
-  },
-  {
    "name": "CherryIN",
    "slug": "cherryin-ai",
    "rates": {
@@ -3637,13 +3650,6 @@
    "slug": "coderelay-cn",
    "rates": {
     "claude": 0.25
-   }
-  },
-  {
-   "name": "DGB 公益站",
-   "slug": "dgbmc-top",
-   "rates": {
-    "grok": 0.533
    }
   },
   {
@@ -3780,13 +3786,6 @@
    }
   },
   {
-   "name": "SubRouter",
-   "slug": "subrouter-ai",
-   "rates": {
-    "openai": 0.573
-   }
-  },
-  {
    "name": "Vilao AI",
    "slug": "vilao-ai",
    "rates": {
@@ -3882,13 +3881,6 @@
    "slug": "gensoukyou-xyz",
    "rates": {
     "deepseek": 0.2
-   }
-  },
-  {
-   "name": "幻龙科技API",
-   "slug": "huanlong-dpdns-org",
-   "rates": {
-    "openai": 1.0
    }
   },
   {
@@ -4020,20 +4012,6 @@
    "bench": null
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": null,
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
-   "bench": null
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -4059,6 +4037,20 @@
    "invoice": "yes",
    "invoice_note": "200元起开",
    "refund": "无手续费",
+   "bench": null
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "tier": "S",
+   "price": null,
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": null,
+   "invoice": "no",
+   "invoice_note": null,
+   "refund": "48小时内可退",
    "bench": null
   },
   {
@@ -4104,5 +4096,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

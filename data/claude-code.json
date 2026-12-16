@@ -1,8 +1,8 @@
 {
  "vendor": "Claude Code",
- "site_count": 333,
+ "site_count": 334,
  "min_rate": 0.015,
- "median_rate": 0.42,
+ "median_rate": 0.435,
  "sites": [
   {
    "name": "MiloRouter",
@@ -248,7 +248,7 @@
    "name": "词元交易市场",
    "slug": "tk1688-com",
    "rate": 0.096,
-   "model": "Claude Sonnet 5.5"
+   "model": "Claude Opus 5.5"
   },
   {
    "name": "AI INPUT",
@@ -524,12 +524,6 @@
    "name": "超稳API",
    "slug": "apiniuma-com",
    "rate": 0.176,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "CatRouter",
-   "slug": "catrouter-io",
-   "rate": 0.18,
    "model": "Claude Opus 5.5"
   },
   {
@@ -1001,6 +995,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "66API",
+   "slug": "66api",
+   "rate": 0.419,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "星链 AI",
    "slug": "aixlau-me",
    "rate": 0.42,
@@ -1303,6 +1303,12 @@
   {
    "name": "LantAPI",
    "slug": "gerlantapi",
+   "rate": 0.8,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "SubRouter",
+   "slug": "subrouter-ai",
    "rate": 0.8,
    "model": "Claude Opus 5.5"
   },
@@ -2008,7 +2014,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.45,
+   "median_rate": 0.456,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -2268,6 +2274,13 @@
      "rate": 0.09
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.3841,
+     "out": 1.9203,
+     "rate": 0.096
+    },
+    {
      "name": "AI INPUT",
      "slug": "input-im",
      "in": 0.4,
@@ -2357,13 +2370,6 @@
      "in": 0.44,
      "out": 2.2,
      "rate": 0.11
-    },
-    {
-     "name": "词元交易市场",
-     "slug": "tk1688-com",
-     "in": 0.4645,
-     "out": 2.3227,
-     "rate": 0.116
     },
     {
      "name": "2Y API",
@@ -2602,13 +2608,6 @@
      "in": 0.7059,
      "out": 3.5296,
      "rate": 0.176
-    },
-    {
-     "name": "CatRouter",
-     "slug": "catrouter-io",
-     "in": 0.7186,
-     "out": 3.5928,
-     "rate": 0.18
     },
     {
      "name": "Dualseason API",
@@ -3164,6 +3163,13 @@
      "rate": 0.4
     },
     {
+     "name": "66API",
+     "slug": "66api",
+     "in": 1.6744,
+     "out": 8.372,
+     "rate": 0.419
+    },
+    {
      "name": "星链 AI",
      "slug": "aixlau-me",
      "in": 1.68,
@@ -3498,6 +3504,14 @@
      "in": 3.2,
      "out": 16.0,
      "rate": 0.8
+    },
+    {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 3.2005,
+     "out": 16.0024,
+     "rate": 0.8,
+     "cache_x": "2倍"
     },
     {
      "name": "nekoapi",
@@ -4908,13 +4922,6 @@
      "rate": 0.176
     },
     {
-     "name": "CatRouter",
-     "slug": "catrouter-io",
-     "in": 0.3593,
-     "out": 1.7964,
-     "rate": 0.18
-    },
-    {
      "name": "Dualseason API",
      "slug": "dualseason-com",
      "in": 0.36,
@@ -5308,6 +5315,13 @@
      "rate": 0.4
     },
     {
+     "name": "66API",
+     "slug": "66api",
+     "in": 0.8372,
+     "out": 4.186,
+     "rate": 0.419
+    },
+    {
      "name": "星链 AI",
      "slug": "aixlau-me",
      "in": 0.84,
@@ -5647,6 +5661,13 @@
      "slug": "gerlantapi",
      "in": 1.6,
      "out": 8.0,
+     "rate": 0.8
+    },
+    {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 1.6002,
+     "out": 8.0012,
      "rate": 0.8
     },
     {
@@ -6401,16 +6422,6 @@
    "wait_s": 4.2
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存良好",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 6.1
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "model": "Claude Opus 5.5",
@@ -6429,6 +6440,16 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 7.1
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "model": "Claude Opus 5.5",
+   "cache": "缓存良好",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 6.1
   },
   {
    "name": "小丁AI",
@@ -6663,9 +6684,9 @@
    "slug": "tk1688-com",
    "tier": "S",
    "price": {
-    "in": 0.46,
-    "out": 2.32,
-    "rate": 0.116
+    "in": 0.38,
+    "out": 1.92,
+    "rate": 0.096
    },
    "water": null,
    "anomaly": null,
@@ -6675,31 +6696,6 @@
    "invoice_note": "100元起开，有手续费",
    "refund": null,
    "bench": null
-  },
-  {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": {
-    "in": 0.56,
-    "out": 2.8,
-    "rate": 0.14
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
-   "bench": {
-    "model": "Claude Opus 5.5",
-    "billing": "完全对得上",
-    "billing_color": "good",
-    "cache": "缓存良好",
-    "cache_color": "good",
-    "wait_s": 6.1
-   }
   },
   {
    "name": "APINebula",
@@ -6749,6 +6745,31 @@
     "cache": "缓存优秀",
     "cache_color": "good",
     "wait_s": 7.1
+   }
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "tier": "S",
+   "price": {
+    "in": 0.56,
+    "out": 2.8,
+    "rate": 0.14
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": null,
+   "invoice": "no",
+   "invoice_note": null,
+   "refund": "48小时内可退",
+   "bench": {
+    "model": "Claude Opus 5.5",
+    "billing": "完全对得上",
+    "billing_color": "good",
+    "cache": "缓存良好",
+    "cache_color": "good",
+    "wait_s": 6.1
    }
   },
   {
@@ -6827,13 +6848,13 @@
    }
   },
   {
-   "name": "A6API",
-   "slug": "a6api",
+   "name": "66API",
+   "slug": "66api",
    "tier": "B",
    "price": {
-    "in": 1.36,
-    "out": 6.8,
-    "rate": 0.34
+    "in": 1.67,
+    "out": 8.37,
+    "rate": 0.419
    }
   },
   {
@@ -6844,6 +6865,16 @@
     "in": 0.6,
     "out": 3.0,
     "rate": 0.15
+   }
+  },
+  {
+   "name": "SubRouter",
+   "slug": "subrouter-ai",
+   "tier": "B",
+   "price": {
+    "in": 3.2,
+    "out": 16.0,
+    "rate": 0.8
    }
   },
   {
@@ -6864,6 +6895,16 @@
     "in": 1.2,
     "out": 6.0,
     "rate": 0.3
+   }
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 1.36,
+    "out": 6.8,
+    "rate": 0.34
    }
   },
   {
@@ -7067,5 +7108,5 @@
    }
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

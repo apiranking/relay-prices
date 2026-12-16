@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 253,
+ "site_count": 255,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -530,7 +530,7 @@
    "name": "词元交易市场",
    "slug": "tk1688-com",
    "rate": 0.293,
-   "model": "Gemini 3.8 Flash"
+   "model": "Gemini 4 Neon"
   },
   {
    "name": "2Y API",
@@ -707,6 +707,12 @@
    "model": "Gemini 4 Neon"
   },
   {
+   "name": "SubRouter",
+   "slug": "subrouter-ai",
+   "rate": 0.4,
+   "model": "Gemini 4 Neon"
+  },
+  {
    "name": "Taomu",
    "slug": "taomu-xyz",
    "rate": 0.4,
@@ -854,6 +860,12 @@
    "name": "哟词元",
    "slug": "yostoken-top",
    "rate": 0.6,
+   "model": "Gemini 4 Neon"
+  },
+  {
+   "name": "66API",
+   "slug": "66api",
+   "rate": 0.644,
    "model": "Gemini 4 Neon"
   },
   {
@@ -1528,7 +1540,7 @@
    "model_key": "gemini-4-neon",
    "price_slug": "gemini-4-neon",
    "label": "Gemini 4 Neon",
-   "median_rate": 0.667,
+   "median_rate": 0.65,
    "own_page": true,
    "current": true,
    "official_in": 3.0,
@@ -1991,6 +2003,13 @@
      "rate": 0.275
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.8801,
+     "out": 4.4006,
+     "rate": 0.293
+    },
+    {
      "name": "2Y API",
      "slug": "yyapis-com",
      "in": 0.9,
@@ -2145,6 +2164,13 @@
      "rate": 0.4
     },
     {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 1.2002,
+     "out": 6.0009,
+     "rate": 0.4
+    },
+    {
      "name": "Taomu",
      "slug": "taomu-xyz",
      "in": 1.2,
@@ -2192,13 +2218,6 @@
      "in": 1.35,
      "out": 6.75,
      "rate": 0.45
-    },
-    {
-     "name": "词元交易市场",
-     "slug": "tk1688-com",
-     "in": 1.3878,
-     "out": 6.939,
-     "rate": 0.463
     },
     {
      "name": "AiHao - AI智能体的加油站",
@@ -2374,6 +2393,13 @@
      "in": 1.8184,
      "out": 9.0922,
      "rate": 0.606
+    },
+    {
+     "name": "66API",
+     "slug": "66api",
+     "in": 1.932,
+     "out": 9.66,
+     "rate": 0.644
     },
     {
      "name": "LinksAPI",
@@ -3390,6 +3416,13 @@
      "rate": 0.292
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.5868,
+     "out": 2.9338,
+     "rate": 0.293
+    },
+    {
      "name": "Bot Compute Fabric",
      "slug": "botcf-com",
      "in": 0.6,
@@ -3555,6 +3588,13 @@
      "slug": "shuaiapi-com",
      "in": 0.8,
      "out": 4.0,
+     "rate": 0.4
+    },
+    {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 0.8001,
+     "out": 4.0006,
      "rate": 0.4
     },
     {
@@ -3754,6 +3794,13 @@
      "rate": 0.6
     },
     {
+     "name": "66API",
+     "slug": "66api",
+     "in": 1.288,
+     "out": 6.44,
+     "rate": 0.644
+    },
+    {
      "name": "YeToken",
      "slug": "yetoken-vip",
      "in": 1.32,
@@ -3864,13 +3911,6 @@
      "in": 1.8,
      "out": 9.0,
      "rate": 0.9
-    },
-    {
-     "name": "词元交易市场",
-     "slug": "tk1688-com",
-     "in": 1.8581,
-     "out": 9.2907,
-     "rate": 0.929
     },
     {
      "name": "AIAPI World",
@@ -4831,6 +4871,13 @@
      "rate": 0.292
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.5868,
+     "out": 2.9338,
+     "rate": 0.293
+    },
+    {
      "name": "Bot Compute Fabric",
      "slug": "botcf-com",
      "in": 0.6,
@@ -5003,6 +5050,13 @@
      "slug": "shuaiapi-com",
      "in": 0.8,
      "out": 4.0,
+     "rate": 0.4
+    },
+    {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 0.8001,
+     "out": 4.0006,
      "rate": 0.4
     },
     {
@@ -5189,6 +5243,13 @@
      "rate": 0.606
     },
     {
+     "name": "66API",
+     "slug": "66api",
+     "in": 1.288,
+     "out": 6.44,
+     "rate": 0.644
+    },
+    {
      "name": "YeToken",
      "slug": "yetoken-vip",
      "in": 1.32,
@@ -5306,13 +5367,6 @@
      "in": 1.8,
      "out": 9.0,
      "rate": 0.9
-    },
-    {
-     "name": "词元交易市场",
-     "slug": "tk1688-com",
-     "in": 1.9743,
-     "out": 9.8714,
-     "rate": 0.987
     },
     {
      "name": "AIAPI World",
@@ -6456,6 +6510,13 @@
      "rate": 0.4
     },
     {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 0.8001,
+     "out": 3.2005,
+     "rate": 0.4
+    },
+    {
      "name": "Taomu",
      "slug": "taomu-xyz",
      "in": 0.8,
@@ -6615,6 +6676,13 @@
      "in": 1.2,
      "out": 7.2,
      "rate": 0.6
+    },
+    {
+     "name": "66API",
+     "slug": "66api",
+     "in": 1.288,
+     "out": 5.152,
+     "rate": 0.644
     },
     {
      "name": "LinksAPI",
@@ -7652,6 +7720,13 @@
      "rate": 0.275
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.4401,
+     "out": 2.2003,
+     "rate": 0.293
+    },
+    {
      "name": "2Y API",
      "slug": "yyapis-com",
      "in": 0.45,
@@ -7736,18 +7811,18 @@
      "rate": 0.4
     },
     {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 0.6001,
+     "out": 3.0004,
+     "rate": 0.4
+    },
+    {
      "name": "哈基米biu",
      "slug": "o10-top",
      "in": 0.6,
      "out": 3.0,
      "rate": 0.4
-    },
-    {
-     "name": "词元交易市场",
-     "slug": "tk1688-com",
-     "in": 0.6097,
-     "out": 3.0485,
-     "rate": 0.407
     },
     {
      "name": "Kedaya AI 中转站",
@@ -7909,6 +7984,13 @@
      "in": 0.9092,
      "out": 4.5461,
      "rate": 0.606
+    },
+    {
+     "name": "66API",
+     "slug": "66api",
+     "in": 0.966,
+     "out": 4.83,
+     "rate": 0.644
     },
     {
      "name": "LinksAPI",
@@ -8385,7 +8467,7 @@
    "model_key": "gemini-3.8-flash",
    "price_slug": "gemini-3-8-flash",
    "label": "Gemini 3.8 Flash",
-   "median_rate": 0.301,
+   "median_rate": 0.312,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -9030,6 +9112,13 @@
      "rate": 0.4
     },
     {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 0.6001,
+     "out": 3.0004,
+     "rate": 0.4
+    },
+    {
      "name": "UU API",
      "slug": "uuapi-net",
      "in": 0.6,
@@ -9133,6 +9222,13 @@
      "in": 0.9,
      "out": 4.5,
      "rate": 0.6
+    },
+    {
+     "name": "66API",
+     "slug": "66api",
+     "in": 0.966,
+     "out": 4.83,
+     "rate": 0.644
     },
     {
      "name": "LinksAPI",
@@ -10169,9 +10265,9 @@
    "slug": "tk1688-com",
    "tier": "S",
    "price": {
-    "in": 1.39,
-    "out": 6.94,
-    "rate": 0.463
+    "in": 0.88,
+    "out": 4.4,
+    "rate": 0.293
    },
    "water": null,
    "anomaly": null,
@@ -10180,24 +10276,6 @@
    "invoice": "yes",
    "invoice_note": "100元起开，有手续费",
    "refund": null,
-   "bench": null
-  },
-  {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": {
-    "in": 0.97,
-    "out": 4.83,
-    "rate": 0.322
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
    "bench": null
   },
   {
@@ -10234,6 +10312,24 @@
    "invoice": "yes",
    "invoice_note": "200元起开",
    "refund": "无手续费",
+   "bench": null
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "tier": "S",
+   "price": {
+    "in": 0.97,
+    "out": 4.83,
+    "rate": 0.322
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": null,
+   "invoice": "no",
+   "invoice_note": null,
+   "refund": "48小时内可退",
    "bench": null
   },
   {
@@ -10287,13 +10383,13 @@
    "bench": null
   },
   {
-   "name": "A6API",
-   "slug": "a6api",
+   "name": "66API",
+   "slug": "66api",
    "tier": "B",
    "price": {
-    "in": 0.99,
-    "out": 4.97,
-    "rate": 0.331
+    "in": 1.93,
+    "out": 9.66,
+    "rate": 0.644
    }
   },
   {
@@ -10307,6 +10403,16 @@
    }
   },
   {
+   "name": "SubRouter",
+   "slug": "subrouter-ai",
+   "tier": "B",
+   "price": {
+    "in": 1.2,
+    "out": 6.0,
+    "rate": 0.4
+   }
+  },
+  {
    "name": "枢码AI",
    "slug": "hubcodex-fun",
    "tier": "B",
@@ -10314,6 +10420,16 @@
     "in": 2.1,
     "out": 10.5,
     "rate": 0.7
+   }
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.99,
+    "out": 4.97,
+    "rate": 0.331
    }
   },
   {
@@ -10525,17 +10641,7 @@
     "out": 13.5,
     "rate": 0.9
    }
-  },
-  {
-   "name": "Micu",
-   "slug": "micuapi-ai",
-   "tier": "B",
-   "price": {
-    "in": 6.6,
-    "out": 33.0,
-    "rate": 2.2
-   }
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

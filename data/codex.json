@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 324,
+ "site_count": 326,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -266,6 +266,12 @@
    "name": "老喵AI",
    "slug": "laomiaoai-com",
    "rate": 0.06,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "66API",
+   "slug": "66api",
+   "rate": 0.062,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -1229,6 +1235,12 @@
    "model": "GPT-6.3 Astra"
   },
   {
+   "name": "SubRouter",
+   "slug": "subrouter-ai",
+   "rate": 0.333,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "哟词元",
    "slug": "yostoken-top",
    "rate": 0.35,
@@ -2062,8 +2074,8 @@
     {
      "name": "词元交易市场",
      "slug": "tk1688-com",
-     "in": 0.0697,
-     "out": 0.3484,
+     "in": 0.0693,
+     "out": 0.3467,
      "rate": 0.035
     },
     {
@@ -2254,6 +2266,13 @@
      "in": 0.12,
      "out": 0.6,
      "rate": 0.06
+    },
+    {
+     "name": "66API",
+     "slug": "66api",
+     "in": 0.1232,
+     "out": 0.616,
+     "rate": 0.062
     },
     {
      "name": "Codex2API",
@@ -3285,6 +3304,13 @@
      "rate": 0.3
     },
     {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 0.6668,
+     "out": 3.3338,
+     "rate": 0.333
+    },
+    {
      "name": "哟词元",
      "slug": "yostoken-top",
      "in": 0.7,
@@ -4285,6 +4311,13 @@
      "rate": 0.03
     },
     {
+     "name": "词元交易市场",
+     "slug": "tk1688-com",
+     "in": 0.2774,
+     "out": 1.3869,
+     "rate": 0.035
+    },
+    {
      "name": "OpenLux",
      "slug": "openlux-ai",
      "in": 0.2944,
@@ -4481,11 +4514,11 @@
      "rate": 0.06
     },
     {
-     "name": "词元交易市场",
-     "slug": "tk1688-com",
-     "in": 0.4801,
-     "out": 2.4004,
-     "rate": 0.06
+     "name": "66API",
+     "slug": "66api",
+     "in": 0.4928,
+     "out": 2.464,
+     "rate": 0.062
     },
     {
      "name": "狸念API",
@@ -5538,6 +5571,13 @@
      "rate": 0.324
     },
     {
+     "name": "SubRouter",
+     "slug": "subrouter-ai",
+     "in": 2.6671,
+     "out": 13.3353,
+     "rate": 0.333
+    },
+    {
      "name": "Wokey",
      "slug": "wokey-ai",
      "in": 2.9338,
@@ -6343,31 +6383,6 @@
    "bench": null
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": {
-    "in": 0.28,
-    "out": 1.4,
-    "rate": 0.14
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
-   "bench": {
-    "model": "GPT-6.2 Sol",
-    "billing": "完全对得上",
-    "billing_color": "good",
-    "cache": "缓存良好",
-    "cache_color": "good",
-    "wait_s": 6.4
-   }
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -6415,6 +6430,31 @@
     "cache": "缓存优秀",
     "cache_color": "good",
     "wait_s": 5.8
+   }
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "tier": "S",
+   "price": {
+    "in": 0.28,
+    "out": 1.4,
+    "rate": 0.14
+   },
+   "water": "模型为真",
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": null,
+   "invoice": "no",
+   "invoice_note": null,
+   "refund": "48小时内可退",
+   "bench": {
+    "model": "GPT-6.2 Sol",
+    "billing": "完全对得上",
+    "billing_color": "good",
+    "cache": "缓存良好",
+    "cache_color": "good",
+    "wait_s": 6.4
    }
   },
   {
@@ -6493,13 +6533,13 @@
    }
   },
   {
-   "name": "A6API",
-   "slug": "a6api",
+   "name": "66API",
+   "slug": "66api",
    "tier": "B",
    "price": {
-    "in": 0.1,
-    "out": 0.48,
-    "rate": 0.048
+    "in": 0.12,
+    "out": 0.62,
+    "rate": 0.062
    }
   },
   {
@@ -6510,6 +6550,16 @@
     "in": 0.16,
     "out": 0.8,
     "rate": 0.08
+   }
+  },
+  {
+   "name": "SubRouter",
+   "slug": "subrouter-ai",
+   "tier": "B",
+   "price": {
+    "in": 0.67,
+    "out": 3.33,
+    "rate": 0.333
    }
   },
   {
@@ -6530,6 +6580,16 @@
     "in": 0.6,
     "out": 3.0,
     "rate": 0.3
+   }
+  },
+  {
+   "name": "A6API",
+   "slug": "a6api",
+   "tier": "B",
+   "price": {
+    "in": 0.1,
+    "out": 0.48,
+    "rate": 0.048
    }
   },
   {
@@ -6731,17 +6791,7 @@
     "out": 1.2,
     "rate": 0.12
    }
-  },
-  {
-   "name": "KuaiAPI",
-   "slug": "kuaiapi-net",
-   "tier": "B",
-   "price": {
-    "in": 0.6,
-    "out": 3.0,
-    "rate": 0.3
-   }
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
