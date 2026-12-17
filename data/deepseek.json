@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 197,
+ "site_count": 196,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -985,12 +985,6 @@
   {
    "name": "CCTQ",
    "slug": "cctq",
-   "rate": 0.7,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "comfly",
-   "slug": "comfly-org",
    "rate": 0.7,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -2334,13 +2328,6 @@
      "rate": 0.7
     },
     {
-     "name": "comfly",
-     "slug": "comfly-org",
-     "in": 1.4,
-     "out": 5.6,
-     "rate": 0.7
-    },
-    {
      "name": "Xcode",
      "slug": "xcode-best",
      "in": 1.5,
@@ -3582,13 +3569,6 @@
      "rate": 0.933
     },
     {
-     "name": "comfly",
-     "slug": "comfly-org",
-     "in": 8.4,
-     "out": 16.8,
-     "rate": 0.933
-    },
-    {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
      "in": 8.5733,
@@ -4181,5 +4161,5 @@
    }
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

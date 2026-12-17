@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 424,
+ "site_count": 423,
  "rows": [
   {
    "name": "12API",
@@ -857,17 +857,6 @@
     "gemini": 0.046,
     "grok": 0.102,
     "claude": 0.312
-   }
-  },
-  {
-   "name": "comfly",
-   "slug": "comfly-org",
-   "rates": {
-    "claude": 0.8,
-    "openai": 0.2,
-    "gemini": 0.5,
-    "grok": 1.0,
-    "deepseek": 0.7
    }
   },
   {
@@ -3017,14 +3006,6 @@
    }
   },
   {
-   "name": "Codeagent API",
-   "slug": "codeagent-cloud",
-   "rates": {
-    "claude": 1.44,
-    "openai": 1.4
-   }
-  },
-  {
    "name": "Codex For",
    "slug": "blackaicoding-com",
    "rates": {
@@ -3653,6 +3634,13 @@
    }
   },
   {
+   "name": "DGB 公益站",
+   "slug": "dgbmc-top",
+   "rates": {
+    "grok": 0.533
+   }
+  },
+  {
    "name": "DIT.ai",
    "slug": "dit-ai",
    "rates": {
@@ -4096,5 +4084,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

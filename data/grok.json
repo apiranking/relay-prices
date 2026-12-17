@@ -755,6 +755,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "DGB 公益站",
+   "slug": "dgbmc-top",
+   "rate": 0.533,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "CDNAI",
    "slug": "cdnai-org",
    "rate": 0.588,
@@ -907,12 +913,6 @@
   {
    "name": "Uiuihao API",
    "slug": "api-uiuihao-com",
-   "rate": 1.0,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "comfly",
-   "slug": "comfly-org",
    "rate": 1.0,
    "model": "Grok 4.7"
   },
@@ -2051,6 +2051,13 @@
      "rate": 0.5
     },
     {
+     "name": "DGB 公益站",
+     "slug": "dgbmc-top",
+     "in": 1.0668,
+     "out": 1.6002,
+     "rate": 0.533
+    },
+    {
      "name": "CDNAI",
      "slug": "cdnai-org",
      "in": 1.1767,
@@ -2228,13 +2235,6 @@
     {
      "name": "Uiuihao API",
      "slug": "api-uiuihao-com",
-     "in": 2.0,
-     "out": 6.0,
-     "rate": 1.0
-    },
-    {
-     "name": "comfly",
-     "slug": "comfly-org",
      "in": 2.0,
      "out": 6.0,
      "rate": 1.0
@@ -3537,5 +3537,5 @@
    }
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

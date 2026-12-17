@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 326,
+ "site_count": 324,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -1667,12 +1667,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "comfly",
-   "slug": "comfly-org",
-   "rate": 1.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "synterolink",
    "slug": "synterolink",
    "rate": 1.0,
@@ -1724,12 +1718,6 @@
    "name": "Hyperapi",
    "slug": "hyperapi-cc",
    "rate": 1.5,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Codeagent API",
-   "slug": "codeagent-cloud",
-   "rate": 1.6,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -3829,13 +3817,6 @@
      "rate": 1.0
     },
     {
-     "name": "comfly",
-     "slug": "comfly-org",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 1.0
-    },
-    {
      "name": "synterolink",
      "slug": "synterolink",
      "in": 2.0,
@@ -3904,13 +3885,6 @@
      "in": 3.0,
      "out": 15.0,
      "rate": 1.5
-    },
-    {
-     "name": "Codeagent API",
-     "slug": "codeagent-cloud",
-     "in": 3.2,
-     "out": 16.0,
-     "rate": 1.6
     },
     {
      "name": "AgentGate",
@@ -5963,13 +5937,6 @@
      "rate": 1.0
     },
     {
-     "name": "comfly",
-     "slug": "comfly-org",
-     "in": 8.0,
-     "out": 40.0,
-     "rate": 1.0
-    },
-    {
      "name": "synterolink",
      "slug": "synterolink",
      "in": 8.0,
@@ -6038,13 +6005,6 @@
      "in": 12.0,
      "out": 60.0,
      "rate": 1.5
-    },
-    {
-     "name": "Codeagent API",
-     "slug": "codeagent-cloud",
-     "in": 12.8,
-     "out": 64.0,
-     "rate": 1.6
     },
     {
      "name": "AgentGate",
@@ -6793,5 +6753,5 @@
    }
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 356,
+ "site_count": 354,
  "min_rate": 0.014,
- "median_rate": 0.403,
+ "median_rate": 0.4,
  "sites": [
   {
    "name": "Prism API",
@@ -1409,12 +1409,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "comfly",
-   "slug": "comfly-org",
-   "rate": 0.8,
-   "model": "Claude Fable 5.2"
-  },
-  {
    "name": "nekoapi",
    "slug": "api-nekoapi-com",
    "rate": 0.8,
@@ -1682,12 +1676,6 @@
    "name": "RPG8",
    "slug": "api-rpg8-cn",
    "rate": 1.4,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "Codeagent API",
-   "slug": "codeagent-cloud",
-   "rate": 1.44,
    "model": "Claude Opus 5.5"
   },
   {
@@ -2146,7 +2134,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.456,
+   "median_rate": 0.45,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -3772,13 +3760,6 @@
      "rate": 1.0
     },
     {
-     "name": "comfly",
-     "slug": "comfly-org",
-     "in": 4.0,
-     "out": 20.0,
-     "rate": 1.0
-    },
-    {
      "name": "lyapunov-api",
      "slug": "api-lyapunov-vector-com",
      "in": 4.0,
@@ -3938,13 +3919,6 @@
      "in": 5.6,
      "out": 28.0,
      "rate": 1.4
-    },
-    {
-     "name": "Codeagent API",
-     "slug": "codeagent-cloud",
-     "in": 5.76,
-     "out": 28.8,
-     "rate": 1.44
     },
     {
      "name": "UnoRouter",
@@ -5516,13 +5490,6 @@
     {
      "name": "Uiuihao API",
      "slug": "api-uiuihao-com",
-     "in": 6.4,
-     "out": 32.0,
-     "rate": 0.8
-    },
-    {
-     "name": "comfly",
-     "slug": "comfly-org",
      "in": 6.4,
      "out": 32.0,
      "rate": 0.8
@@ -7902,13 +7869,6 @@
      "rate": 0.8
     },
     {
-     "name": "comfly",
-     "slug": "comfly-org",
-     "in": 1.6,
-     "out": 8.0,
-     "rate": 0.8
-    },
-    {
      "name": "nekoapi",
      "slug": "api-nekoapi-com",
      "in": 1.6,
@@ -8251,13 +8211,6 @@
      "in": 3.0,
      "out": 15.0,
      "rate": 1.5
-    },
-    {
-     "name": "Codeagent API",
-     "slug": "codeagent-cloud",
-     "in": 3.2,
-     "out": 16.0,
-     "rate": 1.6
     },
     {
      "name": "ZhongY API",
@@ -8624,7 +8577,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 0.775,
+   "median_rate": 0.728,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -9682,13 +9635,6 @@
      "rate": 1.547
     },
     {
-     "name": "Codeagent API",
-     "slug": "codeagent-cloud",
-     "in": 0.16,
-     "out": 0.8,
-     "rate": 1.6
-    },
-    {
      "name": "TokenSOS",
      "slug": "tokensos-net",
      "in": 0.16,
@@ -9784,13 +9730,6 @@
      "slug": "toapis-cn",
      "in": 0.2,
      "out": 1.0001,
-     "rate": 2.0
-    },
-    {
-     "name": "comfly",
-     "slug": "comfly-org",
-     "in": 0.2,
-     "out": 1.0,
      "rate": 2.0
     },
     {
@@ -10901,13 +10840,6 @@
     {
      "name": "Uiuihao API",
      "slug": "api-uiuihao-com",
-     "in": 8.0,
-     "out": 40.0,
-     "rate": 0.8
-    },
-    {
-     "name": "comfly",
-     "slug": "comfly-org",
      "in": 8.0,
      "out": 40.0,
      "rate": 0.8
@@ -12501,13 +12433,6 @@
      "rate": 1.6
     },
     {
-     "name": "Codeagent API",
-     "slug": "codeagent-cloud",
-     "in": 4.8,
-     "out": 24.0,
-     "rate": 1.6
-    },
-    {
      "name": "jojocode",
      "slug": "jojocode",
      "in": 4.8,
@@ -12688,7 +12613,7 @@
    "model_key": "claude-opus-4-8",
    "price_slug": "claude-opus-4-8",
    "label": "Claude Opus 4.8",
-   "median_rate": 0.633,
+   "median_rate": 0.6,
    "own_page": true,
    "current": false,
    "official_in": 5.0,
@@ -13268,13 +13193,6 @@
      "in": 7.0,
      "out": 35.0,
      "rate": 1.4
-    },
-    {
-     "name": "Codeagent API",
-     "slug": "codeagent-cloud",
-     "in": 7.2,
-     "out": 36.0,
-     "rate": 1.44
     },
     {
      "name": "AI8",
@@ -14072,13 +13990,6 @@
      "in": 7.0,
      "out": 35.0,
      "rate": 1.4
-    },
-    {
-     "name": "Codeagent API",
-     "slug": "codeagent-cloud",
-     "in": 7.2,
-     "out": 36.0,
-     "rate": 1.44
     },
     {
      "name": "AI8",
@@ -14883,7 +14794,7 @@
    "model_key": "claude-sonnet-5",
    "price_slug": "claude-sonnet-5",
    "label": "Claude Sonnet 5",
-   "median_rate": 0.683,
+   "median_rate": 0.667,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -15264,13 +15175,6 @@
     {
      "name": "APINebula",
      "slug": "apinebula-com",
-     "in": 3.2,
-     "out": 16.0,
-     "rate": 1.6
-    },
-    {
-     "name": "Codeagent API",
-     "slug": "codeagent-cloud",
      "in": 3.2,
      "out": 16.0,
      "rate": 1.6
@@ -16087,5 +15991,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
