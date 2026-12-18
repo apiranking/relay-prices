@@ -1,12 +1,18 @@
 {
  "vendor": "Codex",
- "site_count": 324,
+ "site_count": 325,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
   {
    "name": "DWON API",
    "slug": "api-ruan-dpdns-org",
+   "rate": 0.005,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "MiloRouter",
+   "slug": "milorouter",
    "rate": 0.005,
    "model": "GPT-6.2 Sol"
   },
@@ -37,12 +43,6 @@
   {
    "name": "KiosAPI",
    "slug": "kiosapi-com",
-   "rate": 0.015,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "MiloRouter",
-   "slug": "milorouter",
    "rate": 0.015,
    "model": "GPT-6.2 Sol"
   },
@@ -929,12 +929,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "CodingRouter",
-   "slug": "codingrouter",
-   "rate": 0.2,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "Factory.pub",
    "slug": "factory-pub",
    "rate": 0.2,
@@ -1291,6 +1285,12 @@
   {
    "name": "GPTeam",
    "slug": "portal-gpteamservices-com",
+   "rate": 0.4,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "I Code Easy",
+   "slug": "icodeeasy-cc",
    "rate": 0.4,
    "model": "GPT-6.2 Sol"
   },
@@ -1721,6 +1721,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "Codeagent API",
+   "slug": "codeagent-cloud",
+   "rate": 1.6,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "AgentGate",
    "slug": "agentgate-cc",
    "rate": 1.667,
@@ -1969,6 +1975,13 @@
      "rate": 0.005
     },
     {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "in": 0.01,
+     "out": 0.05,
+     "rate": 0.005
+    },
+    {
      "name": "YunServer API",
      "slug": "api-yunserver-cn",
      "in": 0.015,
@@ -1999,13 +2012,6 @@
     {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
-     "in": 0.03,
-     "out": 0.15,
-     "rate": 0.015
-    },
-    {
-     "name": "MiloRouter",
-     "slug": "milorouter",
      "in": 0.03,
      "out": 0.15,
      "rate": 0.015
@@ -2942,13 +2948,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.4,
-     "out": 2.0,
-     "rate": 0.2
-    },
-    {
      "name": "Factory.pub",
      "slug": "factory-pub",
      "in": 0.4,
@@ -3367,6 +3366,14 @@
      "in": 0.8001,
      "out": 4.0006,
      "rate": 0.4
+    },
+    {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 0.8,
+     "out": 4.0,
+     "rate": 0.4,
+     "cache_x": "2.5倍"
     },
     {
      "name": "OpenToken",
@@ -3887,6 +3894,13 @@
      "rate": 1.5
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 3.2,
+     "out": 16.0,
+     "rate": 1.6
+    },
+    {
      "name": "AgentGate",
      "slug": "agentgate-cc",
      "in": 3.3338,
@@ -4194,6 +4208,13 @@
      "rate": 0.005
     },
     {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "in": 0.04,
+     "out": 0.2,
+     "rate": 0.005
+    },
+    {
      "name": "YunServer API",
      "slug": "api-yunserver-cn",
      "in": 0.06,
@@ -4224,13 +4245,6 @@
     {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
-     "in": 0.12,
-     "out": 0.6,
-     "rate": 0.015
-    },
-    {
-     "name": "MiloRouter",
-     "slug": "milorouter",
      "in": 0.12,
      "out": 0.6,
      "rate": 0.015
@@ -5223,13 +5237,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 1.6,
-     "out": 8.0,
-     "rate": 0.2
-    },
-    {
      "name": "Factory.pub",
      "slug": "factory-pub",
      "in": 1.6,
@@ -5598,6 +5605,13 @@
      "slug": "portal-gpteamservices-com",
      "in": 3.2005,
      "out": 16.0024,
+     "rate": 0.4
+    },
+    {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 3.2,
+     "out": 16.0,
      "rate": 0.4
     },
     {
@@ -6005,6 +6019,13 @@
      "in": 12.0,
      "out": 60.0,
      "rate": 1.5
+    },
+    {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 12.8,
+     "out": 64.0,
+     "rate": 1.6
     },
     {
      "name": "AgentGate",
@@ -6753,5 +6774,5 @@
    }
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

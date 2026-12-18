@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 423,
+ "site_count": 425,
  "rows": [
   {
    "name": "12API",
@@ -200,17 +200,6 @@
    }
   },
   {
-   "name": "CodingRouter",
-   "slug": "codingrouter",
-   "rates": {
-    "openai": 0.04,
-    "gemini": 0.1,
-    "claude": 0.23,
-    "deepseek": 0.14,
-    "grok": 0.3
-   }
-  },
-  {
    "name": "Cooper-API",
    "slug": "cooper-api-com",
    "rates": {
@@ -285,6 +274,17 @@
     "gemini": 1.334,
     "openai": 0.069,
     "deepseek": 0.03
+   }
+  },
+  {
+   "name": "I Code Easy",
+   "slug": "icodeeasy-cc",
+   "rates": {
+    "claude": 1.5,
+    "openai": 0.4,
+    "gemini": 2.4,
+    "grok": 1.0,
+    "deepseek": 0.375
    }
   },
   {
@@ -780,6 +780,17 @@
     "gemini": 0.11,
     "grok": 0.16,
     "deepseek": 0.4
+   }
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
+   "rates": {
+    "claude": 1.867,
+    "gemini": 1.5,
+    "grok": 1.0,
+    "openai": 1.494,
+    "deepseek": 1.296
    }
   },
   {
@@ -2322,7 +2333,7 @@
    "slug": "milorouter",
    "rates": {
     "claude": 0.015,
-    "openai": 0.003,
+    "openai": 0.001,
     "deepseek": 0.007
    }
   },
@@ -3003,6 +3014,14 @@
    "rates": {
     "claude": 2.667,
     "openai": 0.64
+   }
+  },
+  {
+   "name": "Codeagent API",
+   "slug": "codeagent-cloud",
+   "rates": {
+    "claude": 1.44,
+    "openai": 1.4
    }
   },
   {
@@ -4084,5 +4103,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

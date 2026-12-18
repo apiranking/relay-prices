@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 196,
+ "site_count": 197,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -443,12 +443,6 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "CodingRouter",
-   "slug": "codingrouter",
-   "rate": 0.14,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
    "name": "ApiPorter",
    "slug": "apiporter-cn",
    "rate": 0.15,
@@ -758,6 +752,12 @@
    "name": "Wokey",
    "slug": "wokey-ai",
    "rate": 0.373,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
+   "name": "I Code Easy",
+   "slug": "icodeeasy-cc",
+   "rate": 0.375,
    "model": "DeepSeek V4.1 Flash"
   },
   {
@@ -1091,6 +1091,12 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
+   "name": "Yili API",
+   "slug": "api-yili-top",
+   "rate": 1.296,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
    "name": "ZZ OneAPI Console",
    "slug": "zzone-cc-cd",
    "rate": 1.734,
@@ -1186,7 +1192,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.25,
+   "median_rate": 0.263,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -1684,13 +1690,6 @@
      "rate": 0.13
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.28,
-     "out": 1.12,
-     "rate": 0.14
-    },
-    {
      "name": "ApiPorter",
      "slug": "apiporter-cn",
      "in": 0.3,
@@ -2032,6 +2031,13 @@
      "in": 0.7468,
      "out": 2.9871,
      "rate": 0.373
+    },
+    {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 0.75,
+     "out": 3.0,
+     "rate": 0.375
     },
     {
      "name": "ZIVV",
@@ -2448,6 +2454,13 @@
      "rate": 1.26
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 2.5909,
+     "out": 10.3634,
+     "rate": 1.296
+    },
+    {
      "name": "hiapi",
      "slug": "hiapi-ai",
      "in": 2.9338,
@@ -2572,7 +2585,7 @@
    "model_key": "deepseek-v4-pro",
    "price_slug": "deepseek-v4-pro",
    "label": "DeepSeek V4 Pro",
-   "median_rate": 0.2,
+   "median_rate": 0.245,
    "own_page": true,
    "current": false,
    "official_in": 9.0,
@@ -3042,13 +3055,6 @@
      "rate": 0.13
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 1.32,
-     "out": 3.96,
-     "rate": 0.147
-    },
-    {
      "name": "DragonAPI",
      "slug": "dragon3api-com",
      "in": 1.35,
@@ -3321,6 +3327,13 @@
      "in": 3.1685,
      "out": 9.5054,
      "rate": 0.352
+    },
+    {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 3.375,
+     "out": 10.125,
+     "rate": 0.375
     },
     {
      "name": "APIB",
@@ -3638,6 +3651,13 @@
      "out": 32.4,
      "rate": 1.2,
      "cache_x": "9倍"
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 11.6589,
+     "out": 34.9766,
+     "rate": 1.296
     },
     {
      "name": "球球Token",
@@ -4161,5 +4181,5 @@
    }
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

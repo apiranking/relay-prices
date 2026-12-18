@@ -1,10 +1,10 @@
 {
- "site_count": 423,
+ "site_count": 425,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 356,
+   "count": 358,
    "rows": [
     {
      "name": "Prism API",
@@ -61,12 +61,17 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 378,
+   "count": 380,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
      "slug": "dddai-dev",
      "rate": 0.0
+    },
+    {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "rate": 0.001
     },
     {
      "name": "Token云桥",
@@ -76,11 +81,6 @@
     {
      "name": "BudgetAI",
      "slug": "budgetai",
-     "rate": 0.003
-    },
-    {
-     "name": "MiloRouter",
-     "slug": "milorouter",
      "rate": 0.003
     },
     {
@@ -118,7 +118,7 @@
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 256,
+   "count": 257,
    "rows": [
     {
      "name": "BudgetAI",
@@ -175,7 +175,7 @@
   {
    "key": "grok",
    "label": "Grok",
-   "count": 193,
+   "count": 194,
    "rows": [
     {
      "name": "Code-Plan（内部站点）",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 197,
+   "count": 198,
    "rows": [
     {
      "name": "高效中转站",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

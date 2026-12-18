@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 354,
+ "site_count": 356,
  "min_rate": 0.014,
- "median_rate": 0.4,
+ "median_rate": 0.412,
  "sites": [
   {
    "name": "Prism API",
@@ -716,12 +716,6 @@
    "name": "飞速API",
    "slug": "flyapi-pro",
    "rate": 0.2,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "CodingRouter",
-   "slug": "codingrouter",
-   "rate": 0.23,
    "model": "Claude Opus 5.5"
   },
   {
@@ -1679,6 +1673,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "Codeagent API",
+   "slug": "codeagent-cloud",
+   "rate": 1.44,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "UnoRouter",
    "slug": "unorouter-com",
    "rate": 1.49,
@@ -1693,6 +1693,12 @@
   {
    "name": "FastAI",
    "slug": "fastaitoken-com",
+   "rate": 1.5,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "I Code Easy",
+   "slug": "icodeeasy-cc",
    "rate": 1.5,
    "model": "Claude Opus 5.5"
   },
@@ -1777,6 +1783,12 @@
   {
    "name": "OmniaKey",
    "slug": "omniakey",
+   "rate": 1.867,
+   "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
    "rate": 1.867,
    "model": "Claude Opus 5.5"
   },
@@ -2134,7 +2146,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.45,
+   "median_rate": 0.464,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -2875,13 +2887,6 @@
      "in": 0.8,
      "out": 4.0,
      "rate": 0.2
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.92,
-     "out": 4.6,
-     "rate": 0.23
     },
     {
      "name": "嘀嘀嘀 AI",
@@ -3921,6 +3926,13 @@
      "rate": 1.4
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 5.76,
+     "out": 28.8,
+     "rate": 1.44
+    },
+    {
      "name": "UnoRouter",
      "slug": "unorouter-com",
      "in": 5.9609,
@@ -3951,6 +3963,13 @@
     {
      "name": "FastAI",
      "slug": "fastaitoken-com",
+     "in": 6.0,
+     "out": 30.0,
+     "rate": 1.5
+    },
+    {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
      "in": 6.0,
      "out": 30.0,
      "rate": 1.5
@@ -4077,6 +4096,13 @@
     {
      "name": "OmniaKey",
      "slug": "omniakey",
+     "in": 7.4678,
+     "out": 37.3388,
+     "rate": 1.867
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
      "in": 7.4678,
      "out": 37.3388,
      "rate": 1.867
@@ -4486,7 +4512,7 @@
    "model_key": "claude-fable-5-2",
    "price_slug": "claude-fable-5-2",
    "label": "Claude Fable 5.2",
-   "median_rate": 0.9,
+   "median_rate": 0.925,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -4989,13 +5015,6 @@
      "in": 1.76,
      "out": 8.8,
      "rate": 0.22
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 1.84,
-     "out": 9.2,
-     "rate": 0.23
     },
     {
      "name": "嘀嘀嘀 AI",
@@ -5901,6 +5920,13 @@
      "rate": 1.5
     },
     {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 12.0,
+     "out": 60.0,
+     "rate": 1.5
+    },
+    {
      "name": "Nova AI",
      "slug": "novai-su",
      "in": 12.0,
@@ -6109,6 +6135,13 @@
      "in": 14.5088,
      "out": 72.544,
      "rate": 1.814
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 14.9355,
+     "out": 74.6777,
+     "rate": 1.867
     },
     {
      "name": "APINebula",
@@ -7246,13 +7279,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.46,
-     "out": 2.3,
-     "rate": 0.23
-    },
-    {
      "name": "嘀嘀嘀 AI",
      "slug": "dddai-dev",
      "in": 0.46,
@@ -8213,6 +8239,13 @@
      "rate": 1.5
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 3.2,
+     "out": 16.0,
+     "rate": 1.6
+    },
+    {
      "name": "ZhongY API",
      "slug": "zyyun-xyz",
      "in": 3.2,
@@ -8256,6 +8289,13 @@
      "cache_x": "2倍"
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 3.7339,
+     "out": 18.6694,
+     "rate": 1.867
+    },
+    {
      "name": "CoreCode",
      "slug": "corecode-live",
      "in": 3.8,
@@ -8296,6 +8336,14 @@
      "in": 4.0,
      "out": 20.0,
      "rate": 2.0,
+     "cache_x": "2倍"
+    },
+    {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 4.5,
+     "out": 22.5,
+     "rate": 2.25,
      "cache_x": "2倍"
     },
     {
@@ -8577,7 +8625,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 0.728,
+   "median_rate": 0.8,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -8713,7 +8761,7 @@
     {
      "name": "词元交易市场",
      "slug": "tk1688-com",
-     "in": 0.0093,
+     "in": 0.0096,
      "out": 0.048,
      "rate": 0.096
     },
@@ -8940,13 +8988,6 @@
      "in": 0.02,
      "out": 0.1,
      "rate": 0.2
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.023,
-     "out": 0.115,
-     "rate": 0.23
     },
     {
      "name": "嘀嘀嘀 AI",
@@ -9635,6 +9676,13 @@
      "rate": 1.547
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 0.16,
+     "out": 0.8,
+     "rate": 1.6
+    },
+    {
      "name": "TokenSOS",
      "slug": "tokensos-net",
      "in": 0.16,
@@ -9936,11 +9984,25 @@
      "rate": 8.668
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 0.8668,
+     "out": 4.334,
+     "rate": 8.668
+    },
+    {
      "name": "Passion8 API",
      "slug": "passion8-cc",
      "in": 0.9335,
      "out": 4.6674,
      "rate": 9.335
+    },
+    {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 1.5,
+     "out": 7.5,
+     "rate": 15.0
     },
     {
      "name": "JuAPI 助力企业AI转型",
@@ -10437,13 +10499,6 @@
      "in": 2.2,
      "out": 11.0,
      "rate": 0.22
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 2.3,
-     "out": 11.5,
-     "rate": 0.23
     },
     {
      "name": "poloai",
@@ -11943,13 +11998,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.69,
-     "out": 3.45,
-     "rate": 0.23
-    },
-    {
      "name": "AI Chat",
      "slug": "chat-ekti-cc",
      "in": 0.75,
@@ -12433,6 +12481,13 @@
      "rate": 1.6
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 4.8,
+     "out": 24.0,
+     "rate": 1.6
+    },
+    {
      "name": "jojocode",
      "slug": "jojocode",
      "in": 4.8,
@@ -12613,7 +12668,7 @@
    "model_key": "claude-opus-4-8",
    "price_slug": "claude-opus-4-8",
    "label": "Claude Opus 4.8",
-   "median_rate": 0.6,
+   "median_rate": 0.667,
    "own_page": true,
    "current": false,
    "official_in": 5.0,
@@ -12773,13 +12828,6 @@
      "in": 1.0,
      "out": 5.0,
      "rate": 0.2
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 1.15,
-     "out": 5.75,
-     "rate": 0.23
     },
     {
      "name": "AI Chat",
@@ -13193,6 +13241,13 @@
      "in": 7.0,
      "out": 35.0,
      "rate": 1.4
+    },
+    {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 7.2,
+     "out": 36.0,
+     "rate": 1.44
     },
     {
      "name": "AI8",
@@ -13565,13 +13620,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 1.15,
-     "out": 5.75,
-     "rate": 0.23
-    },
-    {
      "name": "AI Chat",
      "slug": "chat-ekti-cc",
      "in": 1.25,
@@ -13992,6 +14040,13 @@
      "rate": 1.4
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 7.2,
+     "out": 36.0,
+     "rate": 1.44
+    },
+    {
      "name": "AI8",
      "slug": "ai8-my",
      "in": 7.5,
@@ -14255,13 +14310,6 @@
      "in": 2.0,
      "out": 10.0,
      "rate": 0.2
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 2.3,
-     "out": 11.5,
-     "rate": 0.23
     },
     {
      "name": "poloai",
@@ -14794,7 +14842,7 @@
    "model_key": "claude-sonnet-5",
    "price_slug": "claude-sonnet-5",
    "label": "Claude Sonnet 5",
-   "median_rate": 0.667,
+   "median_rate": 0.7,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -14905,13 +14953,6 @@
      "in": 0.4,
      "out": 2.0,
      "rate": 0.2
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.46,
-     "out": 2.3,
-     "rate": 0.23
     },
     {
      "name": "Aitechflux API",
@@ -15175,6 +15216,13 @@
     {
      "name": "APINebula",
      "slug": "apinebula-com",
+     "in": 3.2,
+     "out": 16.0,
+     "rate": 1.6
+    },
+    {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
      "in": 3.2,
      "out": 16.0,
      "rate": 1.6
@@ -15991,5 +16039,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

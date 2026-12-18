@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 193,
+ "site_count": 194,
  "min_rate": 0.01,
  "median_rate": 0.25,
  "sites": [
@@ -635,12 +635,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "CodingRouter",
-   "slug": "codingrouter",
-   "rate": 0.3,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "LinkAI",
    "slug": "linkai",
    "rate": 0.3,
@@ -905,6 +899,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "I Code Easy",
+   "slug": "icodeeasy-cc",
+   "rate": 1.0,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "Kkaiapi",
    "slug": "kkaiapi-com",
    "rate": 1.0,
@@ -913,6 +913,12 @@
   {
    "name": "Uiuihao API",
    "slug": "api-uiuihao-com",
+   "rate": 1.0,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
    "rate": 1.0,
    "model": "Grok 4.7"
   },
@@ -1911,13 +1917,6 @@
      "rate": 0.3
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.6,
-     "out": 1.8,
-     "rate": 0.3
-    },
-    {
      "name": "LinkAI",
      "slug": "linkai",
      "in": 0.6,
@@ -2226,6 +2225,13 @@
      "rate": 1.0
     },
     {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 2.0,
+     "out": 6.0,
+     "rate": 1.0
+    },
+    {
      "name": "Kkaiapi",
      "slug": "kkaiapi-com",
      "in": 2.0,
@@ -2237,6 +2243,13 @@
      "slug": "api-uiuihao-com",
      "in": 2.0,
      "out": 6.0,
+     "rate": 1.0
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 2.0003,
+     "out": 6.0009,
      "rate": 1.0
     },
     {
@@ -2532,7 +2545,7 @@
    "model_key": "grok-4.5",
    "price_slug": "grok-4-5",
    "label": "Grok 4.5",
-   "median_rate": 0.45,
+   "median_rate": 0.5,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -2626,13 +2639,6 @@
     {
      "name": "Codex2API",
      "slug": "codex2api",
-     "in": 0.6,
-     "out": 1.8,
-     "rate": 0.3
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
      "in": 0.6,
      "out": 1.8,
      "rate": 0.3
@@ -2926,13 +2932,6 @@
     {
      "name": "Codex2API",
      "slug": "codex2api",
-     "in": 0.6,
-     "out": 1.8,
-     "rate": 0.3
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
      "in": 0.6,
      "out": 1.8,
      "rate": 0.3
@@ -3537,5 +3536,5 @@
    }
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }

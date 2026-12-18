@@ -1,13 +1,19 @@
 {
  "vendor": "GPT",
- "site_count": 375,
+ "site_count": 377,
  "min_rate": 0.0,
- "median_rate": 0.12,
+ "median_rate": 0.128,
  "sites": [
   {
    "name": "嘀嘀嘀 AI",
    "slug": "dddai-dev",
    "rate": 0.0,
+   "model": "GPT-6 Luna"
+  },
+  {
+   "name": "MiloRouter",
+   "slug": "milorouter",
+   "rate": 0.001,
    "model": "GPT-6 Luna"
   },
   {
@@ -19,12 +25,6 @@
   {
    "name": "BudgetAI",
    "slug": "budgetai",
-   "rate": 0.003,
-   "model": "GPT-6 Luna"
-  },
-  {
-   "name": "MiloRouter",
-   "slug": "milorouter",
    "rate": 0.003,
    "model": "GPT-6 Luna"
   },
@@ -325,12 +325,6 @@
   {
    "name": "CCTQ",
    "slug": "cctq",
-   "rate": 0.04,
-   "model": "GPT-6 Luna"
-  },
-  {
-   "name": "CodingRouter",
-   "slug": "codingrouter",
    "rate": 0.04,
    "model": "GPT-6 Luna"
   },
@@ -1697,6 +1691,12 @@
    "model": "GPT-6 Luna"
   },
   {
+   "name": "I Code Easy",
+   "slug": "icodeeasy-cc",
+   "rate": 0.4,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "Kie.ai",
    "slug": "kie-ai",
    "rate": 0.4,
@@ -2063,10 +2063,22 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "Codeagent API",
+   "slug": "codeagent-cloud",
+   "rate": 1.4,
+   "model": "GPT-5.5"
+  },
+  {
    "name": "Api.Airforce",
    "slug": "api-airforce",
    "rate": 1.467,
    "model": "GPT-6 Luna"
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
+   "rate": 1.494,
+   "model": "GPT-5.6 Terra"
   },
   {
    "name": "Hyperapi",
@@ -2275,6 +2287,13 @@
      "rate": 0.005
     },
     {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "in": 0.01,
+     "out": 0.05,
+     "rate": 0.005
+    },
+    {
      "name": "YunServer API",
      "slug": "api-yunserver-cn",
      "in": 0.015,
@@ -2305,13 +2324,6 @@
     {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
-     "in": 0.03,
-     "out": 0.15,
-     "rate": 0.015
-    },
-    {
-     "name": "MiloRouter",
-     "slug": "milorouter",
      "in": 0.03,
      "out": 0.15,
      "rate": 0.015
@@ -3248,13 +3260,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.4,
-     "out": 2.0,
-     "rate": 0.2
-    },
-    {
      "name": "Factory.pub",
      "slug": "factory-pub",
      "in": 0.4,
@@ -3673,6 +3678,14 @@
      "in": 0.8001,
      "out": 4.0006,
      "rate": 0.4
+    },
+    {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 0.8,
+     "out": 4.0,
+     "rate": 0.4,
+     "cache_x": "2.5倍"
     },
     {
      "name": "OpenToken",
@@ -4193,6 +4206,13 @@
      "rate": 1.5
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 3.2,
+     "out": 16.0,
+     "rate": 1.6
+    },
+    {
      "name": "AgentGate",
      "slug": "agentgate-cc",
      "in": 3.3338,
@@ -4500,6 +4520,13 @@
      "rate": 0.005
     },
     {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "in": 0.04,
+     "out": 0.2,
+     "rate": 0.005
+    },
+    {
      "name": "YunServer API",
      "slug": "api-yunserver-cn",
      "in": 0.06,
@@ -4530,13 +4557,6 @@
     {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
-     "in": 0.12,
-     "out": 0.6,
-     "rate": 0.015
-    },
-    {
-     "name": "MiloRouter",
-     "slug": "milorouter",
      "in": 0.12,
      "out": 0.6,
      "rate": 0.015
@@ -5529,13 +5549,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 1.6,
-     "out": 8.0,
-     "rate": 0.2
-    },
-    {
      "name": "Factory.pub",
      "slug": "factory-pub",
      "in": 1.6,
@@ -5904,6 +5917,13 @@
      "slug": "portal-gpteamservices-com",
      "in": 3.2005,
      "out": 16.0024,
+     "rate": 0.4
+    },
+    {
+     "name": "I Code Easy",
+     "slug": "icodeeasy-cc",
+     "in": 3.2,
+     "out": 16.0,
      "rate": 0.4
     },
     {
@@ -6313,6 +6333,13 @@
      "rate": 1.5
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 12.8,
+     "out": 64.0,
+     "rate": 1.6
+    },
+    {
      "name": "AgentGate",
      "slug": "agentgate-cc",
      "in": 13.3353,
@@ -6571,15 +6598,15 @@
      "rate": 0.0
     },
     {
-     "name": "BudgetAI",
-     "slug": "budgetai",
-     "in": 0.0015,
-     "out": 0.0075,
-     "rate": 0.003
-    },
-    {
      "name": "MiloRouter",
      "slug": "milorouter",
+     "in": 0.0005,
+     "out": 0.0025,
+     "rate": 0.001
+    },
+    {
+     "name": "BudgetAI",
+     "slug": "budgetai",
      "in": 0.0015,
      "out": 0.0075,
      "rate": 0.003
@@ -6825,13 +6852,6 @@
     {
      "name": "CCTQ",
      "slug": "cctq",
-     "in": 0.02,
-     "out": 0.1,
-     "rate": 0.04
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
      "in": 0.02,
      "out": 0.1,
      "rate": 0.04
@@ -8076,6 +8096,13 @@
      "rate": 2.667
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 4.0,
+     "out": 6.0,
+     "rate": 8.0
+    },
+    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 6.6677,
@@ -8336,13 +8363,6 @@
     {
      "name": "CCTQ",
      "slug": "cctq",
-     "in": 1.0,
-     "out": 6.0,
-     "rate": 0.2
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
      "in": 1.0,
      "out": 6.0,
      "rate": 0.2
@@ -8642,6 +8662,13 @@
      "rate": 1.5
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 8.0,
+     "out": 64.0,
+     "rate": 1.6
+    },
+    {
      "name": "OneChats",
      "slug": "chatapi-onechats-top",
      "in": 10.0,
@@ -8682,7 +8709,7 @@
    "model_key": "gpt-5.6-terra",
    "price_slug": "gpt-5-6-terra",
    "label": "GPT-5.6 Terra",
-   "median_rate": 0.14,
+   "median_rate": 0.142,
    "own_page": true,
    "current": false,
    "official_in": 2.5,
@@ -8692,6 +8719,13 @@
     {
      "name": "DWON API",
      "slug": "api-ruan-dpdns-org",
+     "in": 0.01,
+     "out": 0.06,
+     "rate": 0.004
+    },
+    {
+     "name": "MiloRouter",
+     "slug": "milorouter",
      "in": 0.01,
      "out": 0.06,
      "rate": 0.004
@@ -8713,13 +8747,6 @@
     {
      "name": "BudgetAI",
      "slug": "budgetai",
-     "in": 0.03,
-     "out": 0.18,
-     "rate": 0.012
-    },
-    {
-     "name": "MiloRouter",
-     "slug": "milorouter",
      "in": 0.03,
      "out": 0.18,
      "rate": 0.012
@@ -9838,13 +9865,6 @@
      "rate": 0.16
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.4,
-     "out": 2.4,
-     "rate": 0.16
-    },
-    {
      "name": "Kuaipao API",
      "slug": "kuaipao-pro",
      "in": 0.4,
@@ -10608,6 +10628,13 @@
      "rate": 1.334
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 3.7339,
+     "out": 29.8711,
+     "rate": 1.494
+    },
+    {
      "name": "12API",
      "slug": "12ai-org",
      "in": 3.75,
@@ -10703,6 +10730,13 @@
      "slug": "147ai-com",
      "in": 8.0,
      "out": 48.0,
+     "rate": 3.2
+    },
+    {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 8.0,
+     "out": 64.0,
      "rate": 3.2
     },
     {
@@ -11889,13 +11923,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 1.6,
-     "out": 8.0,
-     "rate": 0.2
-    },
-    {
      "name": "Factory.pub",
      "slug": "factory-pub",
      "in": 1.6,
@@ -12667,6 +12694,13 @@
      "rate": 1.5
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 12.8,
+     "out": 64.0,
+     "rate": 1.6
+    },
+    {
      "name": "AgentGate",
      "slug": "agentgate-cc",
      "in": 13.3353,
@@ -12910,7 +12944,7 @@
    "model_key": "gpt-5.5",
    "price_slug": "gpt-5-5",
    "label": "GPT-5.5",
-   "median_rate": 0.209,
+   "median_rate": 0.215,
    "own_page": true,
    "current": false,
    "official_in": 5.0,
@@ -13695,13 +13729,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 1.0,
-     "out": 6.0,
-     "rate": 0.2
-    },
-    {
      "name": "GetGoAPI",
      "slug": "getgoapi-com",
      "in": 1.0001,
@@ -14442,6 +14469,13 @@
      "in": 6.6677,
      "out": 40.0059,
      "rate": 1.334
+    },
+    {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 7.0,
+     "out": 42.0,
+     "rate": 1.4
     },
     {
      "name": "12API",
@@ -15409,13 +15443,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.4,
-     "out": 2.0,
-     "rate": 0.2
-    },
-    {
      "name": "Factory.pub",
      "slug": "factory-pub",
      "in": 0.4,
@@ -16244,6 +16271,13 @@
      "rate": 1.5
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 3.2,
+     "out": 16.0,
+     "rate": 1.6
+    },
+    {
      "name": "CC中转",
      "slug": "yancc-cloud",
      "in": 3.3338,
@@ -16494,7 +16528,7 @@
    "model_key": "gpt-6-astra",
    "price_slug": "gpt-6-astra",
    "label": "GPT-6 Astra",
-   "median_rate": 0.235,
+   "median_rate": 0.25,
    "own_page": true,
    "current": false,
    "official_in": 10.0,
@@ -17223,13 +17257,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 0.2
-    },
-    {
      "name": "Factory.pub",
      "slug": "factory-pub",
      "in": 2.0,
@@ -17909,6 +17936,13 @@
      "rate": 1.5
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 16.0,
+     "out": 80.0,
+     "rate": 1.6
+    },
+    {
      "name": "hiapi",
      "slug": "hiapi-ai",
      "in": 16.6691,
@@ -18307,13 +18341,6 @@
      "rate": 0.2
     },
     {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
-     "in": 0.4,
-     "out": 2.0,
-     "rate": 0.2
-    },
-    {
      "name": "Kuaipao API",
      "slug": "kuaipao-pro",
      "in": 0.4,
@@ -18615,6 +18642,13 @@
      "rate": 1.5
     },
     {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 3.2,
+     "out": 16.0,
+     "rate": 1.6
+    },
+    {
      "name": "OneChats",
      "slug": "chatapi-onechats-top",
      "in": 4.0,
@@ -18707,13 +18741,6 @@
     {
      "name": "CCTQ",
      "slug": "cctq",
-     "in": 0.04,
-     "out": 0.24,
-     "rate": 0.04
-    },
-    {
-     "name": "CodingRouter",
-     "slug": "codingrouter",
      "in": 0.04,
      "out": 0.24,
      "rate": 0.04
@@ -19067,6 +19094,13 @@
      "in": 2.6671,
      "out": 16.0024,
      "rate": 2.667
+    },
+    {
+     "name": "Codeagent API",
+     "slug": "codeagent-cloud",
+     "in": 8.0,
+     "out": 64.0,
+     "rate": 8.0
     },
     {
      "name": "Neco Api",
@@ -19598,5 +19632,5 @@
    }
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
