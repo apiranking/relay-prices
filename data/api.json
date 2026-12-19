@@ -1,10 +1,10 @@
 {
- "site_count": 425,
+ "site_count": 471,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 358,
+   "count": 396,
    "rows": [
     {
      "name": "Prism API",
@@ -61,7 +61,7 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 380,
+   "count": 424,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -94,6 +94,11 @@
      "rate": 0.005
     },
     {
+     "name": "HZ- API",
+     "slug": "hziai-cc",
+     "rate": 0.006
+    },
+    {
      "name": "Tokeness",
      "slug": "tokeness-ai",
      "rate": 0.006
@@ -107,18 +112,13 @@
      "name": "AI giá rẻ",
      "slug": "llm-trnhieu-dev",
      "rate": 0.008
-    },
-    {
-     "name": "LAYSO",
-     "slug": "laysoai-com",
-     "rate": 0.008
     }
    ]
   },
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 257,
+   "count": 291,
    "rows": [
     {
      "name": "BudgetAI",
@@ -175,8 +175,13 @@
   {
    "key": "grok",
    "label": "Grok",
-   "count": 194,
+   "count": 216,
    "rows": [
+    {
+     "name": "TVTAPI",
+     "slug": "tvtapi-com",
+     "rate": 0.001
+    },
     {
      "name": "Code-Plan（内部站点）",
      "slug": "o-ai-me",
@@ -218,21 +223,16 @@
      "rate": 0.03
     },
     {
-     "name": "100 Hub",
-     "slug": "aiboys-xyz",
-     "rate": 0.04
-    },
-    {
-     "name": "KiosAPI",
-     "slug": "kiosapi-com",
-     "rate": 0.04
+     "name": "無忧 Ai",
+     "slug": "wuyouai-online",
+     "rate": 0.03
     }
    ]
   },
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 198,
+   "count": 235,
    "rows": [
     {
      "name": "高效中转站",
@@ -242,6 +242,11 @@
     {
      "name": "Kedaya AI 中转站",
      "slug": "kedaya-ai",
+     "rate": 0.002
+    },
+    {
+     "name": "Logic Bit Api",
+     "slug": "logicbitapi-top",
      "rate": 0.002
     },
     {
@@ -260,6 +265,11 @@
      "rate": 0.006
     },
     {
+     "name": "Mcapple HUB",
+     "slug": "api-mcapple-top",
+     "rate": 0.007
+    },
+    {
      "name": "MiloRouter",
      "slug": "milorouter",
      "rate": 0.007
@@ -273,19 +283,9 @@
      "name": "飞速API",
      "slug": "flyapi-pro",
      "rate": 0.007
-    },
-    {
-     "name": "yier",
-     "slug": "lukyface-com",
-     "rate": 0.008
-    },
-    {
-     "name": "DWON API",
-     "slug": "api-ruan-dpdns-org",
-     "rate": 0.01
     }
    ]
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
