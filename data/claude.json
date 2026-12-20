@@ -1,6 +1,6 @@
 {
  "vendor": "Claude",
- "site_count": 394,
+ "site_count": 393,
  "min_rate": 0.014,
  "median_rate": 0.419,
  "sites": [
@@ -1379,12 +1379,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "Luxery API",
-   "slug": "luxery-api",
-   "rate": 0.6,
-   "model": "Claude Fable 5.2"
-  },
-  {
    "name": "TryAllAI",
    "slug": "api-tryallai-com",
    "rate": 0.6,
@@ -2374,7 +2368,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.484,
+   "median_rate": 0.467,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -4553,13 +4547,6 @@
      "rate": 1.8
     },
     {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 7.2,
-     "out": 36.0,
-     "rate": 1.8
-    },
-    {
      "name": "kksj",
      "slug": "cnapi-kksj-org",
      "in": 7.2,
@@ -5947,13 +5934,6 @@
     {
      "name": "Logic Bit Api",
      "slug": "logicbitapi-top",
-     "in": 4.8,
-     "out": 24.0,
-     "rate": 0.6
-    },
-    {
-     "name": "Luxery API",
-     "slug": "luxery-api",
      "in": 4.8,
      "out": 24.0,
      "rate": 0.6
@@ -11989,13 +11969,6 @@
      "rate": 0.55
     },
     {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 6.0,
-     "out": 30.0,
-     "rate": 0.6
-    },
-    {
      "name": "TryAllAI",
      "slug": "api-tryallai-com",
      "in": 6.0,
@@ -13869,7 +13842,7 @@
    "model_key": "claude-opus-4-8",
    "price_slug": "claude-opus-4-8",
    "label": "Claude Opus 4.8",
-   "median_rate": 0.633,
+   "median_rate": 0.6,
    "own_page": true,
    "current": false,
    "official_in": 5.0,
@@ -14502,13 +14475,6 @@
     {
      "name": "LingxiCode",
      "slug": "new-050602-xyz",
-     "in": 9.0,
-     "out": 45.0,
-     "rate": 1.8
-    },
-    {
-     "name": "Luxery API",
-     "slug": "luxery-api",
      "in": 9.0,
      "out": 45.0,
      "rate": 1.8
@@ -15304,13 +15270,6 @@
      "rate": 1.8
     },
     {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 9.0,
-     "out": 45.0,
-     "rate": 1.8
-    },
-    {
      "name": "kksj",
      "slug": "cnapi-kksj-org",
      "in": 9.0,
@@ -15637,13 +15596,6 @@
      "in": 5.5,
      "out": 27.5,
      "rate": 0.55
-    },
-    {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 6.0,
-     "out": 30.0,
-     "rate": 0.6
     },
     {
      "name": "TryAllAI",
@@ -17268,5 +17220,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

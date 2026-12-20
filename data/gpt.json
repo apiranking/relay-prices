@@ -1,6 +1,6 @@
 {
  "vendor": "GPT",
- "site_count": 421,
+ "site_count": 420,
  "min_rate": 0.0,
  "median_rate": 0.12,
  "sites": [
@@ -1634,12 +1634,6 @@
    "name": "CDNAI",
    "slug": "cdnai-org",
    "rate": 0.235,
-   "model": "GPT-5.6 Terra"
-  },
-  {
-   "name": "Luxery API",
-   "slug": "luxery-api",
-   "rate": 0.24,
    "model": "GPT-5.6 Terra"
   },
   {
@@ -3993,13 +3987,6 @@
      "rate": 0.3
     },
     {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.3
-    },
-    {
      "name": "Nova AI",
      "slug": "novai-su",
      "in": 0.6,
@@ -5077,7 +5064,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.166,
+   "median_rate": 0.165,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -6550,13 +6537,6 @@
     {
      "name": "DawCode",
      "slug": "dawclaudecode-com",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Luxery API",
-     "slug": "luxery-api",
      "in": 2.4,
      "out": 12.0,
      "rate": 0.3
@@ -9451,13 +9431,6 @@
      "rate": 0.3
     },
     {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 1.5,
-     "out": 9.0,
-     "rate": 0.3
-    },
-    {
      "name": "Xcode",
      "slug": "xcode-best",
      "in": 1.5,
@@ -9722,7 +9695,7 @@
    "model_key": "gpt-5.6-terra",
    "price_slug": "gpt-5-6-terra",
    "label": "GPT-5.6 Terra",
-   "median_rate": 0.131,
+   "median_rate": 0.129,
    "own_page": true,
    "current": false,
    "official_in": 2.5,
@@ -11247,13 +11220,6 @@
      "in": 0.5884,
      "out": 3.5304,
      "rate": 0.235
-    },
-    {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 0.6,
-     "out": 3.6,
-     "rate": 0.24
     },
     {
      "name": "Nova AI",
@@ -13364,13 +13330,6 @@
      "rate": 0.3
     },
     {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.3
-    },
-    {
      "name": "Nova AI",
      "slug": "novai-su",
      "in": 2.4,
@@ -14174,7 +14133,7 @@
    "model_key": "gpt-5.5",
    "price_slug": "gpt-5-5",
    "label": "GPT-5.5",
-   "median_rate": 0.204,
+   "median_rate": 0.2,
    "own_page": true,
    "current": false,
    "official_in": 5.0,
@@ -15227,13 +15186,6 @@
     {
      "name": "LantAPI",
      "slug": "gerlantapi",
-     "in": 1.5,
-     "out": 9.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Luxery API",
-     "slug": "luxery-api",
      "in": 1.5,
      "out": 9.0,
      "rate": 0.3
@@ -16911,13 +16863,6 @@
      "rate": 0.3
     },
     {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.3
-    },
-    {
      "name": "Nova AI",
      "slug": "novai-su",
      "in": 0.6,
@@ -17835,7 +17780,7 @@
    "model_key": "gpt-6-astra",
    "price_slug": "gpt-6-astra",
    "label": "GPT-6 Astra",
-   "median_rate": 0.25,
+   "median_rate": 0.235,
    "own_page": true,
    "current": false,
    "official_in": 10.0,
@@ -18727,13 +18672,6 @@
     {
      "name": "DawCode",
      "slug": "dawclaudecode-com",
-     "in": 3.0,
-     "out": 15.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Luxery API",
-     "slug": "luxery-api",
      "in": 3.0,
      "out": 15.0,
      "rate": 0.3
@@ -19727,13 +19665,6 @@
     {
      "name": "DawCode",
      "slug": "dawclaudecode-com",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Luxery API",
-     "slug": "luxery-api",
      "in": 0.6,
      "out": 3.0,
      "rate": 0.3
@@ -20960,5 +20891,5 @@
    }
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

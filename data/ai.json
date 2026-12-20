@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 471,
+ "site_count": 470,
  "rows": [
   {
    "name": "12API",
@@ -3513,14 +3513,6 @@
    }
   },
   {
-   "name": "Luxery API",
-   "slug": "luxery-api",
-   "rates": {
-    "claude": 0.6,
-    "openai": 0.24
-   }
-  },
-  {
    "name": "MagicAI",
    "slug": "sky1818-com",
    "rates": {
@@ -4554,5 +4546,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

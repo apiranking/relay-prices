@@ -1,8 +1,8 @@
 {
  "vendor": "Claude Code",
- "site_count": 372,
+ "site_count": 371,
  "min_rate": 0.015,
- "median_rate": 0.456,
+ "median_rate": 0.45,
  "sites": [
   {
    "name": "MiloRouter",
@@ -1883,12 +1883,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "Luxery API",
-   "slug": "luxery-api",
-   "rate": 1.8,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "DeRouter",
    "slug": "derouter-ai",
    "rate": 1.814,
@@ -2242,7 +2236,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.484,
+   "median_rate": 0.467,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -4416,13 +4410,6 @@
     {
      "name": "LingxiCode",
      "slug": "new-050602-xyz",
-     "in": 7.2,
-     "out": 36.0,
-     "rate": 1.8
-    },
-    {
-     "name": "Luxery API",
-     "slug": "luxery-api",
      "in": 7.2,
      "out": 36.0,
      "rate": 1.8
@@ -7848,5 +7835,5 @@
    }
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

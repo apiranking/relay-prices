@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 369,
+ "site_count": 368,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -1321,12 +1321,6 @@
   {
    "name": "DawCode",
    "slug": "dawclaudecode-com",
-   "rate": 0.3,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Luxery API",
-   "slug": "luxery-api",
    "rate": 0.3,
    "model": "GPT-6.2 Sol"
   },
@@ -3681,13 +3675,6 @@
      "rate": 0.3
     },
     {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.3
-    },
-    {
      "name": "Nova AI",
      "slug": "novai-su",
      "in": 0.6,
@@ -4765,7 +4752,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.166,
+   "median_rate": 0.165,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -6243,13 +6230,6 @@
      "rate": 0.3
     },
     {
-     "name": "Luxery API",
-     "slug": "luxery-api",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.3
-    },
-    {
      "name": "Nova AI",
      "slug": "novai-su",
      "in": 2.4,
@@ -7640,5 +7620,5 @@
    }
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }
