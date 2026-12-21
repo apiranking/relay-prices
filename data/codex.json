@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 368,
+ "site_count": 367,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -2169,12 +2169,6 @@
    "slug": "nassaapi-xyz",
    "rate": 10.001,
    "model": "GPT-6.3 Astra"
-  },
-  {
-   "name": "EastX",
-   "slug": "eastx-ai",
-   "rate": 10.668,
-   "model": "GPT-6.2 Sol"
   },
   {
    "name": "Neco Api",
@@ -4691,13 +4685,6 @@
      "rate": 10.001
     },
     {
-     "name": "EastX",
-     "slug": "eastx-ai",
-     "in": 21.3365,
-     "out": 80.0118,
-     "rate": 10.668
-    },
-    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 26.6706,
@@ -4752,7 +4739,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.165,
+   "median_rate": 0.163,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -7063,13 +7050,6 @@
      "rate": 10.001
     },
     {
-     "name": "EastX",
-     "slug": "eastx-ai",
-     "in": 85.3459,
-     "out": 426.7296,
-     "rate": 10.668
-    },
-    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 100.0148,
@@ -7620,5 +7600,5 @@
    }
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

@@ -1,6 +1,6 @@
 {
  "vendor": "GPT",
- "site_count": 420,
+ "site_count": 419,
  "min_rate": 0.0,
  "median_rate": 0.12,
  "sites": [
@@ -2373,12 +2373,6 @@
    "slug": "zen-ai-top",
    "rate": 2.0,
    "model": "GPT-5.5"
-  },
-  {
-   "name": "EastX",
-   "slug": "eastx-ai",
-   "rate": 2.134,
-   "model": "GPT-6 Luna"
   },
   {
    "name": "Lanln",
@@ -5003,13 +4997,6 @@
      "rate": 10.001
     },
     {
-     "name": "EastX",
-     "slug": "eastx-ai",
-     "in": 21.3365,
-     "out": 80.0118,
-     "rate": 10.668
-    },
-    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 26.6706,
@@ -5064,7 +5051,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.165,
+   "median_rate": 0.163,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -7375,13 +7362,6 @@
      "rate": 10.001
     },
     {
-     "name": "EastX",
-     "slug": "eastx-ai",
-     "in": 85.3459,
-     "out": 426.7296,
-     "rate": 10.668
-    },
-    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 100.0148,
@@ -9059,13 +9039,6 @@
      "in": 1.0,
      "out": 1.5,
      "rate": 2.0
-    },
-    {
-     "name": "EastX",
-     "slug": "eastx-ai",
-     "in": 1.0668,
-     "out": 4.0006,
-     "rate": 2.134
     },
     {
      "name": "BigModel",
@@ -14077,13 +14050,6 @@
      "in": 80.0118,
      "out": 400.059,
      "rate": 10.001
-    },
-    {
-     "name": "EastX",
-     "slug": "eastx-ai",
-     "in": 85.3459,
-     "out": 320.0472,
-     "rate": 10.668
     },
     {
      "name": "Neco Api",
@@ -20891,5 +20857,5 @@
    }
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

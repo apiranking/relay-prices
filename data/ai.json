@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 470,
+ "site_count": 469,
  "rows": [
   {
    "name": "12API",
@@ -2605,15 +2605,6 @@
    }
   },
   {
-   "name": "EastX",
-   "slug": "eastx-ai",
-   "rates": {
-    "claude": 6.001,
-    "deepseek": 0.55,
-    "openai": 2.134
-   }
-  },
-  {
    "name": "FastAI",
    "slug": "fastaitoken-com",
    "rates": {
@@ -4546,5 +4537,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

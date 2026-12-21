@@ -1,6 +1,6 @@
 {
  "vendor": "Claude Code",
- "site_count": 371,
+ "site_count": 370,
  "min_rate": 0.015,
  "median_rate": 0.45,
  "sites": [
@@ -2087,12 +2087,6 @@
    "model": "Claude Opus 5.5"
   },
   {
-   "name": "EastX",
-   "slug": "eastx-ai",
-   "rate": 6.001,
-   "model": "Claude Opus 5.5"
-  },
-  {
    "name": "元衡 API",
    "slug": "meta-api-vip",
    "rate": 6.6,
@@ -2236,7 +2230,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.467,
+   "median_rate": 0.464,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -4681,13 +4675,6 @@
      "rate": 6.001
     },
     {
-     "name": "EastX",
-     "slug": "eastx-ai",
-     "in": 24.0035,
-     "out": 120.0177,
-     "rate": 6.001
-    },
-    {
      "name": "元衡 API",
      "slug": "meta-api-vip",
      "in": 26.4,
@@ -6954,13 +6941,6 @@
      "rate": 6.001
     },
     {
-     "name": "EastX",
-     "slug": "eastx-ai",
-     "in": 12.0018,
-     "out": 60.0089,
-     "rate": 6.001
-    },
-    {
      "name": "元衡 API",
      "slug": "meta-api-vip",
      "in": 13.2,
@@ -7835,5 +7815,5 @@
    }
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }
