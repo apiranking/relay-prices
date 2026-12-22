@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 392,
+ "site_count": 393,
  "min_rate": 0.014,
- "median_rate": 0.412,
+ "median_rate": 0.419,
  "sites": [
   {
    "name": "Prism API",
@@ -87,6 +87,12 @@
    "slug": "api-bbww-top",
    "rate": 0.042,
    "model": "Claude Sonnet 4.6"
+  },
+  {
+   "name": "Cavoti AI",
+   "slug": "cavoti-ai",
+   "rate": 0.045,
+   "model": "Claude Sonnet 5.5"
   },
   {
    "name": "TK API",
@@ -955,12 +961,6 @@
   {
    "name": "Token云桥",
    "slug": "0029-org",
-   "rate": 0.3,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "Vidr",
-   "slug": "vidr-si",
    "rate": 0.3,
    "model": "Claude Opus 5.5"
   },
@@ -2195,6 +2195,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "EastX",
+   "slug": "eastx-ai",
+   "rate": 6.001,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "元衡 API",
    "slug": "meta-api-vip",
    "rate": 6.6,
@@ -2362,7 +2368,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.464,
+   "median_rate": 0.467,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -2529,6 +2535,13 @@
      "in": 0.25,
      "out": 1.25,
      "rate": 0.062
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.2667,
+     "out": 1.3335,
+     "rate": 0.067
     },
     {
      "name": "Meinianda AI",
@@ -3373,13 +3386,6 @@
     {
      "name": "Token云桥",
      "slug": "0029-org",
-     "in": 1.2,
-     "out": 6.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 1.2,
      "out": 6.0,
      "rate": 0.3
@@ -4807,6 +4813,13 @@
      "rate": 6.001
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 24.0035,
+     "out": 120.0177,
+     "rate": 6.001
+    },
+    {
      "name": "元衡 API",
      "slug": "meta-api-vip",
      "in": 26.4,
@@ -5646,13 +5659,6 @@
      "rate": 0.3
     },
     {
-     "name": "Vidr",
-     "slug": "vidr-si",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.3
-    },
-    {
      "name": "wakaka",
      "slug": "wkkapi-com",
      "in": 2.4,
@@ -5966,6 +5972,13 @@
      "in": 5.2,
      "out": 26.0,
      "rate": 0.65
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 5.3341,
+     "out": 26.6706,
+     "rate": 0.667
     },
     {
      "name": "Flux",
@@ -7360,6 +7373,13 @@
      "rate": 0.04
     },
     {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.0893,
+     "out": 0.4467,
+     "rate": 0.045
+    },
+    {
      "name": "TK API",
      "slug": "tkapi-cc-cd",
      "in": 0.1,
@@ -8149,13 +8169,6 @@
     {
      "name": "RayinAPI",
      "slug": "rayinai-com",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 0.6,
      "out": 3.0,
      "rate": 0.3
@@ -9389,6 +9402,13 @@
      "rate": 6.001
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 12.0018,
+     "out": 60.0089,
+     "rate": 6.001
+    },
+    {
      "name": "元衡 API",
      "slug": "meta-api-vip",
      "in": 13.2,
@@ -9548,7 +9568,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 0.75,
+   "median_rate": 0.775,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -9568,6 +9588,13 @@
      "in": 0.0038,
      "out": 0.0192,
      "rate": 0.038
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.0047,
+     "out": 0.0227,
+     "rate": 0.045
     },
     {
      "name": "KiosAPI",
@@ -10048,13 +10075,6 @@
     {
      "name": "Micu",
      "slug": "micuapi-ai",
-     "in": 0.03,
-     "out": 0.15,
-     "rate": 0.3
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 0.03,
      "out": 0.15,
      "rate": 0.3
@@ -11180,6 +11200,13 @@
      "rate": 16.002
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 1.6669,
+     "out": 8.3346,
+     "rate": 16.669
+    },
+    {
      "name": "Qiny API",
      "slug": "chatnewai-com",
      "in": 1.6669,
@@ -11968,6 +11995,13 @@
      "in": 6.5,
      "out": 32.5,
      "rate": 0.65
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 6.6677,
+     "out": 33.3383,
+     "rate": 0.667
     },
     {
      "name": "SSSAICode",
@@ -12991,6 +13025,13 @@
      "rate": 0.042
     },
     {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.1334,
+     "out": 0.6668,
+     "rate": 0.045
+    },
+    {
      "name": "ergouzi",
      "slug": "ergouzi",
      "in": 0.15,
@@ -13837,6 +13878,13 @@
      "rate": 0.05
     },
     {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.3334,
+     "out": 1.6669,
+     "rate": 0.067
+    },
+    {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
      "in": 0.4,
@@ -14625,6 +14673,13 @@
      "in": 0.25,
      "out": 1.25,
      "rate": 0.05
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.3334,
+     "out": 1.6669,
+     "rate": 0.067
     },
     {
      "name": "AI 搬运工",
@@ -15592,6 +15647,13 @@
      "rate": 0.6
     },
     {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 6.6677,
+     "out": 33.3383,
+     "rate": 0.667
+    },
+    {
      "name": "Umiluxury API",
      "slug": "umiluxury-com",
      "in": 7.0,
@@ -15989,13 +16051,20 @@
    "model_key": "claude-sonnet-5",
    "price_slug": "claude-sonnet-5",
    "label": "Claude Sonnet 5",
-   "median_rate": 0.683,
+   "median_rate": 0.667,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
    "official_out": 10.0,
    "official_cache_read": null,
    "rows": [
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.1334,
+     "out": 0.6668,
+     "rate": 0.067
+    },
     {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
@@ -16515,8 +16584,8 @@
    "anomaly": null,
    "min_topup": "¥1",
    "bonus": "$0.5",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
+   "invoice": "no",
+   "invoice_note": "暂时下架开票",
    "refund": "1.6%手续费",
    "bench": {
     "model": "Claude Opus 5.5",
@@ -17193,5 +17262,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

@@ -1,6 +1,6 @@
 {
  "vendor": "Claude Code",
- "site_count": 370,
+ "site_count": 371,
  "min_rate": 0.015,
  "median_rate": 0.45,
  "sites": [
@@ -57,6 +57,12 @@
    "slug": "yetoken-vip",
    "rate": 0.04,
    "model": "Claude Opus 5.5"
+  },
+  {
+   "name": "Cavoti AI",
+   "slug": "cavoti-ai",
+   "rate": 0.045,
+   "model": "Claude Sonnet 5.5"
   },
   {
    "name": "TK API",
@@ -883,12 +889,6 @@
   {
    "name": "Token云桥",
    "slug": "0029-org",
-   "rate": 0.3,
-   "model": "Claude Opus 5.5"
-  },
-  {
-   "name": "Vidr",
-   "slug": "vidr-si",
    "rate": 0.3,
    "model": "Claude Opus 5.5"
   },
@@ -2087,6 +2087,12 @@
    "model": "Claude Opus 5.5"
   },
   {
+   "name": "EastX",
+   "slug": "eastx-ai",
+   "rate": 6.001,
+   "model": "Claude Opus 5.5"
+  },
+  {
    "name": "元衡 API",
    "slug": "meta-api-vip",
    "rate": 6.6,
@@ -2230,7 +2236,7 @@
    "model_key": "claude-opus-5-5",
    "price_slug": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
-   "median_rate": 0.464,
+   "median_rate": 0.467,
    "own_page": true,
    "current": true,
    "official_in": 4.0,
@@ -2397,6 +2403,13 @@
      "in": 0.25,
      "out": 1.25,
      "rate": 0.062
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.2667,
+     "out": 1.3335,
+     "rate": 0.067
     },
     {
      "name": "Meinianda AI",
@@ -3241,13 +3254,6 @@
     {
      "name": "Token云桥",
      "slug": "0029-org",
-     "in": 1.2,
-     "out": 6.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 1.2,
      "out": 6.0,
      "rate": 0.3
@@ -4675,6 +4681,13 @@
      "rate": 6.001
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 24.0035,
+     "out": 120.0177,
+     "rate": 6.001
+    },
+    {
      "name": "元衡 API",
      "slug": "meta-api-vip",
      "in": 26.4,
@@ -4910,6 +4923,13 @@
      "in": 0.08,
      "out": 0.4,
      "rate": 0.04
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.0893,
+     "out": 0.4467,
+     "rate": 0.045
     },
     {
      "name": "TK API",
@@ -5701,13 +5721,6 @@
     {
      "name": "RayinAPI",
      "slug": "rayinai-com",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 0.6,
      "out": 3.0,
      "rate": 0.3
@@ -6941,6 +6954,13 @@
      "rate": 6.001
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 12.0018,
+     "out": 60.0089,
+     "rate": 6.001
+    },
+    {
      "name": "元衡 API",
      "slug": "meta-api-vip",
      "in": 13.2,
@@ -7349,8 +7369,8 @@
    "anomaly": null,
    "min_topup": "¥1",
    "bonus": "$0.5",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
+   "invoice": "no",
+   "invoice_note": "暂时下架开票",
    "refund": "1.6%手续费",
    "bench": {
     "model": "Claude Opus 5.5",
@@ -7815,5 +7835,5 @@
    }
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

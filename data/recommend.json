@@ -61,9 +61,9 @@
    "rates": {
     "claude": 0.096,
     "openai": 0.035,
-    "gemini": 0.293,
     "grok": 0.07,
-    "deepseek": 0.002
+    "deepseek": 0.002,
+    "gemini": 0.293
    }
   },
   {

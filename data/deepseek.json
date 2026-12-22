@@ -317,12 +317,6 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "Vidr",
-   "slug": "vidr-si",
-   "rate": 0.051,
-   "model": "DeepSeek V4 Pro"
-  },
-  {
    "name": "汪汪の中转站",
    "slug": "hyhawang-com",
    "rate": 0.051,
@@ -1103,6 +1097,12 @@
    "model": "DeepSeek V4 Pro"
   },
   {
+   "name": "EastX",
+   "slug": "eastx-ai",
+   "rate": 0.55,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
    "name": "反正稳AI",
    "slug": "fzw-ai",
    "rate": 0.55,
@@ -1408,7 +1408,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.24,
+   "median_rate": 0.25,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -1750,13 +1750,6 @@
      "in": 0.1,
      "out": 0.4,
      "rate": 0.05
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
-     "in": 0.105,
-     "out": 0.42,
-     "rate": 0.052
     },
     {
      "name": "汪汪の中转站",
@@ -2683,6 +2676,13 @@
      "rate": 0.525
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 1.1002,
+     "out": 4.4006,
+     "rate": 0.55
+    },
+    {
      "name": "反正稳AI",
      "slug": "fzw-ai",
      "in": 1.1,
@@ -3332,13 +3332,6 @@
      "in": 0.45,
      "out": 1.35,
      "rate": 0.05
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
-     "in": 0.462,
-     "out": 1.386,
-     "rate": 0.051
     },
     {
      "name": "汪汪の中转站",
@@ -4169,6 +4162,13 @@
      "rate": 0.75
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 7.041,
+     "out": 21.1231,
+     "rate": 0.782
+    },
+    {
      "name": "147 AI",
      "slug": "147ai-com",
      "in": 7.2,
@@ -4458,8 +4458,8 @@
    "anomaly": null,
    "min_topup": "¥1",
    "bonus": "$0.5",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
+   "invoice": "no",
+   "invoice_note": "暂时下架开票",
    "refund": "1.6%手续费",
    "bench": null
   },
@@ -4824,5 +4824,5 @@
    }
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

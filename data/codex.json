@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 367,
+ "site_count": 368,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -248,6 +248,12 @@
    "name": "黑黑",
    "slug": "heilovehei",
    "rate": 0.05,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "Cavoti AI",
+   "slug": "cavoti-ai",
+   "rate": 0.052,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -775,12 +781,6 @@
   {
    "name": "TokenSOS",
    "slug": "tokensos-net",
-   "rate": 0.1,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Vidr",
-   "slug": "vidr-si",
    "rate": 0.1,
    "model": "GPT-6.2 Sol"
   },
@@ -2171,6 +2171,12 @@
    "model": "GPT-6.3 Astra"
   },
   {
+   "name": "EastX",
+   "slug": "eastx-ai",
+   "rate": 10.668,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "Neco Api",
    "slug": "api-sbbbbbbbbb-xyz",
    "rate": 12.502,
@@ -2484,6 +2490,13 @@
      "in": 0.1,
      "out": 0.5,
      "rate": 0.05
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.104,
+     "out": 0.5201,
+     "rate": 0.052
     },
     {
      "name": "Moyuu",
@@ -3006,13 +3019,6 @@
     {
      "name": "TokenSOS",
      "slug": "tokensos-net",
-     "in": 0.2,
-     "out": 1.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 0.2,
      "out": 1.0,
      "rate": 0.1
@@ -4685,6 +4691,13 @@
      "rate": 10.001
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 21.3365,
+     "out": 80.0118,
+     "rate": 10.668
+    },
+    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 26.6706,
@@ -4739,7 +4752,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.163,
+   "median_rate": 0.165,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -5018,6 +5031,13 @@
      "in": 0.4,
      "out": 2.0,
      "rate": 0.05
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.4161,
+     "out": 2.0803,
+     "rate": 0.052
     },
     {
      "name": "Moyuu",
@@ -5596,13 +5616,6 @@
     {
      "name": "TokenSOS",
      "slug": "tokensos-net",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 0.8,
      "out": 4.0,
      "rate": 0.1
@@ -7050,6 +7063,13 @@
      "rate": 10.001
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 85.3459,
+     "out": 426.7296,
+     "rate": 10.668
+    },
+    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 100.0148,
@@ -7134,8 +7154,8 @@
    "anomaly": null,
    "min_topup": "¥1",
    "bonus": "$0.5",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
+   "invoice": "no",
+   "invoice_note": "暂时下架开票",
    "refund": "1.6%手续费",
    "bench": {
     "model": "GPT-6.2 Sol",
@@ -7600,5 +7620,5 @@
    }
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

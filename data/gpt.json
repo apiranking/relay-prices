@@ -1,6 +1,6 @@
 {
  "vendor": "GPT",
- "site_count": 419,
+ "site_count": 420,
  "min_rate": 0.0,
  "median_rate": 0.12,
  "sites": [
@@ -381,6 +381,12 @@
    "slug": "cctq",
    "rate": 0.04,
    "model": "GPT-6 Luna"
+  },
+  {
+   "name": "Cavoti AI",
+   "slug": "cavoti-ai",
+   "rate": 0.04,
+   "model": "GPT-5.6 Terra"
   },
   {
    "name": "CodingRouter",
@@ -1119,12 +1125,6 @@
    "slug": "usa0-top",
    "rate": 0.1,
    "model": "GPT-6 Luna"
-  },
-  {
-   "name": "Vidr",
-   "slug": "vidr-si",
-   "rate": 0.1,
-   "model": "GPT-6.2 Sol"
   },
   {
    "name": "XINX",
@@ -2375,6 +2375,12 @@
    "model": "GPT-5.5"
   },
   {
+   "name": "EastX",
+   "slug": "eastx-ai",
+   "rate": 2.134,
+   "model": "GPT-6 Luna"
+  },
+  {
    "name": "Lanln",
    "slug": "venlacy-com",
    "rate": 2.8,
@@ -2796,6 +2802,13 @@
      "in": 0.1,
      "out": 0.5,
      "rate": 0.05
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.104,
+     "out": 0.5201,
+     "rate": 0.052
     },
     {
      "name": "Moyuu",
@@ -3318,13 +3331,6 @@
     {
      "name": "TokenSOS",
      "slug": "tokensos-net",
-     "in": 0.2,
-     "out": 1.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 0.2,
      "out": 1.0,
      "rate": 0.1
@@ -4997,6 +5003,13 @@
      "rate": 10.001
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 21.3365,
+     "out": 80.0118,
+     "rate": 10.668
+    },
+    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 26.6706,
@@ -5051,7 +5064,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.163,
+   "median_rate": 0.165,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -5330,6 +5343,13 @@
      "in": 0.4,
      "out": 2.0,
      "rate": 0.05
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.4161,
+     "out": 2.0803,
+     "rate": 0.052
     },
     {
      "name": "Moyuu",
@@ -5908,13 +5928,6 @@
     {
      "name": "TokenSOS",
      "slug": "tokensos-net",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 0.8,
      "out": 4.0,
      "rate": 0.1
@@ -7362,6 +7375,13 @@
      "rate": 10.001
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 85.3459,
+     "out": 426.7296,
+     "rate": 10.668
+    },
+    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 100.0148,
@@ -7841,6 +7861,13 @@
      "slug": "1024token-club",
      "in": 0.03,
      "out": 0.045,
+     "rate": 0.06
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.03,
+     "out": 0.0447,
      "rate": 0.06
     },
     {
@@ -9041,6 +9068,13 @@
      "rate": 2.0
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 1.0668,
+     "out": 4.0006,
+     "rate": 2.134
+    },
+    {
      "name": "BigModel",
      "slug": "bigmodel-ltd",
      "in": 1.2002,
@@ -9185,6 +9219,13 @@
      "in": 0.25,
      "out": 1.5,
      "rate": 0.05
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.2611,
+     "out": 1.5666,
+     "rate": 0.052
     },
     {
      "name": "Codex2API",
@@ -9668,7 +9709,7 @@
    "model_key": "gpt-5.6-terra",
    "price_slug": "gpt-5-6-terra",
    "label": "GPT-5.6 Terra",
-   "median_rate": 0.129,
+   "median_rate": 0.128,
    "own_page": true,
    "current": false,
    "official_in": 2.5,
@@ -9821,6 +9862,13 @@
      "in": 0.0975,
      "out": 0.585,
      "rate": 0.039
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.1,
+     "out": 0.6001,
+     "rate": 0.04
     },
     {
      "name": "DX API",
@@ -10871,13 +10919,6 @@
      "in": 0.3328,
      "out": 1.9963,
      "rate": 0.133
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
-     "in": 0.34,
-     "out": 2.04,
-     "rate": 0.136
     },
     {
      "name": "BMCCA",
@@ -12286,6 +12327,13 @@
      "rate": 0.05
     },
     {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.4161,
+     "out": 2.0803,
+     "rate": 0.052
+    },
+    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.416,
@@ -12765,13 +12813,6 @@
     {
      "name": "TokenSOS",
      "slug": "tokensos-net",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Vidr",
-     "slug": "vidr-si",
      "in": 0.8,
      "out": 4.0,
      "rate": 0.1
@@ -14052,6 +14093,13 @@
      "rate": 10.001
     },
     {
+     "name": "EastX",
+     "slug": "eastx-ai",
+     "in": 85.3459,
+     "out": 320.0472,
+     "rate": 10.668
+    },
+    {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
      "in": 100.0148,
@@ -14280,6 +14328,13 @@
      "in": 0.25,
      "out": 1.5,
      "rate": 0.05
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.2611,
+     "out": 1.5666,
+     "rate": 0.052
     },
     {
      "name": "CrazyToken",
@@ -16108,6 +16163,13 @@
      "rate": 0.05
     },
     {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.104,
+     "out": 0.5201,
+     "rate": 0.052
+    },
+    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.104,
@@ -17746,7 +17808,7 @@
    "model_key": "gpt-6-astra",
    "price_slug": "gpt-6-astra",
    "label": "GPT-6 Astra",
-   "median_rate": 0.235,
+   "median_rate": 0.22,
    "own_page": true,
    "current": false,
    "official_in": 10.0,
@@ -17878,6 +17940,13 @@
      "in": 0.5,
      "out": 2.5,
      "rate": 0.05
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.5201,
+     "out": 2.6004,
+     "rate": 0.052
     },
     {
      "name": "Moyuu",
@@ -19426,6 +19495,13 @@
      "rate": 0.05
     },
     {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.104,
+     "out": 0.5201,
+     "rate": 0.052
+    },
+    {
      "name": "Codex2API",
      "slug": "codex2api",
      "in": 0.13,
@@ -19999,6 +20075,13 @@
      "rate": 0.05
     },
     {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.06,
+     "out": 0.3601,
+     "rate": 0.06
+    },
+    {
      "name": "corealgos",
      "slug": "corealgos",
      "in": 0.0614,
@@ -20391,8 +20474,8 @@
    "anomaly": null,
    "min_topup": "¥1",
    "bonus": "$0.5",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
+   "invoice": "no",
+   "invoice_note": "暂时下架开票",
    "refund": "1.6%手续费",
    "bench": {
     "model": "GPT-6.2 Sol",
@@ -20857,5 +20940,5 @@
    }
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

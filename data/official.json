@@ -126,6 +126,12 @@
   "out": 30.0
  },
  {
+  "label": "Gemini Helium",
+  "family": "gemini",
+  "in": 1.5,
+  "out": 7.5
+ },
+ {
   "label": "Gemini 4 Neon",
   "family": "gemini",
   "in": 3.0,
@@ -140,14 +146,14 @@
  {
   "label": "Gemini 4 Carbon",
   "family": "gemini",
-  "in": 2.0,
-  "out": 10.0
+  "in": 4.0,
+  "out": 20.0
  },
  {
   "label": "Gemini 4 Argon",
   "family": "gemini",
-  "in": 2.0,
-  "out": 10.0
+  "in": 4.0,
+  "out": 20.0
  },
  {
   "label": "Gemini 3.8 Flash",

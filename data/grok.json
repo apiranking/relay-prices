@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 216,
+ "site_count": 217,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -176,6 +176,12 @@
    "name": "合租 Ink",
    "slug": "hezu-ink",
    "rate": 0.08,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "Cavoti AI",
+   "slug": "cavoti-ai",
+   "rate": 0.1,
    "model": "Grok 4.7"
   },
   {
@@ -1517,6 +1523,13 @@
      "rate": 0.08
     },
     {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.2,
+     "out": 0.6001,
+     "rate": 0.1
+    },
+    {
      "name": "Jasper",
      "slug": "yjs-im",
      "in": 0.2,
@@ -2831,7 +2844,7 @@
    "model_key": "grok-4.5",
    "price_slug": "grok-4-5",
    "label": "Grok 4.5",
-   "median_rate": 0.45,
+   "median_rate": 0.4,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -2872,6 +2885,13 @@
      "in": 0.16,
      "out": 0.48,
      "rate": 0.08
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.2,
+     "out": 0.6001,
+     "rate": 0.1
     },
     {
      "name": "LantAPI",
@@ -3138,7 +3158,7 @@
    "model_key": "grok-4.6",
    "price_slug": "grok-4-6",
    "label": "Grok 4.6",
-   "median_rate": 0.5,
+   "median_rate": 0.45,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -3179,6 +3199,13 @@
      "in": 0.16,
      "out": 0.48,
      "rate": 0.08
+    },
+    {
+     "name": "Cavoti AI",
+     "slug": "cavoti-ai",
+     "in": 0.2,
+     "out": 0.6001,
+     "rate": 0.1
     },
     {
      "name": "RightCode",
@@ -3468,8 +3495,8 @@
    "anomaly": null,
    "min_topup": "¥1",
    "bonus": "$0.5",
-   "invoice": "yes",
-   "invoice_note": "200元起开",
+   "invoice": "no",
+   "invoice_note": "暂时下架开票",
    "refund": "1.6%手续费",
    "bench": null
   },
@@ -3836,5 +3863,5 @@
    }
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-22"
 }
