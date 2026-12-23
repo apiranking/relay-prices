@@ -127,17 +127,6 @@
    }
   },
   {
-   "name": "66API",
-   "slug": "66api",
-   "rates": {
-    "claude": 0.419,
-    "openai": 0.062,
-    "gemini": 0.644,
-    "grok": 0.05,
-    "deepseek": 0.028
-   }
-  },
-  {
    "name": "云影 API",
    "slug": "yyapi-cloud",
    "rates": {
@@ -183,17 +172,6 @@
    "rates": {
     "claude": 0.3,
     "openai": 0.24
-   }
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "rates": {
-    "claude": 0.133,
-    "openai": 0.037,
-    "grok": 0.012,
-    "gemini": 0.151,
-    "deepseek": 0.011
    }
   },
   {
@@ -316,7 +294,28 @@
     "gemini": 1.1,
     "deepseek": 0.5
    }
+  },
+  {
+   "name": "LinksAPI",
+   "slug": "linksapi",
+   "rates": {
+    "claude": 0.128,
+    "openai": 0.08,
+    "deepseek": 1.2,
+    "gemini": 0.65
+   }
+  },
+  {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "rates": {
+    "claude": 1.867,
+    "openai": 0.6,
+    "gemini": 2.0,
+    "grok": 10.668,
+    "deepseek": 0.322
+   }
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-23"
 }

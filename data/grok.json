@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 217,
+ "site_count": 213,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -26,12 +26,6 @@
    "name": "鑫旺Neko API",
    "slug": "790053500-com",
    "rate": 0.01,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "rate": 0.012,
    "model": "Grok 4.7"
   },
   {
@@ -176,12 +170,6 @@
    "name": "合租 Ink",
    "slug": "hezu-ink",
    "rate": 0.08,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "Cavoti AI",
-   "slug": "cavoti-ai",
-   "rate": 0.1,
    "model": "Grok 4.7"
   },
   {
@@ -953,12 +941,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "rate": 0.75,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "LinkAPI",
    "slug": "linkapi-ai",
    "rate": 0.8,
@@ -1039,12 +1021,6 @@
   {
    "name": "Yili API",
    "slug": "api-yili-top",
-   "rate": 1.0,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "小水管",
-   "slug": "pie-xian-com",
    "rate": 1.0,
    "model": "Grok 4.7"
   },
@@ -1348,13 +1324,6 @@
      "rate": 0.01
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.024,
-     "out": 0.072,
-     "rate": 0.012
-    },
-    {
      "name": "PRY API",
      "slug": "bearlab-ai",
      "in": 0.04,
@@ -1521,13 +1490,6 @@
      "in": 0.16,
      "out": 0.48,
      "rate": 0.08
-    },
-    {
-     "name": "Cavoti AI",
-     "slug": "cavoti-ai",
-     "in": 0.2,
-     "out": 0.6001,
-     "rate": 0.1
     },
     {
      "name": "Jasper",
@@ -2426,13 +2388,6 @@
      "rate": 0.75
     },
     {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
-     "in": 1.5,
-     "out": 9.0,
-     "rate": 0.75
-    },
-    {
      "name": "LinkAPI",
      "slug": "linkapi-ai",
      "in": 1.6,
@@ -2528,13 +2483,6 @@
      "slug": "api-yili-top",
      "in": 2.0003,
      "out": 6.0009,
-     "rate": 1.0
-    },
-    {
-     "name": "小水管",
-     "slug": "pie-xian-com",
-     "in": 2.0,
-     "out": 6.0,
      "rate": 1.0
     },
     {
@@ -2887,13 +2835,6 @@
      "rate": 0.08
     },
     {
-     "name": "Cavoti AI",
-     "slug": "cavoti-ai",
-     "in": 0.2,
-     "out": 0.6001,
-     "rate": 0.1
-    },
-    {
      "name": "LantAPI",
      "slug": "gerlantapi",
      "in": 0.2,
@@ -3069,13 +3010,6 @@
      "rate": 0.75
     },
     {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
-     "in": 1.5,
-     "out": 4.5,
-     "rate": 0.75
-    },
-    {
      "name": "LinkAPI",
      "slug": "linkapi-ai",
      "in": 1.6,
@@ -3199,13 +3133,6 @@
      "in": 0.16,
      "out": 0.48,
      "rate": 0.08
-    },
-    {
-     "name": "Cavoti AI",
-     "slug": "cavoti-ai",
-     "in": 0.2,
-     "out": 0.6001,
-     "rate": 0.1
     },
     {
      "name": "RightCode",
@@ -3371,13 +3298,6 @@
     {
      "name": "Bailili API",
      "slug": "bailili-api",
-     "in": 1.5,
-     "out": 4.5,
-     "rate": 0.75
-    },
-    {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
      "in": 1.5,
      "out": 4.5,
      "rate": 0.75
@@ -3623,16 +3543,6 @@
    "bench": null
   },
   {
-   "name": "66API",
-   "slug": "66api",
-   "tier": "B",
-   "price": {
-    "in": 0.1,
-    "out": 0.3,
-    "rate": 0.05
-   }
-  },
-  {
    "name": "悟空API",
    "slug": "wukong-support",
    "tier": "B",
@@ -3650,16 +3560,6 @@
     "in": 0.5,
     "out": 1.5,
     "rate": 0.25
-   }
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "tier": "B",
-   "price": {
-    "in": 0.02,
-    "out": 0.07,
-    "rate": 0.012
    }
   },
   {
@@ -3773,16 +3673,6 @@
    }
   },
   {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "tier": "B",
-   "price": {
-    "in": 1.5,
-    "out": 9.0,
-    "rate": 0.75
-   }
-  },
-  {
    "name": "API VibeCoding",
    "slug": "apiclaude-cc",
    "tier": "B",
@@ -3861,7 +3751,17 @@
     "out": 3.0,
     "rate": 0.5
    }
+  },
+  {
+   "name": "RightCode",
+   "slug": "right-codes",
+   "tier": "B",
+   "price": {
+    "in": 0.2,
+    "out": 0.6,
+    "rate": 0.1
+   }
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

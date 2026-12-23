@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 233,
+ "site_count": 232,
  "min_rate": 0.001,
  "median_rate": 0.2,
  "sites": [
@@ -98,12 +98,6 @@
    "name": "小肥鱼",
    "slug": "caillo-icu",
    "rate": 0.01,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "rate": 0.011,
    "model": "DeepSeek V4.1 Flash"
   },
   {
@@ -315,6 +309,12 @@
    "slug": "pikaqiu-shop",
    "rate": 0.05,
    "model": "DeepSeek V4.1 Flash"
+  },
+  {
+   "name": "Vidr",
+   "slug": "vidr-si",
+   "rate": 0.051,
+   "model": "DeepSeek V4 Pro"
   },
   {
    "name": "汪汪の中转站",
@@ -1091,12 +1091,6 @@
    "model": "DeepSeek V4 Pro"
   },
   {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "rate": 0.525,
-   "model": "DeepSeek V4 Pro"
-  },
-  {
    "name": "EastX",
    "slug": "eastx-ai",
    "rate": 0.55,
@@ -1408,7 +1402,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.25,
+   "median_rate": 0.245,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -1505,13 +1499,6 @@
      "in": 0.02,
      "out": 0.08,
      "rate": 0.01
-    },
-    {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.0212,
-     "out": 0.0848,
-     "rate": 0.011
     },
     {
      "name": "CC API",
@@ -1750,6 +1737,13 @@
      "in": 0.1,
      "out": 0.4,
      "rate": 0.05
+    },
+    {
+     "name": "Vidr",
+     "slug": "vidr-si",
+     "in": 0.105,
+     "out": 0.42,
+     "rate": 0.052
     },
     {
      "name": "汪汪の中转站",
@@ -2774,13 +2768,6 @@
      "rate": 0.667
     },
     {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
-     "in": 1.35,
-     "out": 5.4,
-     "rate": 0.675
-    },
-    {
      "name": "Apilio",
      "slug": "apilio-ai",
      "in": 1.4,
@@ -3201,13 +3188,6 @@
      "rate": 0.028
     },
     {
-     "name": "A6API",
-     "slug": "a6api",
-     "in": 0.256,
-     "out": 0.7681,
-     "rate": 0.029
-    },
-    {
      "name": "For API",
      "slug": "foropencode-com",
      "in": 0.264,
@@ -3332,6 +3312,13 @@
      "in": 0.45,
      "out": 1.35,
      "rate": 0.05
+    },
+    {
+     "name": "Vidr",
+     "slug": "vidr-si",
+     "in": 0.462,
+     "out": 1.386,
+     "rate": 0.051
     },
     {
      "name": "汪汪の中转站",
@@ -4042,13 +4029,6 @@
      "rate": 0.5
     },
     {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
-     "in": 4.725,
-     "out": 14.175,
-     "rate": 0.525
-    },
-    {
      "name": "Fantasy",
      "slug": "fantasyapi-top",
      "in": 5.04,
@@ -4554,16 +4534,6 @@
    "bench": null
   },
   {
-   "name": "66API",
-   "slug": "66api",
-   "tier": "B",
-   "price": {
-    "in": 0.06,
-    "out": 0.22,
-    "rate": 0.028
-   }
-  },
-  {
    "name": "悟空API",
    "slug": "wukong-support",
    "tier": "B",
@@ -4581,16 +4551,6 @@
     "in": 0.6,
     "out": 2.4,
     "rate": 0.3
-   }
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "tier": "B",
-   "price": {
-    "in": 0.02,
-    "out": 0.08,
-    "rate": 0.011
    }
   },
   {
@@ -4704,16 +4664,6 @@
    }
   },
   {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "tier": "B",
-   "price": {
-    "in": 1.35,
-    "out": 5.4,
-    "rate": 0.675
-   }
-  },
-  {
    "name": "deepkey",
    "slug": "deepkey-top",
    "tier": "B",
@@ -4774,6 +4724,16 @@
    }
   },
   {
+   "name": "66API",
+   "slug": "66api",
+   "tier": "B",
+   "price": {
+    "in": 0.06,
+    "out": 0.22,
+    "rate": 0.028
+   }
+  },
+  {
    "name": "鑫旺Neko API",
    "slug": "790053500-com",
    "tier": "B",
@@ -4824,5 +4784,5 @@
    }
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }

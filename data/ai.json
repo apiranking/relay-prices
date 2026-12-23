@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 470,
+ "site_count": 466,
  "rows": [
   {
    "name": "12API",
@@ -65,17 +65,6 @@
     "gemini": 0.644,
     "grok": 0.05,
     "deepseek": 0.028
-   }
-  },
-  {
-   "name": "A6API",
-   "slug": "a6api",
-   "rates": {
-    "claude": 0.133,
-    "openai": 0.037,
-    "grok": 0.012,
-    "gemini": 0.151,
-    "deepseek": 0.011
    }
   },
   {
@@ -2104,6 +2093,16 @@
    }
   },
   {
+   "name": "Vidr",
+   "slug": "vidr-si",
+   "rates": {
+    "claude": 0.3,
+    "openai": 0.1,
+    "gemini": 1.0,
+    "deepseek": 0.051
+   }
+  },
+  {
    "name": "XingWan Club",
    "slug": "xingwan-store",
    "rates": {
@@ -2191,16 +2190,6 @@
     "openai": 0.1,
     "grok": 0.18,
     "claude": 0.2
-   }
-  },
-  {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "rates": {
-    "openai": 0.12,
-    "claude": 0.18,
-    "deepseek": 0.525,
-    "grok": 0.75
    }
   },
   {
@@ -2547,15 +2536,6 @@
     "openai": 0.016,
     "grok": 0.13,
     "claude": 0.2
-   }
-  },
-  {
-   "name": "Cavoti AI",
-   "slug": "cavoti-ai",
-   "rates": {
-    "claude": 0.045,
-    "openai": 0.04,
-    "grok": 0.1
    }
   },
   {
@@ -3997,13 +3977,6 @@
    }
   },
   {
-   "name": "BoomBit",
-   "slug": "boombit-online",
-   "rates": {
-    "claude": 0.2
-   }
-  },
-  {
    "name": "CCCX中转站",
    "slug": "testvideo-site",
    "rates": {
@@ -4319,13 +4292,6 @@
    }
   },
   {
-   "name": "小水管",
-   "slug": "pie-xian-com",
-   "rates": {
-    "grok": 1.0
-   }
-  },
-  {
    "name": "幻想乡公益站",
    "slug": "gensoukyou-xyz",
    "rates": {
@@ -4545,5 +4511,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
