@@ -1,10 +1,10 @@
 {
- "site_count": 466,
+ "site_count": 472,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 392,
+   "count": 395,
    "rows": [
     {
      "name": "Prism API",
@@ -37,11 +37,6 @@
      "rate": 0.022
     },
     {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "rate": 0.024
-    },
-    {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
      "rate": 0.025
@@ -55,13 +50,18 @@
      "name": "Kun-Api",
      "slug": "kunkun666-com",
      "rate": 0.03
+    },
+    {
+     "name": "BMCCA",
+     "slug": "cca-maya-today",
+     "rate": 0.031
     }
    ]
   },
   {
    "key": "openai",
    "label": "GPT",
-   "count": 421,
+   "count": 423,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -118,7 +118,7 @@
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 290,
+   "count": 293,
    "rows": [
     {
      "name": "BudgetAI",
@@ -175,7 +175,7 @@
   {
    "key": "grok",
    "label": "Grok",
-   "count": 213,
+   "count": 216,
    "rows": [
     {
      "name": "TVTAPI",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 233,
+   "count": 236,
    "rows": [
     {
      "name": "高效中转站",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

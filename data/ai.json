@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 466,
+ "site_count": 472,
  "rows": [
   {
    "name": "12API",
@@ -838,17 +838,6 @@
    }
   },
   {
-   "name": "XINGYI API",
-   "slug": "xingyi888-com",
-   "rates": {
-    "openai": 0.009,
-    "claude": 0.024,
-    "grok": 0.1,
-    "deepseek": 0.125,
-    "gemini": 0.175
-   }
-  },
-  {
    "name": "Xcode",
    "slug": "xcode-best",
    "rates": {
@@ -1044,6 +1033,17 @@
     "grok": 0.5,
     "gemini": 0.25,
     "deepseek": 0.05
+   }
+  },
+  {
+   "name": "xiaojing",
+   "slug": "open-xiaojingai-com",
+   "rates": {
+    "claude": 0.25,
+    "openai": 0.1,
+    "grok": 0.1,
+    "gemini": 0.25,
+    "deepseek": 0.55
    }
   },
   {
@@ -2193,6 +2193,16 @@
    }
   },
   {
+   "name": "卡皮巴拉API",
+   "slug": "kapibala-asia",
+   "rates": {
+    "openai": 0.12,
+    "claude": 0.18,
+    "deepseek": 0.525,
+    "grok": 0.75
+   }
+  },
+  {
    "name": "反正稳AI",
    "slug": "fzw-ai",
    "rates": {
@@ -2290,6 +2300,16 @@
     "deepseek": 0.05,
     "grok": 0.2,
     "claude": 0.25
+   }
+  },
+  {
+   "name": "知界API",
+   "slug": "zjapi-com",
+   "rates": {
+    "openai": 10.668,
+    "gemini": 3.334,
+    "grok": 13.335,
+    "deepseek": 0.1
    }
   },
   {
@@ -3380,6 +3400,14 @@
    }
   },
   {
+   "name": "ClaudeCN",
+   "slug": "claudecn-top",
+   "rates": {
+    "claude": 1.0,
+    "gemini": 7.0
+   }
+  },
+  {
    "name": "Codeagent API",
    "slug": "codeagent-cloud",
    "rates": {
@@ -3577,6 +3605,14 @@
    "rates": {
     "grok": 0.06,
     "deepseek": 0.016
+   }
+  },
+  {
+   "name": "STA1N API",
+   "slug": "sta1n-cn",
+   "rates": {
+    "gemini": 0.2,
+    "deepseek": 0.25
    }
   },
   {
@@ -3977,6 +4013,13 @@
    }
   },
   {
+   "name": "BoomBit",
+   "slug": "boombit-online",
+   "rates": {
+    "claude": 0.2
+   }
+  },
+  {
    "name": "CCCX中转站",
    "slug": "testvideo-site",
    "rates": {
@@ -4292,6 +4335,13 @@
    }
   },
   {
+   "name": "小水管",
+   "slug": "pie-xian-com",
+   "rates": {
+    "grok": 1.0
+   }
+  },
+  {
    "name": "幻想乡公益站",
    "slug": "gensoukyou-xyz",
    "rates": {
@@ -4511,5 +4561,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

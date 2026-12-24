@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 390,
+ "site_count": 393,
  "min_rate": 0.014,
- "median_rate": 0.435,
+ "median_rate": 0.42,
  "sites": [
   {
    "name": "Prism API",
@@ -39,12 +39,6 @@
    "slug": "api-yunserver-cn",
    "rate": 0.022,
    "model": "Claude Opus 5.6"
-  },
-  {
-   "name": "XINGYI API",
-   "slug": "xingyi888-com",
-   "rate": 0.024,
-   "model": "Claude Fable 5.2"
   },
   {
    "name": "KiosAPI",
@@ -653,6 +647,12 @@
    "model": "Claude Opus 5.6"
   },
   {
+   "name": "卡皮巴拉API",
+   "slug": "kapibala-asia",
+   "rate": 0.18,
+   "model": "Claude Opus 5.6"
+  },
+  {
    "name": "吉吉 API",
    "slug": "jiji-cc",
    "rate": 0.18,
@@ -679,6 +679,12 @@
   {
    "name": "AIFXO",
    "slug": "aifxo-com",
+   "rate": 0.2,
+   "model": "Claude Opus 5.6"
+  },
+  {
+   "name": "BoomBit",
+   "slug": "boombit-online",
    "rate": 0.2,
    "model": "Claude Opus 5.6"
   },
@@ -847,6 +853,12 @@
   {
    "name": "Zeus-API",
    "slug": "zeusnorun-com",
+   "rate": 0.25,
+   "model": "Claude Opus 5.6"
+  },
+  {
+   "name": "xiaojing",
+   "slug": "open-xiaojingai-com",
    "rate": 0.25,
    "model": "Claude Opus 5.6"
   },
@@ -1629,6 +1641,12 @@
    "slug": "cctq",
    "rate": 1.0,
    "model": "Claude Sonnet 5.6"
+  },
+  {
+   "name": "ClaudeCN",
+   "slug": "claudecn-top",
+   "rate": 1.0,
+   "model": "Claude Opus 5.6"
   },
   {
    "name": "Cooper-API",
@@ -2561,13 +2579,6 @@
      "rate": 0.08
     },
     {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "in": 0.32,
-     "out": 1.6,
-     "rate": 0.08
-    },
-    {
      "name": "gods",
      "slug": "meisgold-top",
      "in": 0.32,
@@ -3037,6 +3048,13 @@
      "rate": 0.18
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 0.72,
+     "out": 3.6,
+     "rate": 0.18
+    },
+    {
      "name": "吉吉 API",
      "slug": "jiji-cc",
      "in": 0.72,
@@ -3074,6 +3092,13 @@
     {
      "name": "AIFXO",
      "slug": "aifxo-com",
+     "in": 0.8,
+     "out": 4.0,
+     "rate": 0.2
+    },
+    {
+     "name": "BoomBit",
+     "slug": "boombit-online",
      "in": 0.8,
      "out": 4.0,
      "rate": 0.2
@@ -3242,6 +3267,13 @@
     {
      "name": "Zeus-API",
      "slug": "zeusnorun-com",
+     "in": 1.0,
+     "out": 5.0,
+     "rate": 0.25
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 1.0,
      "out": 5.0,
      "rate": 0.25
@@ -4101,6 +4133,13 @@
      "rate": 1.0
     },
     {
+     "name": "ClaudeCN",
+     "slug": "claudecn-top",
+     "in": 4.0,
+     "out": 20.0,
+     "rate": 1.0
+    },
+    {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
      "in": 4.0006,
@@ -4953,20 +4992,13 @@
    "model_key": "claude-fable-5-2",
    "price_slug": "claude-fable-5-2",
    "label": "Claude Fable 5.2",
-   "median_rate": 0.975,
+   "median_rate": 0.925,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
    "official_out": 40.0,
    "official_cache_read": 0.2,
    "rows": [
-    {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "in": 0.192,
-     "out": 0.96,
-     "rate": 0.024
-    },
     {
      "name": "Kun-Api",
      "slug": "kunkun666-com",
@@ -5381,6 +5413,13 @@
      "rate": 0.18
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.44,
+     "out": 7.2,
+     "rate": 0.18
+    },
+    {
      "name": "吉吉 API",
      "slug": "jiji-cc",
      "in": 1.44,
@@ -5411,6 +5450,13 @@
     {
      "name": "AIFXO",
      "slug": "aifxo-com",
+     "in": 1.6,
+     "out": 8.0,
+     "rate": 0.2
+    },
+    {
+     "name": "BoomBit",
+     "slug": "boombit-online",
      "in": 1.6,
      "out": 8.0,
      "rate": 0.2
@@ -5537,6 +5583,13 @@
     {
      "name": "UNIKEY",
      "slug": "getunikey-ai",
+     "in": 2.0,
+     "out": 10.0,
+     "rate": 0.25
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 2.0,
      "out": 10.0,
      "rate": 0.25
@@ -7452,13 +7505,6 @@
      "rate": 0.078
     },
     {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "in": 0.16,
-     "out": 0.8,
-     "rate": 0.08
-    },
-    {
      "name": "Z-API",
      "slug": "api-zicc-cc",
      "in": 0.16,
@@ -7902,6 +7948,13 @@
     {
      "name": "AIFXO",
      "slug": "aifxo-com",
+     "in": 0.4,
+     "out": 2.0,
+     "rate": 0.2
+    },
+    {
+     "name": "BoomBit",
+     "slug": "boombit-online",
      "in": 0.4,
      "out": 2.0,
      "rate": 0.2
@@ -8502,6 +8555,13 @@
      "rate": 0.6
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.2,
+     "out": 6.0,
+     "rate": 0.6
+    },
+    {
      "name": "APIDDD",
      "slug": "apiddd-com",
      "in": 1.2404,
@@ -8800,6 +8860,13 @@
      "slug": "wokey-ai",
      "in": 2.0003,
      "out": 10.0015,
+     "rate": 1.0
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
+     "in": 2.0,
+     "out": 10.0,
      "rate": 1.0
     },
     {
@@ -9866,13 +9933,6 @@
      "rate": 0.2
     },
     {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "in": 0.02,
-     "out": 0.1,
-     "rate": 0.2
-    },
-    {
      "name": "jojocode",
      "slug": "jojocode",
      "in": 0.02,
@@ -10071,6 +10131,13 @@
     {
      "name": "乾行AI",
      "slug": "qianxing-pro",
+     "in": 0.04,
+     "out": 0.2,
+     "rate": 0.4
+    },
+    {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
      "in": 0.04,
      "out": 0.2,
      "rate": 0.4
@@ -10442,6 +10509,13 @@
     {
      "name": "SHUAI API",
      "slug": "shuaiapi-com",
+     "in": 0.1,
+     "out": 0.5,
+     "rate": 1.0
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 0.1,
      "out": 0.5,
      "rate": 1.0
@@ -11377,13 +11451,6 @@
      "rate": 0.08
     },
     {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "in": 0.32,
-     "out": 1.6,
-     "rate": 0.08
-    },
-    {
      "name": "gods",
      "slug": "meisgold-top",
      "in": 0.32,
@@ -11853,6 +11920,13 @@
      "rate": 0.18
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 0.72,
+     "out": 3.6,
+     "rate": 0.18
+    },
+    {
      "name": "吉吉 API",
      "slug": "jiji-cc",
      "in": 0.72,
@@ -11890,6 +11964,13 @@
     {
      "name": "AIFXO",
      "slug": "aifxo-com",
+     "in": 0.8,
+     "out": 4.0,
+     "rate": 0.2
+    },
+    {
+     "name": "BoomBit",
+     "slug": "boombit-online",
      "in": 0.8,
      "out": 4.0,
      "rate": 0.2
@@ -12058,6 +12139,13 @@
     {
      "name": "Zeus-API",
      "slug": "zeusnorun-com",
+     "in": 1.0,
+     "out": 5.0,
+     "rate": 0.25
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 1.0,
      "out": 5.0,
      "rate": 0.25
@@ -12913,6 +13001,13 @@
     {
      "name": "Apilio",
      "slug": "apilio-ai",
+     "in": 4.0,
+     "out": 20.0,
+     "rate": 1.0
+    },
+    {
+     "name": "ClaudeCN",
+     "slug": "claudecn-top",
      "in": 4.0,
      "out": 20.0,
      "rate": 1.0
@@ -13974,13 +14069,6 @@
      "rate": 0.078
     },
     {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "in": 0.16,
-     "out": 0.8,
-     "rate": 0.08
-    },
-    {
      "name": "Z-API",
      "slug": "api-zicc-cc",
      "in": 0.16,
@@ -14426,6 +14514,13 @@
     {
      "name": "AIFXO",
      "slug": "aifxo-com",
+     "in": 0.4,
+     "out": 2.0,
+     "rate": 0.2
+    },
+    {
+     "name": "BoomBit",
+     "slug": "boombit-online",
      "in": 0.4,
      "out": 2.0,
      "rate": 0.2
@@ -15030,6 +15125,13 @@
      "rate": 0.6
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.2,
+     "out": 6.0,
+     "rate": 0.6
+    },
+    {
      "name": "APIDDD",
      "slug": "apiddd-com",
      "in": 1.2404,
@@ -15332,6 +15434,13 @@
      "slug": "wokey-ai",
      "in": 2.0003,
      "out": 10.0015,
+     "rate": 1.0
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
+     "in": 2.0,
+     "out": 10.0,
      "rate": 1.0
     },
     {
@@ -16016,13 +16125,6 @@
    "official_cache_read": 0.25,
    "rows": [
     {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "in": 0.24,
-     "out": 1.2,
-     "rate": 0.024
-    },
-    {
      "name": "Kun-Api",
      "slug": "kunkun666-com",
      "in": 0.3,
@@ -16303,6 +16405,13 @@
      "rate": 0.18
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.8,
+     "out": 9.0,
+     "rate": 0.18
+    },
+    {
      "name": "吉吉 API",
      "slug": "jiji-cc",
      "in": 1.8,
@@ -16424,6 +16533,13 @@
     {
      "name": "Zeus-API",
      "slug": "zeusnorun-com",
+     "in": 2.5,
+     "out": 12.5,
+     "rate": 0.25
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 2.5,
      "out": 12.5,
      "rate": 0.25
@@ -18129,6 +18245,13 @@
      "rate": 0.6
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.8,
+     "out": 9.0,
+     "rate": 0.6
+    },
+    {
      "name": "EasyAI",
      "slug": "easyai-host",
      "in": 2.0,
@@ -18227,6 +18350,13 @@
      "rate": 1.0
     },
     {
+     "name": "ClaudeCN",
+     "slug": "claudecn-top",
+     "in": 3.0,
+     "out": 15.0,
+     "rate": 1.0
+    },
+    {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
      "in": 3.0004,
@@ -18285,6 +18415,13 @@
     {
      "name": "lyapunov-api",
      "slug": "api-lyapunov-vector-com",
+     "in": 3.0,
+     "out": 15.0,
+     "rate": 1.0
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 3.0,
      "out": 15.0,
      "rate": 1.0
@@ -18561,7 +18698,7 @@
    "model_key": "claude-opus-4-8",
    "price_slug": "claude-opus-4-8",
    "label": "Claude Opus 4.8",
-   "median_rate": 0.633,
+   "median_rate": 0.6,
    "own_page": true,
    "current": false,
    "official_in": 5.0,
@@ -18695,6 +18832,13 @@
      "rate": 0.18
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 0.9,
+     "out": 4.5,
+     "rate": 0.18
+    },
+    {
      "name": "YunServer API",
      "slug": "api-yunserver-cn",
      "in": 0.979,
@@ -18753,6 +18897,13 @@
     {
      "name": "Square API",
      "slug": "api-squarefaceicon-org",
+     "in": 1.25,
+     "out": 6.25,
+     "rate": 0.25
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 1.25,
      "out": 6.25,
      "rate": 0.25
@@ -19043,6 +19194,13 @@
      "in": 4.9824,
      "out": 24.9118,
      "rate": 0.997
+    },
+    {
+     "name": "ClaudeCN",
+     "slug": "claudecn-top",
+     "in": 5.0,
+     "out": 25.0,
+     "rate": 1.0
     },
     {
      "name": "Cooper-API",
@@ -19478,6 +19636,13 @@
      "rate": 0.18
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 0.9,
+     "out": 4.5,
+     "rate": 0.18
+    },
+    {
      "name": "YunServer API",
      "slug": "api-yunserver-cn",
      "in": 0.979,
@@ -19536,6 +19701,13 @@
     {
      "name": "Square API",
      "slug": "api-squarefaceicon-org",
+     "in": 1.25,
+     "out": 6.25,
+     "rate": 0.25
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 1.25,
      "out": 6.25,
      "rate": 0.25
@@ -19835,6 +20007,13 @@
      "rate": 0.997
     },
     {
+     "name": "ClaudeCN",
+     "slug": "claudecn-top",
+     "in": 5.0,
+     "out": 25.0,
+     "rate": 1.0
+    },
+    {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
      "in": 5.0007,
@@ -20127,7 +20306,7 @@
    "model_key": "claude-fable-5",
    "price_slug": "claude-fable-5",
    "label": "Claude Fable 5",
-   "median_rate": 1.04,
+   "median_rate": 1.0,
    "own_page": true,
    "current": false,
    "official_in": 10.0,
@@ -20177,6 +20356,13 @@
      "rate": 0.18
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.8,
+     "out": 9.0,
+     "rate": 0.18
+    },
+    {
      "name": "Codex2API",
      "slug": "codex2api",
      "in": 2.0,
@@ -20200,6 +20386,13 @@
     {
      "name": "Die Ge",
      "slug": "die-ge",
+     "in": 2.5,
+     "out": 12.5,
+     "rate": 0.25
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 2.5,
      "out": 12.5,
      "rate": 0.25
@@ -20939,6 +21132,13 @@
      "rate": 0.55
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.2,
+     "out": 6.0,
+     "rate": 0.6
+    },
+    {
      "name": "GPTeam",
      "slug": "portal-gpteamservices-com",
      "in": 1.3335,
@@ -21046,6 +21246,13 @@
     {
      "name": "Kkaiapi",
      "slug": "kkaiapi-com",
+     "in": 2.0,
+     "out": 10.0,
+     "rate": 1.0
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 2.0,
      "out": 10.0,
      "rate": 1.0
@@ -21212,12 +21419,12 @@
    "invoice_note": null,
    "refund": "退款3%手续费",
    "bench": {
-    "model": "Claude Opus 5.5",
-    "billing": "对得上",
+    "model": "Claude Opus 5.6",
+    "billing": "完全对得上",
     "billing_color": "good",
     "cache": "缓存优秀",
     "cache_color": "good",
-    "wait_s": 4.9
+    "wait_s": 2.0
    }
   },
   {
@@ -21237,12 +21444,12 @@
    "invoice_note": "暂时下架开票",
    "refund": "1.6%手续费",
    "bench": {
-    "model": "Claude Opus 5.5",
+    "model": "Claude Opus 5.6",
     "billing": "完全对得上",
     "billing_color": "good",
     "cache": "缓存优秀",
     "cache_color": "good",
-    "wait_s": 4.9
+    "wait_s": 3.6
    }
   },
   {
@@ -21262,12 +21469,12 @@
    "invoice_note": null,
    "refund": "无手续费",
    "bench": {
-    "model": "Claude Opus 5.5",
+    "model": "Claude Opus 5.6",
     "billing": "完全对得上",
     "billing_color": "good",
     "cache": "缓存优秀",
     "cache_color": "good",
-    "wait_s": 4.2
+    "wait_s": 8.2
    }
   },
   {
@@ -21305,12 +21512,12 @@
    "invoice_note": null,
    "refund": "无手续费",
    "bench": {
-    "model": "Claude Opus 5.5",
+    "model": "Claude Opus 5.6",
     "billing": "完全对得上",
     "billing_color": "good",
     "cache": "缓存优秀",
     "cache_color": "good",
-    "wait_s": 3.4
+    "wait_s": 3.6
    }
   },
   {
@@ -21330,12 +21537,12 @@
    "invoice_note": "200元起开",
    "refund": "无手续费",
    "bench": {
-    "model": "Claude Opus 5.5",
+    "model": "Claude Opus 5.6",
     "billing": "完全对得上",
     "billing_color": "good",
     "cache": "缓存优秀",
     "cache_color": "good",
-    "wait_s": 7.1
+    "wait_s": 4.5
    }
   },
   {
@@ -21355,12 +21562,12 @@
    "invoice_note": "200起开、普票免费、专票3%",
    "refund": "可退款",
    "bench": {
-    "model": "Claude Opus 5.5",
+    "model": "Claude Opus 5.6",
     "billing": "完全对得上",
     "billing_color": "good",
     "cache": "缓存优秀",
     "cache_color": "good",
-    "wait_s": 2.8
+    "wait_s": 3.2
    }
   },
   {
@@ -21405,12 +21612,12 @@
    "invoice_note": null,
    "refund": "48小时内可退",
    "bench": {
-    "model": "Claude Opus 5.5",
+    "model": "Claude Opus 5.6",
     "billing": "完全对得上",
     "billing_color": "good",
-    "cache": "缓存良好",
+    "cache": "缓存优秀",
     "cache_color": "good",
-    "wait_s": 6.1
+    "wait_s": 6.5
    }
   },
   {
@@ -21430,12 +21637,12 @@
    "invoice_note": "开票仅支持国外 Invoice",
    "refund": null,
    "bench": {
-    "model": "Claude Opus 5.5",
-    "billing": "对得上",
+    "model": "Claude Opus 5.6",
+    "billing": "完全对得上",
     "billing_color": "good",
     "cache": "缓存优秀",
     "cache_color": "good",
-    "wait_s": 3.8
+    "wait_s": 1.9
    }
   },
   {
@@ -21466,16 +21673,6 @@
     "in": 3.2,
     "out": 16.0,
     "rate": 0.8
-   }
-  },
-  {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "tier": "B",
-   "price": {
-    "in": 0.5,
-    "out": 2.5,
-    "rate": 0.125
    }
   },
   {
@@ -21629,6 +21826,16 @@
    }
   },
   {
+   "name": "卡皮巴拉API",
+   "slug": "kapibala-asia",
+   "tier": "B",
+   "price": {
+    "in": 0.72,
+    "out": 3.6,
+    "rate": 0.18
+   }
+  },
+  {
    "name": "Z-API",
    "slug": "api-zicc-cc",
    "tier": "B",
@@ -21683,62 +21890,62 @@
   {
    "name": "UU API",
    "slug": "uuapi-net",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
-   "billing": "对得上",
+   "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 4.9
+   "wait_s": 2.0
   },
   {
    "name": "H API",
    "slug": "h-api",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 4.9
+   "wait_s": 3.6
   },
   {
    "name": "OpenOx",
    "slug": "openox",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 4.2
+   "wait_s": 8.2
   },
   {
    "name": "APINebula",
    "slug": "apinebula-com",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 3.4
+   "wait_s": 3.6
   },
   {
    "name": "LinkAI",
    "slug": "linkai",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 7.1
+   "wait_s": 4.5
   },
   {
    "name": "小丁AI",
    "slug": "xdcn-top",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 2.8
+   "wait_s": 3.2
   },
   {
    "name": "维塔斯 AI",
@@ -21753,32 +21960,22 @@
   {
    "name": "BMCCA",
    "slug": "cca-maya-today",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存良好",
+   "model": "Claude Opus 5.6",
+   "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 6.1
+   "wait_s": 6.5
   },
   {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
-   "model": "Claude Opus 5.5",
-   "cache": "缓存优秀",
-   "billing": "对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 3.8
-  },
-  {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 7.1
+   "wait_s": 1.9
   },
   {
    "name": "boxying",
@@ -21793,12 +21990,12 @@
   {
    "name": "CoreCode",
    "slug": "corecode-live",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 2.5
+   "wait_s": 3.6
   },
   {
    "name": "LinksAPI",
@@ -21813,22 +22010,22 @@
   {
    "name": "OmniaKey",
    "slug": "omniakey",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 4.5
+   "wait_s": 3.8
   },
   {
    "name": "RunAPI",
    "slug": null,
-   "model": "Claude Opus 5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
-   "billing": "比标价还便宜",
+   "billing": "完全对得上",
    "cache_color": "good",
-   "billing_color": "info",
-   "wait_s": 3.3
+   "billing_color": "good",
+   "wait_s": 3.7
   },
   {
    "name": "皮卡丘token商店",
@@ -21843,12 +22040,12 @@
   {
    "name": "ByteCat",
    "slug": "bytecatcode-org",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 3.9
+   "wait_s": 9.5
   },
   {
    "name": "Xcode",
@@ -21863,12 +22060,32 @@
   {
    "name": "RightCode",
    "slug": "right-codes",
-   "model": "Claude Opus 5.5",
+   "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
    "cache_color": "good",
    "billing_color": "good",
-   "wait_s": 4.7
+   "wait_s": 6.0
+  },
+  {
+   "name": "枢码AI",
+   "slug": "hubcodex-fun",
+   "model": "Claude Opus 5.6",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 4.1
+  },
+  {
+   "name": "WAWA ZZ API",
+   "slug": "wawazz-xyz",
+   "model": "Claude Opus 5.6",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 2.9
   },
   {
    "name": "Code0.ai",
@@ -21891,5 +22108,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

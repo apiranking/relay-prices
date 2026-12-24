@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 213,
+ "site_count": 216,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -203,8 +203,8 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "XINGYI API",
-   "slug": "xingyi888-com",
+   "name": "xiaojing",
+   "slug": "open-xiaojingai-com",
    "rate": 0.1,
    "model": "Grok 4.7"
   },
@@ -941,6 +941,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "卡皮巴拉API",
+   "slug": "kapibala-asia",
+   "rate": 0.75,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "LinkAPI",
    "slug": "linkapi-ai",
    "rate": 0.8,
@@ -1021,6 +1027,12 @@
   {
    "name": "Yili API",
    "slug": "api-yili-top",
+   "rate": 1.0,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "小水管",
+   "slug": "pie-xian-com",
    "rate": 1.0,
    "model": "Grok 4.7"
   },
@@ -1261,6 +1273,12 @@
   {
    "name": "睿库API",
    "slug": "rkapi-com",
+   "rate": 13.335,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "知界API",
+   "slug": "zjapi-com",
    "rate": 13.335,
    "model": "Grok 4.7"
   },
@@ -1520,8 +1538,8 @@
      "rate": 0.1
     },
     {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 0.2,
      "out": 0.6,
      "rate": 0.1
@@ -2388,6 +2406,13 @@
      "rate": 0.75
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.5,
+     "out": 9.0,
+     "rate": 0.75
+    },
+    {
      "name": "LinkAPI",
      "slug": "linkapi-ai",
      "in": 1.6,
@@ -2483,6 +2508,13 @@
      "slug": "api-yili-top",
      "in": 2.0003,
      "out": 6.0009,
+     "rate": 1.0
+    },
+    {
+     "name": "小水管",
+     "slug": "pie-xian-com",
+     "in": 2.0,
+     "out": 6.0,
      "rate": 1.0
     },
     {
@@ -2759,6 +2791,13 @@
      "rate": 13.335
     },
     {
+     "name": "知界API",
+     "slug": "zjapi-com",
+     "in": 26.6706,
+     "out": 80.0118,
+     "rate": 13.335
+    },
+    {
      "name": "Dualseason API",
      "slug": "dualseason-com",
      "in": 36.75,
@@ -2844,6 +2883,13 @@
     {
      "name": "RightCode",
      "slug": "right-codes",
+     "in": 0.2,
+     "out": 0.6,
+     "rate": 0.1
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 0.2,
      "out": 0.6,
      "rate": 0.1
@@ -3010,6 +3056,13 @@
      "rate": 0.75
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.5,
+     "out": 4.5,
+     "rate": 0.75
+    },
+    {
      "name": "LinkAPI",
      "slug": "linkapi-ai",
      "in": 1.6,
@@ -3137,6 +3190,13 @@
     {
      "name": "RightCode",
      "slug": "right-codes",
+     "in": 0.2,
+     "out": 0.6,
+     "rate": 0.1
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
      "in": 0.2,
      "out": 0.6,
      "rate": 0.1
@@ -3298,6 +3358,13 @@
     {
      "name": "Bailili API",
      "slug": "bailili-api",
+     "in": 1.5,
+     "out": 4.5,
+     "rate": 0.75
+    },
+    {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
      "in": 1.5,
      "out": 4.5,
      "rate": 0.75
@@ -3553,16 +3620,6 @@
    }
   },
   {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "tier": "B",
-   "price": {
-    "in": 0.5,
-    "out": 1.5,
-    "rate": 0.25
-   }
-  },
-  {
    "name": "黑黑",
    "slug": "heilovehei",
    "tier": "B",
@@ -3673,6 +3730,16 @@
    }
   },
   {
+   "name": "卡皮巴拉API",
+   "slug": "kapibala-asia",
+   "tier": "B",
+   "price": {
+    "in": 1.5,
+    "out": 9.0,
+    "rate": 0.75
+   }
+  },
+  {
    "name": "API VibeCoding",
    "slug": "apiclaude-cc",
    "tier": "B",
@@ -3700,16 +3767,6 @@
     "in": 0.4,
     "out": 1.2,
     "rate": 0.2
-   }
-  },
-  {
-   "name": "XINGYI API",
-   "slug": "xingyi888-com",
-   "tier": "B",
-   "price": {
-    "in": 0.2,
-    "out": 0.6,
-    "rate": 0.1
    }
   },
   {
@@ -3761,7 +3818,17 @@
     "out": 0.6,
     "rate": 0.1
    }
+  },
+  {
+   "name": "xiaojing",
+   "slug": "open-xiaojingai-com",
+   "tier": "B",
+   "price": {
+    "in": 0.2,
+    "out": 0.6,
+    "rate": 0.1
+   }
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

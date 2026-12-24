@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 366,
+ "site_count": 368,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -169,12 +169,6 @@
   {
    "name": "Mcapple HUB",
    "slug": "api-mcapple-top",
-   "rate": 0.045,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "XINGYI API",
-   "slug": "xingyi888-com",
    "rate": 0.045,
    "model": "GPT-6.2 Sol"
   },
@@ -1235,6 +1229,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "xiaojing",
+   "slug": "open-xiaojingai-com",
+   "rate": 0.25,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "不吃坤肉",
    "slug": "yunfei-best",
    "rate": 0.25,
@@ -1381,6 +1381,12 @@
   {
    "name": "万象智联",
    "slug": "api-5544-me",
+   "rate": 0.3,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "卡皮巴拉API",
+   "slug": "kapibala-asia",
    "rate": 0.3,
    "model": "GPT-6.2 Sol"
   },
@@ -2177,6 +2183,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "知界API",
+   "slug": "zjapi-com",
+   "rate": 13.335,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "Wytkt API",
    "slug": "wytkt-cn",
    "rate": 15.0,
@@ -2391,13 +2403,6 @@
     {
      "name": "Mcapple HUB",
      "slug": "api-mcapple-top",
-     "in": 0.09,
-     "out": 0.45,
-     "rate": 0.045
-    },
-    {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
      "in": 0.09,
      "out": 0.45,
      "rate": 0.045
@@ -3558,6 +3563,13 @@
      "rate": 0.25
     },
     {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
+     "in": 0.5,
+     "out": 2.5,
+     "rate": 0.25
+    },
+    {
      "name": "不吃坤肉",
      "slug": "yunfei-best",
      "in": 0.5,
@@ -3728,6 +3740,13 @@
     {
      "name": "万象智联",
      "slug": "api-5544-me",
+     "in": 0.6,
+     "out": 3.0,
+     "rate": 0.3
+    },
+    {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
      "in": 0.6,
      "out": 3.0,
      "rate": 0.3
@@ -4686,6 +4705,13 @@
      "rate": 13.335
     },
     {
+     "name": "知界API",
+     "slug": "zjapi-com",
+     "in": 26.6706,
+     "out": 133.353,
+     "rate": 13.335
+    },
+    {
      "name": "Wytkt API",
      "slug": "wytkt-cn",
      "in": 30.0,
@@ -4726,7 +4752,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.165,
+   "median_rate": 0.172,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -4918,13 +4944,6 @@
     {
      "name": "Mcapple HUB",
      "slug": "api-mcapple-top",
-     "in": 0.36,
-     "out": 1.8,
-     "rate": 0.045
-    },
-    {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
      "in": 0.36,
      "out": 1.8,
      "rate": 0.045
@@ -6113,6 +6132,13 @@
      "rate": 0.25
     },
     {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
+     "in": 2.0,
+     "out": 10.0,
+     "rate": 0.25
+    },
+    {
      "name": "不吃坤肉",
      "slug": "yunfei-best",
      "in": 2.0,
@@ -6255,6 +6281,13 @@
     {
      "name": "万象智联",
      "slug": "api-5544-me",
+     "in": 2.4,
+     "out": 12.0,
+     "rate": 0.3
+    },
+    {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
      "in": 2.4,
      "out": 12.0,
      "rate": 0.3
@@ -7044,6 +7077,13 @@
      "rate": 13.335
     },
     {
+     "name": "知界API",
+     "slug": "zjapi-com",
+     "in": 106.6824,
+     "out": 533.412,
+     "rate": 13.335
+    },
+    {
      "name": "Wytkt API",
      "slug": "wytkt-cn",
      "in": 120.0,
@@ -7350,16 +7390,6 @@
    }
   },
   {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "tier": "B",
-   "price": {
-    "in": 0.12,
-    "out": 0.6,
-    "rate": 0.06
-   }
-  },
-  {
    "name": "boxying",
    "slug": "boxying",
    "tier": "B",
@@ -7510,6 +7540,16 @@
    }
   },
   {
+   "name": "卡皮巴拉API",
+   "slug": "kapibala-asia",
+   "tier": "B",
+   "price": {
+    "in": 0.6,
+    "out": 3.0,
+    "rate": 0.3
+   }
+  },
+  {
    "name": "1024Token",
    "slug": "1024token-club",
    "tier": "B",
@@ -7558,7 +7598,17 @@
     "out": 1.2,
     "rate": 0.12
    }
+  },
+  {
+   "name": "KuaiAPI",
+   "slug": "kuaiapi-net",
+   "tier": "B",
+   "price": {
+    "in": 0.6,
+    "out": 3.0,
+    "rate": 0.3
+   }
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

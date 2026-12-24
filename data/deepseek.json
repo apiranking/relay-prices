@@ -1,6 +1,6 @@
 {
  "vendor": "DeepSeek",
- "site_count": 232,
+ "site_count": 235,
  "min_rate": 0.001,
  "median_rate": 0.2,
  "sites": [
@@ -503,6 +503,12 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
+   "name": "知界API",
+   "slug": "zjapi-com",
+   "rate": 0.1,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
    "name": "OtterAPI",
    "slug": "otterapi-top",
    "rate": 0.12,
@@ -531,12 +537,6 @@
    "slug": "martllm-com",
    "rate": 0.123,
    "model": "DeepSeek V4 Pro"
-  },
-  {
-   "name": "XINGYI API",
-   "slug": "xingyi888-com",
-   "rate": 0.125,
-   "model": "DeepSeek V4.1 Flash"
   },
   {
    "name": "555",
@@ -739,6 +739,12 @@
   {
    "name": "Lumda AI",
    "slug": "lumdatech-com",
+   "rate": 0.25,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
+   "name": "STA1N API",
+   "slug": "sta1n-cn",
    "rate": 0.25,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -1091,8 +1097,20 @@
    "model": "DeepSeek V4 Pro"
   },
   {
+   "name": "卡皮巴拉API",
+   "slug": "kapibala-asia",
+   "rate": 0.525,
+   "model": "DeepSeek V4 Pro"
+  },
+  {
    "name": "EastX",
    "slug": "eastx-ai",
+   "rate": 0.55,
+   "model": "DeepSeek V4.1 Flash"
+  },
+  {
+   "name": "xiaojing",
+   "slug": "open-xiaojingai-com",
    "rate": 0.55,
    "model": "DeepSeek V4.1 Flash"
   },
@@ -1402,7 +1420,7 @@
    "model_key": "deepseek-v4.1-flash",
    "price_slug": "deepseek-v4-1-flash",
    "label": "DeepSeek V4.1 Flash",
-   "median_rate": 0.245,
+   "median_rate": 0.25,
    "own_page": true,
    "current": false,
    "official_in": 2.0,
@@ -1977,6 +1995,13 @@
      "rate": 0.1
     },
     {
+     "name": "知界API",
+     "slug": "zjapi-com",
+     "in": 0.2,
+     "out": 0.8001,
+     "rate": 0.1
+    },
+    {
      "name": "菜鸟AI",
      "slug": "buddybackend-cloud",
      "in": 0.2,
@@ -2003,13 +2028,6 @@
      "in": 0.24,
      "out": 0.96,
      "rate": 0.12
-    },
-    {
-     "name": "XINGYI API",
-     "slug": "xingyi888-com",
-     "in": 0.25,
-     "out": 1.0,
-     "rate": 0.125
     },
     {
      "name": "555",
@@ -2238,6 +2256,13 @@
     {
      "name": "Lumda AI",
      "slug": "lumdatech-com",
+     "in": 0.5,
+     "out": 2.0,
+     "rate": 0.25
+    },
+    {
+     "name": "STA1N API",
+     "slug": "sta1n-cn",
      "in": 0.5,
      "out": 2.0,
      "rate": 0.25
@@ -2677,6 +2702,13 @@
      "rate": 0.55
     },
     {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
+     "in": 1.1,
+     "out": 4.4,
+     "rate": 0.55
+    },
+    {
      "name": "反正稳AI",
      "slug": "fzw-ai",
      "in": 1.1,
@@ -2766,6 +2798,13 @@
      "in": 1.3335,
      "out": 5.3341,
      "rate": 0.667
+    },
+    {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 1.35,
+     "out": 5.4,
+     "rate": 0.675
     },
     {
      "name": "Apilio",
@@ -3945,6 +3984,13 @@
      "rate": 0.4
     },
     {
+     "name": "STA1N API",
+     "slug": "sta1n-cn",
+     "in": 3.6,
+     "out": 10.8,
+     "rate": 0.4
+    },
+    {
      "name": "YeToken",
      "slug": "yetoken-vip",
      "in": 3.6,
@@ -4029,6 +4075,13 @@
      "rate": 0.5
     },
     {
+     "name": "卡皮巴拉API",
+     "slug": "kapibala-asia",
+     "in": 4.725,
+     "out": 14.175,
+     "rate": 0.525
+    },
+    {
      "name": "Fantasy",
      "slug": "fantasyapi-top",
      "in": 5.04,
@@ -4083,6 +4136,13 @@
      "in": 5.8988,
      "out": 17.6965,
      "rate": 0.655
+    },
+    {
+     "name": "xiaojing",
+     "slug": "open-xiaojingai-com",
+     "in": 5.94,
+     "out": 17.82,
+     "rate": 0.66
     },
     {
      "name": "GoAI",
@@ -4223,6 +4283,13 @@
      "slug": "moleapi-com",
      "in": 8.8013,
      "out": 26.6706,
+     "rate": 0.978
+    },
+    {
+     "name": "知界API",
+     "slug": "zjapi-com",
+     "in": 8.8013,
+     "out": 26.4039,
      "rate": 0.978
     },
     {
@@ -4544,16 +4611,6 @@
    }
   },
   {
-   "name": "枢码AI",
-   "slug": "hubcodex-fun",
-   "tier": "B",
-   "price": {
-    "in": 0.6,
-    "out": 2.4,
-    "rate": 0.3
-   }
-  },
-  {
    "name": "GoAI",
    "slug": "goai-im",
    "tier": "B",
@@ -4664,6 +4721,16 @@
    }
   },
   {
+   "name": "卡皮巴拉API",
+   "slug": "kapibala-asia",
+   "tier": "B",
+   "price": {
+    "in": 1.35,
+    "out": 5.4,
+    "rate": 0.675
+   }
+  },
+  {
    "name": "deepkey",
    "slug": "deepkey-top",
    "tier": "B",
@@ -4681,16 +4748,6 @@
     "in": 0.1,
     "out": 0.4,
     "rate": 0.05
-   }
-  },
-  {
-   "name": "XINGYI API",
-   "slug": "xingyi888-com",
-   "tier": "B",
-   "price": {
-    "in": 0.25,
-    "out": 1.0,
-    "rate": 0.125
    }
   },
   {
@@ -4721,6 +4778,16 @@
     "in": 0.75,
     "out": 1.5,
     "rate": 0.375
+   }
+  },
+  {
+   "name": "xiaojing",
+   "slug": "open-xiaojingai-com",
+   "tier": "B",
+   "price": {
+    "in": 1.1,
+    "out": 4.4,
+    "rate": 0.55
    }
   },
   {
@@ -4782,7 +4849,17 @@
     "out": 2.4,
     "rate": 0.3
    }
+  },
+  {
+   "name": "LMU AI · 灵眸",
+   "slug": "api-lmuai-com",
+   "tier": "B",
+   "price": {
+    "in": 0.78,
+    "out": 3.11,
+    "rate": 0.388
+   }
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
