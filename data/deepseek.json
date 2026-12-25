@@ -347,12 +347,6 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "TokenSOS",
-   "slug": "tokensos-net",
-   "rate": 0.06,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
    "name": "哈基米biu",
    "slug": "o10-top",
    "rate": 0.06,
@@ -537,6 +531,12 @@
    "slug": "martllm-com",
    "rate": 0.123,
    "model": "DeepSeek V4 Pro"
+  },
+  {
+   "name": "XINGYI API",
+   "slug": "xingyi888-com",
+   "rate": 0.125,
+   "model": "DeepSeek V4.1 Flash"
   },
   {
    "name": "555",
@@ -1799,13 +1799,6 @@
      "rate": 0.06
     },
     {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
-     "in": 0.12,
-     "out": 0.48,
-     "rate": 0.06
-    },
-    {
      "name": "哈基米biu",
      "slug": "o10-top",
      "in": 0.12,
@@ -2028,6 +2021,13 @@
      "in": 0.24,
      "out": 0.96,
      "rate": 0.12
+    },
+    {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
+     "in": 0.25,
+     "out": 1.0,
+     "rate": 0.125
     },
     {
      "name": "555",
@@ -3079,7 +3079,7 @@
    "model_key": "deepseek-v4-pro",
    "price_slug": "deepseek-v4-pro",
    "label": "DeepSeek V4 Pro",
-   "median_rate": 0.2,
+   "median_rate": 0.223,
    "own_page": true,
    "current": false,
    "official_in": 9.0,
@@ -3390,13 +3390,6 @@
     {
      "name": "SuperAI",
      "slug": "superai-sbs",
-     "in": 0.54,
-     "out": 1.62,
-     "rate": 0.06
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
      "in": 0.54,
      "out": 1.62,
      "rate": 0.06
@@ -4611,6 +4604,16 @@
    }
   },
   {
+   "name": "LMU AI · 灵眸",
+   "slug": "api-lmuai-com",
+   "tier": "B",
+   "price": {
+    "in": 0.78,
+    "out": 3.11,
+    "rate": 0.388
+   }
+  },
+  {
    "name": "GoAI",
    "slug": "goai-im",
    "tier": "B",
@@ -4751,6 +4754,16 @@
    }
   },
   {
+   "name": "XINGYI API",
+   "slug": "xingyi888-com",
+   "tier": "B",
+   "price": {
+    "in": 0.25,
+    "out": 1.0,
+    "rate": 0.125
+   }
+  },
+  {
    "name": "Xcode",
    "slug": "xcode-best",
    "tier": "B",
@@ -4849,17 +4862,7 @@
     "out": 2.4,
     "rate": 0.3
    }
-  },
-  {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "tier": "B",
-   "price": {
-    "in": 0.78,
-    "out": 3.11,
-    "rate": 0.388
-   }
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

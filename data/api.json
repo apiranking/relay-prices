@@ -1,10 +1,10 @@
 {
- "site_count": 472,
+ "site_count": 471,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 395,
+   "count": 394,
    "rows": [
     {
      "name": "Prism API",
@@ -37,6 +37,11 @@
      "rate": 0.022
     },
     {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
+     "rate": 0.024
+    },
+    {
      "name": "KiosAPI",
      "slug": "kiosapi-com",
      "rate": 0.025
@@ -50,18 +55,13 @@
      "name": "Kun-Api",
      "slug": "kunkun666-com",
      "rate": 0.03
-    },
-    {
-     "name": "BMCCA",
-     "slug": "cca-maya-today",
-     "rate": 0.031
     }
    ]
   },
   {
    "key": "openai",
    "label": "GPT",
-   "count": 423,
+   "count": 422,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -118,7 +118,7 @@
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 293,
+   "count": 292,
    "rows": [
     {
      "name": "BudgetAI",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

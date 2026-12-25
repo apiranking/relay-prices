@@ -71,12 +71,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "TokenSOS",
-   "slug": "tokensos-net",
-   "rate": 0.04,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "66API",
    "slug": "66api",
    "rate": 0.05,
@@ -199,6 +193,12 @@
   {
    "name": "SuperCodes",
    "slug": "supercodes-vip",
+   "rate": 0.1,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "XINGYI API",
+   "slug": "xingyi888-com",
    "rate": 0.1,
    "model": "Grok 4.7"
   },
@@ -1391,13 +1391,6 @@
      "rate": 0.04
     },
     {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
-     "in": 0.08,
-     "out": 0.24,
-     "rate": 0.04
-    },
-    {
      "name": "66API",
      "slug": "66api",
      "in": 0.1008,
@@ -1533,6 +1526,13 @@
     {
      "name": "SuperCodes",
      "slug": "supercodes-vip",
+     "in": 0.2,
+     "out": 0.6,
+     "rate": 0.1
+    },
+    {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
      "in": 0.2,
      "out": 0.6,
      "rate": 0.1
@@ -3506,24 +3506,6 @@
    "bench": null
   },
   {
-   "name": "词元交易市场",
-   "slug": "tk1688-com",
-   "tier": "S",
-   "price": {
-    "in": 0.14,
-    "out": 0.42,
-    "rate": 0.07
-   },
-   "water": null,
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "$0",
-   "invoice": "yes",
-   "invoice_note": "100元起开，有手续费",
-   "refund": null,
-   "bench": null
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -3557,6 +3539,24 @@
    "invoice": "yes",
    "invoice_note": "200元起开",
    "refund": "无手续费",
+   "bench": null
+  },
+  {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "tier": "S",
+   "price": {
+    "in": 0.14,
+    "out": 0.42,
+    "rate": 0.07
+   },
+   "water": null,
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "100元起开，有手续费",
+   "refund": null,
    "bench": null
   },
   {
@@ -3617,6 +3617,16 @@
     "in": 0.3,
     "out": 0.9,
     "rate": 0.15
+   }
+  },
+  {
+   "name": "LMU AI · 灵眸",
+   "slug": "api-lmuai-com",
+   "tier": "B",
+   "price": {
+    "in": 1.62,
+    "out": 4.85,
+    "rate": 0.807
    }
   },
   {
@@ -3770,6 +3780,16 @@
    }
   },
   {
+   "name": "XINGYI API",
+   "slug": "xingyi888-com",
+   "tier": "B",
+   "price": {
+    "in": 0.2,
+    "out": 0.6,
+    "rate": 0.1
+   }
+  },
+  {
    "name": "ByteCat",
    "slug": "bytecatcode-org",
    "tier": "B",
@@ -3818,17 +3838,7 @@
     "out": 0.6,
     "rate": 0.1
    }
-  },
-  {
-   "name": "xiaojing",
-   "slug": "open-xiaojingai-com",
-   "tier": "B",
-   "price": {
-    "in": 0.2,
-    "out": 0.6,
-    "rate": 0.1
-   }
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

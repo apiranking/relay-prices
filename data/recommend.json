@@ -56,17 +56,6 @@
    }
   },
   {
-   "name": "词元交易市场",
-   "slug": "tk1688-com",
-   "rates": {
-    "claude": 0.096,
-    "openai": 0.035,
-    "grok": 0.07,
-    "deepseek": 0.002,
-    "gemini": 0.293
-   }
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "rates": {
@@ -84,6 +73,17 @@
     "openai": 0.04,
     "grok": 0.3,
     "gemini": 0.3
+   }
+  },
+  {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "rates": {
+    "claude": 0.096,
+    "openai": 0.035,
+    "grok": 0.07,
+    "deepseek": 0.002,
+    "gemini": 0.293
    }
   },
   {
@@ -144,6 +144,17 @@
     "gemini": 0.25,
     "grok": 0.15,
     "deepseek": 0.25
+   }
+  },
+  {
+   "name": "LMU AI · 灵眸",
+   "slug": "api-lmuai-com",
+   "rates": {
+    "claude": 0.639,
+    "gemini": 1.262,
+    "openai": 0.404,
+    "grok": 0.807,
+    "deepseek": 0.388
    }
   },
   {
@@ -270,7 +281,7 @@
    "slug": "corecode-live",
    "rates": {
     "claude": 1.9,
-    "openai": 0.64,
+    "openai": 0.7,
     "grok": 1.2
    }
   },
@@ -304,17 +315,7 @@
     "grok": 10.668,
     "deepseek": 0.322
    }
-  },
-  {
-   "name": "Die Ge",
-   "slug": "die-ge",
-   "rates": {
-    "claude": 0.25,
-    "openai": 0.03,
-    "gemini": 0.5,
-    "grok": 1.0
-   }
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

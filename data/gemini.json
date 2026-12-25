@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 291,
+ "site_count": 290,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -395,6 +395,12 @@
    "model": "Gemini 4 Neon"
   },
   {
+   "name": "XINGYI API",
+   "slug": "xingyi888-com",
+   "rate": 0.175,
+   "model": "Gemini 4 Neon"
+  },
+  {
    "name": "cicadas",
    "slug": "cicadas-top",
    "rate": 0.18,
@@ -493,12 +499,6 @@
   {
    "name": "RelayCore",
    "slug": "relaycore-cn",
-   "rate": 0.25,
-   "model": "Gemini 4 Neon"
-  },
-  {
-   "name": "TokenSOS",
-   "slug": "tokensos-net",
    "rate": 0.25,
    "model": "Gemini 4 Neon"
   },
@@ -793,12 +793,6 @@
   {
    "name": "SubRouter",
    "slug": "subrouter-ai",
-   "rate": 0.4,
-   "model": "Gemini 4 Neon"
-  },
-  {
-   "name": "Taomu",
-   "slug": "taomu-xyz",
    "rate": 0.4,
    "model": "Gemini 4 Neon"
   },
@@ -2086,6 +2080,13 @@
      "rate": 0.175
     },
     {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
+     "in": 0.525,
+     "out": 2.625,
+     "rate": 0.175
+    },
+    {
      "name": "cicadas",
      "slug": "cicadas-top",
      "in": 0.54,
@@ -2179,13 +2180,6 @@
     {
      "name": "RelayCore",
      "slug": "relaycore-cn",
-     "in": 0.75,
-     "out": 3.75,
-     "rate": 0.25
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
      "in": 0.75,
      "out": 3.75,
      "rate": 0.25
@@ -2391,13 +2385,6 @@
      "slug": "subrouter-ai",
      "in": 1.2002,
      "out": 6.0009,
-     "rate": 0.4
-    },
-    {
-     "name": "Taomu",
-     "slug": "taomu-xyz",
-     "in": 1.2,
-     "out": 6.0,
      "rate": 0.4
     },
     {
@@ -3989,6 +3976,13 @@
      "rate": 0.35
     },
     {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
+     "in": 1.4,
+     "out": 7.0,
+     "rate": 0.35
+    },
+    {
      "name": "luciferai",
      "slug": "luciferai-cc",
      "in": 1.4,
@@ -4103,13 +4097,6 @@
     {
      "name": "Nova AI",
      "slug": "novai-su",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 0.5
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
      "in": 2.0,
      "out": 10.0,
      "rate": 0.5
@@ -5668,6 +5655,13 @@
      "rate": 0.175
     },
     {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
+     "in": 0.2625,
+     "out": 1.3125,
+     "rate": 0.175
+    },
+    {
      "name": "AI百宝箱",
      "slug": "ai-xingchikaquan-work",
      "in": 0.3,
@@ -5740,13 +5734,6 @@
     {
      "name": "LAYSO",
      "slug": "laysoai-com",
-     "in": 0.375,
-     "out": 1.875,
-     "rate": 0.25
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
      "in": 0.375,
      "out": 1.875,
      "rate": 0.25
@@ -7032,6 +7019,13 @@
      "rate": 0.175
     },
     {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
+     "in": 0.2625,
+     "out": 1.3125,
+     "rate": 0.175
+    },
+    {
      "name": "AI百宝箱",
      "slug": "ai-xingchikaquan-work",
      "in": 0.3,
@@ -7104,13 +7098,6 @@
     {
      "name": "LAYSO",
      "slug": "laysoai-com",
-     "in": 0.375,
-     "out": 1.875,
-     "rate": 0.25
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
      "in": 0.375,
      "out": 1.875,
      "rate": 0.25
@@ -8494,6 +8481,13 @@
      "rate": 0.175
     },
     {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
+     "in": 0.2625,
+     "out": 1.3125,
+     "rate": 0.175
+    },
+    {
      "name": "Getezo中转",
      "slug": "getezo-com",
      "in": 0.3,
@@ -8587,13 +8581,6 @@
     {
      "name": "MZLynk",
      "slug": "mzlynk-top",
-     "in": 0.375,
-     "out": 1.875,
-     "rate": 0.25
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
      "in": 0.375,
      "out": 1.875,
      "rate": 0.25
@@ -9402,7 +9389,7 @@
    "model_key": "gemini-3.1-pro-preview",
    "price_slug": "gemini-3-1-pro",
    "label": "Gemini 3.1 Pro",
-   "median_rate": 0.7,
+   "median_rate": 0.725,
    "own_page": true,
    "current": true,
    "official_in": 2.0,
@@ -9767,13 +9754,6 @@
      "rate": 0.4
     },
     {
-     "name": "Taomu",
-     "slug": "taomu-xyz",
-     "in": 0.8,
-     "out": 4.8,
-     "rate": 0.4
-    },
-    {
      "name": "Yourapi",
      "slug": "yourapi-cn",
      "in": 0.8,
@@ -9853,13 +9833,6 @@
     {
      "name": "Nova AI",
      "slug": "novai-su",
-     "in": 1.0,
-     "out": 6.0,
-     "rate": 0.5
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
      "in": 1.0,
      "out": 6.0,
      "rate": 0.5
@@ -10963,6 +10936,13 @@
      "rate": 0.35
     },
     {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
+     "in": 1.4,
+     "out": 7.0,
+     "rate": 0.35
+    },
+    {
      "name": "luciferai",
      "slug": "luciferai-cc",
      "in": 1.4,
@@ -11064,13 +11044,6 @@
     {
      "name": "Nova AI",
      "slug": "novai-su",
-     "in": 2.0,
-     "out": 10.0,
-     "rate": 0.5
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
      "in": 2.0,
      "out": 10.0,
      "rate": 0.5
@@ -12849,24 +12822,6 @@
    "bench": null
   },
   {
-   "name": "词元交易市场",
-   "slug": "tk1688-com",
-   "tier": "S",
-   "price": {
-    "in": 0.88,
-    "out": 4.4,
-    "rate": 0.293
-   },
-   "water": null,
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "$0",
-   "invoice": "yes",
-   "invoice_note": "100元起开，有手续费",
-   "refund": null,
-   "bench": null
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -12900,6 +12855,24 @@
    "invoice": "yes",
    "invoice_note": "200元起开",
    "refund": "无手续费",
+   "bench": null
+  },
+  {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "tier": "S",
+   "price": {
+    "in": 0.88,
+    "out": 4.4,
+    "rate": 0.293
+   },
+   "water": null,
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "100元起开，有手续费",
+   "refund": null,
    "bench": null
   },
   {
@@ -12988,6 +12961,16 @@
     "in": 1.5,
     "out": 7.5,
     "rate": 0.5
+   }
+  },
+  {
+   "name": "LMU AI · 灵眸",
+   "slug": "api-lmuai-com",
+   "tier": "B",
+   "price": {
+    "in": 3.79,
+    "out": 18.94,
+    "rate": 1.262
    }
   },
   {
@@ -13161,16 +13144,6 @@
    }
   },
   {
-   "name": "Taomu",
-   "slug": "taomu-xyz",
-   "tier": "B",
-   "price": {
-    "in": 1.2,
-    "out": 6.0,
-    "rate": 0.4
-   }
-  },
-  {
    "name": "TK API",
    "slug": "tkapi-cc-cd",
    "tier": "B",
@@ -13178,6 +13151,16 @@
     "in": 0.45,
     "out": 2.25,
     "rate": 0.15
+   }
+  },
+  {
+   "name": "XINGYI API",
+   "slug": "xingyi888-com",
+   "tier": "B",
+   "price": {
+    "in": 0.53,
+    "out": 2.62,
+    "rate": 0.175
    }
   },
   {
@@ -13201,5 +13184,5 @@
    }
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

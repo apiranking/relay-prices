@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 368,
+ "site_count": 367,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -169,6 +169,12 @@
   {
    "name": "Mcapple HUB",
    "slug": "api-mcapple-top",
+   "rate": 0.045,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "XINGYI API",
+   "slug": "xingyi888-com",
    "rate": 0.045,
    "model": "GPT-6.2 Sol"
   },
@@ -761,12 +767,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "TokenSOS",
-   "slug": "tokensos-net",
-   "rate": 0.1,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "Vidr",
    "slug": "vidr-si",
    "rate": 0.1,
@@ -1329,12 +1329,6 @@
    "slug": "soleapi-com",
    "rate": 0.3,
    "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Taomu",
-   "slug": "taomu-xyz",
-   "rate": 0.3,
-   "model": "GPT-6.3 Astra"
   },
   {
    "name": "TokenDuo",
@@ -2408,6 +2402,13 @@
      "rate": 0.045
     },
     {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
+     "in": 0.09,
+     "out": 0.45,
+     "rate": 0.045
+    },
+    {
      "name": "TVTAPI",
      "slug": "tvtapi-com",
      "in": 0.0945,
@@ -2991,13 +2992,6 @@
     {
      "name": "Rehdasu API",
      "slug": "rehdasu-cn",
-     "in": 0.2,
-     "out": 1.0,
-     "rate": 0.1
-    },
-    {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
      "in": 0.2,
      "out": 1.0,
      "rate": 0.1
@@ -4082,13 +4076,6 @@
      "rate": 0.533
     },
     {
-     "name": "Taomu",
-     "slug": "taomu-xyz",
-     "in": 1.1,
-     "out": 5.5,
-     "rate": 0.55
-    },
-    {
      "name": "12API",
      "slug": "12ai-org",
      "in": 1.2,
@@ -4752,7 +4739,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.172,
+   "median_rate": 0.17,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -4944,6 +4931,13 @@
     {
      "name": "Mcapple HUB",
      "slug": "api-mcapple-top",
+     "in": 0.36,
+     "out": 1.8,
+     "rate": 0.045
+    },
+    {
+     "name": "XINGYI API",
+     "slug": "xingyi888-com",
      "in": 0.36,
      "out": 1.8,
      "rate": 0.045
@@ -5593,13 +5587,6 @@
      "rate": 0.1
     },
     {
-     "name": "TokenSOS",
-     "slug": "tokensos-net",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.1
-    },
-    {
      "name": "Vidr",
      "slug": "vidr-si",
      "in": 0.8,
@@ -6232,13 +6219,6 @@
     {
      "name": "SoleAPI",
      "slug": "soleapi-com",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Taomu",
-     "slug": "taomu-xyz",
      "in": 2.4,
      "out": 12.0,
      "rate": 0.3
@@ -7192,24 +7172,6 @@
    }
   },
   {
-   "name": "词元交易市场",
-   "slug": "tk1688-com",
-   "tier": "S",
-   "price": {
-    "in": 0.07,
-    "out": 0.35,
-    "rate": 0.035
-   },
-   "water": null,
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": "$0",
-   "invoice": "yes",
-   "invoice_note": "100元起开，有手续费",
-   "refund": null,
-   "bench": null
-  },
-  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "tier": "S",
@@ -7258,6 +7220,24 @@
     "cache_color": "good",
     "wait_s": 5.8
    }
+  },
+  {
+   "name": "词元交易市场",
+   "slug": "tk1688-com",
+   "tier": "S",
+   "price": {
+    "in": 0.07,
+    "out": 0.35,
+    "rate": 0.035
+   },
+   "water": null,
+   "anomaly": null,
+   "min_topup": "¥1",
+   "bonus": "$0",
+   "invoice": "yes",
+   "invoice_note": "100元起开，有手续费",
+   "refund": null,
+   "bench": null
   },
   {
    "name": "小丁AI",
@@ -7377,6 +7357,16 @@
     "in": 0.16,
     "out": 0.8,
     "rate": 0.08
+   }
+  },
+  {
+   "name": "LMU AI · 灵眸",
+   "slug": "api-lmuai-com",
+   "tier": "B",
+   "price": {
+    "in": 1.51,
+    "out": 7.53,
+    "rate": 0.753
    }
   },
   {
@@ -7598,17 +7588,7 @@
     "out": 1.2,
     "rate": 0.12
    }
-  },
-  {
-   "name": "KuaiAPI",
-   "slug": "kuaiapi-net",
-   "tier": "B",
-   "price": {
-    "in": 0.6,
-    "out": 3.0,
-    "rate": 0.3
-   }
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
