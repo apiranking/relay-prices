@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 216,
+ "site_count": 213,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -605,12 +605,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "2Y API",
-   "slug": "yyapis-com",
-   "rate": 0.25,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "API VibeCoding",
    "slug": "apiclaude-cc",
    "rate": 0.25,
@@ -893,12 +887,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "TinyGate",
-   "slug": "tinygate-top",
-   "rate": 0.666,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "GPTeam",
    "slug": "portal-gpteamservices-com",
    "rate": 0.667,
@@ -1021,12 +1009,6 @@
   {
    "name": "Uiuihao API",
    "slug": "api-uiuihao-com",
-   "rate": 1.0,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "Yili API",
-   "slug": "api-yili-top",
    "rate": 1.0,
    "model": "Grok 4.7"
   },
@@ -2014,13 +1996,6 @@
      "rate": 0.24
     },
     {
-     "name": "2Y API",
-     "slug": "yyapis-com",
-     "in": 0.5,
-     "out": 1.5,
-     "rate": 0.25
-    },
-    {
      "name": "API VibeCoding",
      "slug": "apiclaude-cc",
      "in": 0.5,
@@ -2350,13 +2325,6 @@
      "rate": 0.65
     },
     {
-     "name": "TinyGate",
-     "slug": "tinygate-top",
-     "in": 1.332,
-     "out": 3.995,
-     "rate": 0.666
-    },
-    {
      "name": "GPTeam",
      "slug": "portal-gpteamservices-com",
      "in": 1.3335,
@@ -2501,13 +2469,6 @@
      "slug": "api-uiuihao-com",
      "in": 2.0,
      "out": 6.0,
-     "rate": 1.0
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 2.0003,
-     "out": 6.0009,
      "rate": 1.0
     },
     {
@@ -3840,5 +3801,5 @@
    }
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

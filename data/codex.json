@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 367,
+ "site_count": 366,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -878,12 +878,6 @@
    "name": "独奏API",
    "slug": "so1oist-link",
    "rate": 0.105,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "2Y API",
-   "slug": "yyapis-com",
-   "rate": 0.12,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -3116,13 +3110,6 @@
      "rate": 0.105
     },
     {
-     "name": "2Y API",
-     "slug": "yyapis-com",
-     "in": 0.24,
-     "out": 1.2,
-     "rate": 0.12
-    },
-    {
      "name": "Umiluxury API",
      "slug": "umiluxury-com",
      "in": 0.24,
@@ -4739,7 +4726,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.17,
+   "median_rate": 0.172,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -5711,13 +5698,6 @@
      "in": 0.84,
      "out": 4.2,
      "rate": 0.105
-    },
-    {
-     "name": "2Y API",
-     "slug": "yyapis-com",
-     "in": 0.96,
-     "out": 4.8,
-     "rate": 0.12
     },
     {
      "name": "Umiluxury API",
@@ -7590,5 +7570,5 @@
    }
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

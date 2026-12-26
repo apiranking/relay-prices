@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 471,
+ "site_count": 467,
  "rows": [
   {
    "name": "12API",
@@ -43,17 +43,6 @@
     "gemini": 2.0,
     "grok": 5.0,
     "deepseek": 0.8
-   }
-  },
-  {
-   "name": "2Y API",
-   "slug": "yyapis-com",
-   "rates": {
-    "claude": 0.12,
-    "openai": 0.12,
-    "gemini": 0.3,
-    "grok": 0.25,
-    "deepseek": 0.2
    }
   },
   {
@@ -879,17 +868,6 @@
     "gemini": 0.11,
     "grok": 0.16,
     "deepseek": 0.4
-   }
-  },
-  {
-   "name": "Yili API",
-   "slug": "api-yili-top",
-   "rates": {
-    "claude": 1.867,
-    "gemini": 1.5,
-    "grok": 1.0,
-    "openai": 1.494,
-    "deepseek": 1.296
    }
   },
   {
@@ -2865,15 +2843,6 @@
    }
   },
   {
-   "name": "TinyGate",
-   "slug": "tinygate-top",
-   "rates": {
-    "grok": 0.666,
-    "deepseek": 0.034,
-    "openai": 0.134
-   }
-  },
-  {
    "name": "To-Tokens",
    "slug": "totokens-cc",
    "rates": {
@@ -3735,14 +3704,6 @@
    }
   },
   {
-   "name": "api.code-relay.com",
-   "slug": "api-code-relay-com",
-   "rates": {
-    "claude": 6.668,
-    "openai": 6.668
-   }
-  },
-  {
    "name": "boxying",
    "slug": "boxying",
    "rates": {
@@ -4552,5 +4513,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

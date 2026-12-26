@@ -1,8 +1,8 @@
 {
  "vendor": "Claude",
- "site_count": 392,
+ "site_count": 389,
  "min_rate": 0.014,
- "median_rate": 0.435,
+ "median_rate": 0.42,
  "sites": [
   {
    "name": "Prism API",
@@ -428,12 +428,6 @@
    "name": "aicost API",
    "slug": "aicost-me",
    "rate": 0.11,
-   "model": "Claude Opus 5.6"
-  },
-  {
-   "name": "2Y API",
-   "slug": "yyapis-com",
-   "rate": 0.12,
    "model": "Claude Opus 5.6"
   },
   {
@@ -1991,12 +1985,6 @@
    "model": "Claude Opus 5.6"
   },
   {
-   "name": "Yili API",
-   "slug": "api-yili-top",
-   "rate": 1.867,
-   "model": "Claude Opus 5.6"
-  },
-  {
    "name": "CoreCode",
    "slug": "corecode-live",
    "rate": 1.9,
@@ -2239,12 +2227,6 @@
   {
    "name": "Undying",
    "slug": "vip-undyingapi-com",
-   "rate": 6.668,
-   "model": "Claude Sonnet 4.6"
-  },
-  {
-   "name": "api.code-relay.com",
-   "slug": "api-code-relay-com",
    "rate": 6.668,
    "model": "Claude Sonnet 4.6"
   },
@@ -2774,13 +2756,6 @@
      "in": 0.44,
      "out": 2.2,
      "rate": 0.11
-    },
-    {
-     "name": "2Y API",
-     "slug": "yyapis-com",
-     "in": 0.48,
-     "out": 2.4,
-     "rate": 0.12
     },
     {
      "name": "Bot Compute Fabric",
@@ -4554,13 +4529,6 @@
      "rate": 1.867
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 7.4678,
-     "out": 37.3388,
-     "rate": 1.867
-    },
-    {
      "name": "ZeroCode",
      "slug": "zerocode-sbs",
      "in": 7.5,
@@ -6282,13 +6250,6 @@
      "rate": 1.08
     },
     {
-     "name": "2Y API",
-     "slug": "yyapis-com",
-     "in": 8.8,
-     "out": 44.0,
-     "rate": 1.1
-    },
-    {
      "name": "HZ- API",
      "slug": "hziai-cc",
      "in": 8.8,
@@ -6784,13 +6745,6 @@
      "in": 14.5088,
      "out": 72.544,
      "rate": 1.814
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 14.9355,
-     "out": 74.6777,
-     "rate": 1.867
     },
     {
      "name": "APINebula",
@@ -9165,13 +9119,6 @@
      "rate": 1.867
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 3.7339,
-     "out": 18.6694,
-     "rate": 1.867
-    },
-    {
      "name": "CoreCode",
      "slug": "corecode-live",
      "in": 3.8,
@@ -9513,7 +9460,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 0.8,
+   "median_rate": 0.775,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -11082,13 +11029,6 @@
      "rate": 8.668
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 0.8668,
-     "out": 4.334,
-     "rate": 8.668
-    },
-    {
      "name": "Passion8 API",
      "slug": "passion8-cc",
      "in": 0.9335,
@@ -11625,13 +11565,6 @@
      "in": 0.44,
      "out": 2.2,
      "rate": 0.11
-    },
-    {
-     "name": "2Y API",
-     "slug": "yyapis-com",
-     "in": 0.48,
-     "out": 2.4,
-     "rate": 0.12
     },
     {
      "name": "Bot Compute Fabric",
@@ -13401,13 +13334,6 @@
     {
      "name": "OmniaKey",
      "slug": "omniakey",
-     "in": 7.4678,
-     "out": 37.3388,
-     "rate": 1.867
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
      "in": 7.4678,
      "out": 37.3388,
      "rate": 1.867
@@ -15726,13 +15652,6 @@
      "cache_x": "2倍"
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 3.7339,
-     "out": 18.6694,
-     "rate": 1.867
-    },
-    {
      "name": "CoreCode",
      "slug": "corecode-live",
      "in": 3.8,
@@ -16999,13 +16918,6 @@
      "in": 10.8,
      "out": 54.0,
      "rate": 1.08
-    },
-    {
-     "name": "2Y API",
-     "slug": "yyapis-com",
-     "in": 11.0,
-     "out": 55.0,
-     "rate": 1.1
     },
     {
      "name": "MM API",
@@ -18584,13 +18496,6 @@
     {
      "name": "Undying",
      "slug": "vip-undyingapi-com",
-     "in": 20.0029,
-     "out": 100.0148,
-     "rate": 6.668
-    },
-    {
-     "name": "api.code-relay.com",
-     "slug": "api-code-relay-com",
      "in": 20.0029,
      "out": 100.0148,
      "rate": 6.668
@@ -22070,5 +21975,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
