@@ -1,5 +1,5 @@
 {
- "site_count": 467,
+ "site_count": 468,
  "families": [
   {
    "key": "claude",
@@ -61,7 +61,7 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 418,
+   "count": 419,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -175,7 +175,7 @@
   {
    "key": "grok",
    "label": "Grok",
-   "count": 213,
+   "count": 215,
    "rows": [
     {
      "name": "TVTAPI",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 233,
+   "count": 234,
    "rows": [
     {
      "name": "高效中转站",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

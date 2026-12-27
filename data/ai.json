@@ -21,7 +21,7 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 467,
+ "site_count": 468,
  "rows": [
   {
    "name": "12API",
@@ -868,6 +868,17 @@
     "gemini": 0.11,
     "grok": 0.16,
     "deepseek": 0.4
+   }
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
+   "rates": {
+    "claude": 1.867,
+    "gemini": 1.5,
+    "grok": 1.0,
+    "openai": 1.494,
+    "deepseek": 1.296
    }
   },
   {
@@ -2111,16 +2122,6 @@
    }
   },
   {
-   "name": "corealgos",
-   "slug": "corealgos",
-   "rates": {
-    "openai": 0.061,
-    "claude": 3.334,
-    "gemini": 2.0,
-    "deepseek": 0.036
-   }
-  },
-  {
    "name": "hiapi",
    "slug": "hiapi-ai",
    "rates": {
@@ -2840,6 +2841,15 @@
     "claude": 3.334,
     "openai": 1.0,
     "grok": 0.667
+   }
+  },
+  {
+   "name": "TinyGate",
+   "slug": "tinygate-top",
+   "rates": {
+    "grok": 0.666,
+    "deepseek": 0.034,
+    "openai": 0.134
    }
   },
   {
@@ -4485,20 +4495,6 @@
    "bench": null
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": null,
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
-   "bench": null
-  },
-  {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
    "tier": "S",
@@ -4513,5 +4509,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

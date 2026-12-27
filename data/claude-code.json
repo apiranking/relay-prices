@@ -1,8 +1,8 @@
 {
  "vendor": "Claude Code",
- "site_count": 368,
+ "site_count": 369,
  "min_rate": 0.015,
- "median_rate": 0.464,
+ "median_rate": 0.467,
  "sites": [
   {
    "name": "MiloRouter",
@@ -1879,6 +1879,12 @@
   {
    "name": "OmniaKey",
    "slug": "omniakey",
+   "rate": 1.867,
+   "model": "Claude Opus 5.6"
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
    "rate": 1.867,
    "model": "Claude Opus 5.6"
   },
@@ -4403,6 +4409,13 @@
      "rate": 1.867
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 7.4678,
+     "out": 37.3388,
+     "rate": 1.867
+    },
+    {
      "name": "ZeroCode",
      "slug": "zerocode-sbs",
      "in": 7.5,
@@ -6705,6 +6718,13 @@
      "rate": 1.867
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 3.7339,
+     "out": 18.6694,
+     "rate": 1.867
+    },
+    {
      "name": "CoreCode",
      "slug": "corecode-live",
      "in": 3.8,
@@ -7115,16 +7135,6 @@
    "wait_s": 4.9
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "model": "Claude Opus 5.6",
-   "cache": "缓存优秀",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 6.5
-  },
-  {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
    "model": "Claude Opus 5.6",
@@ -7133,6 +7143,16 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 1.9
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "model": "Claude Opus 5.6",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 6.5
   },
   {
    "name": "boxying",
@@ -7461,31 +7481,6 @@
    }
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": {
-    "in": 0.56,
-    "out": 2.8,
-    "rate": 0.14
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
-   "bench": {
-    "model": "Claude Opus 5.6",
-    "billing": "完全对得上",
-    "billing_color": "good",
-    "cache": "缓存优秀",
-    "cache_color": "good",
-    "wait_s": 6.5
-   }
-  },
-  {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
    "tier": "S",
@@ -7508,6 +7503,16 @@
     "cache": "缓存优秀",
     "cache_color": "good",
     "wait_s": 1.9
+   }
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "tier": "B",
+   "price": {
+    "in": 0.56,
+    "out": 2.8,
+    "rate": 0.14
    }
   },
   {
@@ -7749,17 +7754,7 @@
     "out": 24.0,
     "rate": 1.2
    }
-  },
-  {
-   "name": "Kun-Api",
-   "slug": "kunkun666-com",
-   "tier": "B",
-   "price": {
-    "in": 0.12,
-    "out": 0.6,
-    "rate": 0.03
-   }
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

@@ -1379,6 +1379,12 @@
    "model": "Gemini 4 Neon"
   },
   {
+   "name": "Yili API",
+   "slug": "api-yili-top",
+   "rate": 1.5,
+   "model": "Gemini 3.8 Flash"
+  },
+  {
    "name": "无限API",
    "slug": "infai-cc",
    "rate": 1.5,
@@ -1453,12 +1459,6 @@
   {
    "name": "OneChats",
    "slug": "chatapi-onechats-top",
-   "rate": 2.0,
-   "model": "Gemini 4 Neon"
-  },
-  {
-   "name": "corealgos",
-   "slug": "corealgos",
    "rate": 2.0,
    "model": "Gemini 4 Neon"
   },
@@ -3279,13 +3279,6 @@
      "rate": 2.0
     },
     {
-     "name": "corealgos",
-     "slug": "corealgos",
-     "in": 6.0009,
-     "out": 30.0044,
-     "rate": 2.0
-    },
-    {
      "name": "Krisphyn API",
      "slug": "api-krisphyn-cc",
      "in": 6.6,
@@ -4958,6 +4951,13 @@
      "rate": 2.667
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 12.0018,
+     "out": 60.0089,
+     "rate": 3.0
+    },
+    {
      "name": "Mirgo",
      "slug": "mirgo-top",
      "in": 12.354,
@@ -5058,13 +5058,6 @@
     {
      "name": "Wokey",
      "slug": "wokey-ai",
-     "in": 16.0024,
-     "out": 80.0118,
-     "rate": 4.001
-    },
-    {
-     "name": "corealgos",
-     "slug": "corealgos",
      "in": 16.0024,
      "out": 80.0118,
      "rate": 4.001
@@ -5327,7 +5320,7 @@
    "model_key": "gemini-helium",
    "price_slug": "gemini-helium",
    "label": "Gemini Helium",
-   "median_rate": 0.545,
+   "median_rate": 0.54,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -6448,13 +6441,6 @@
      "rate": 2.0
     },
     {
-     "name": "corealgos",
-     "slug": "corealgos",
-     "in": 3.0004,
-     "out": 15.0022,
-     "rate": 2.0
-    },
-    {
      "name": "yfcfm",
      "slug": "yfcym-top",
      "in": 3.0,
@@ -6684,7 +6670,7 @@
    "model_key": "gemini-4-hydrogen",
    "price_slug": "gemini-4-hydrogen",
    "label": "Gemini 4 Hydrogen",
-   "median_rate": 0.545,
+   "median_rate": 0.54,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -7800,13 +7786,6 @@
     {
      "name": "ClaudeApi",
      "slug": "claudeapi-com",
-     "in": 3.0004,
-     "out": 15.0022,
-     "rate": 2.0
-    },
-    {
-     "name": "corealgos",
-     "slug": "corealgos",
      "in": 3.0004,
      "out": 15.0022,
      "rate": 2.0
@@ -9120,6 +9099,13 @@
      "rate": 1.334
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 2.2503,
+     "out": 11.2517,
+     "rate": 1.5
+    },
+    {
      "name": "APIYI",
      "slug": "apiyi-com",
      "in": 2.5004,
@@ -9164,13 +9150,6 @@
     {
      "name": "OmniaKey",
      "slug": "omniakey",
-     "in": 3.0004,
-     "out": 15.0022,
-     "rate": 2.0
-    },
-    {
-     "name": "corealgos",
-     "slug": "corealgos",
      "in": 3.0004,
      "out": 15.0022,
      "rate": 2.0
@@ -9328,7 +9307,7 @@
    "model_key": "gemini-3.1-pro-preview",
    "price_slug": "gemini-3-1-pro",
    "label": "Gemini 3.1 Pro",
-   "median_rate": 0.725,
+   "median_rate": 0.7,
    "own_page": true,
    "current": true,
    "official_in": 2.0,
@@ -10388,13 +10367,6 @@
     {
      "name": "ClaudeApi",
      "slug": "claudeapi-com",
-     "in": 8.0012,
-     "out": 48.0071,
-     "rate": 4.001
-    },
-    {
-     "name": "corealgos",
-     "slug": "corealgos",
      "in": 8.0012,
      "out": 48.0071,
      "rate": 4.001
@@ -11752,6 +11724,13 @@
      "rate": 2.88
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 12.0018,
+     "out": 60.0089,
+     "rate": 3.0
+    },
+    {
      "name": "SoleAPI",
      "slug": "soleapi-com",
      "in": 12.8,
@@ -11838,13 +11817,6 @@
     {
      "name": "Wokey",
      "slug": "wokey-ai",
-     "in": 16.0024,
-     "out": 80.0118,
-     "rate": 4.001
-    },
-    {
-     "name": "corealgos",
-     "slug": "corealgos",
      "in": 16.0024,
      "out": 80.0118,
      "rate": 4.001
@@ -12451,13 +12423,6 @@
      "rate": 2.0
     },
     {
-     "name": "corealgos",
-     "slug": "corealgos",
-     "in": 3.0004,
-     "out": 18.0027,
-     "rate": 2.0
-    },
-    {
      "name": "Micu",
      "slug": "micuapi-ai",
      "in": 3.3,
@@ -12554,7 +12519,7 @@
    "model_key": "gemini-3.7-flash",
    "price_slug": "gemini-3-7-flash",
    "label": "Gemini 3.7 Flash",
-   "median_rate": 0.35,
+   "median_rate": 0.3,
    "own_page": false,
    "current": false,
    "official_in": 1.5,
@@ -12669,13 +12634,6 @@
     {
      "name": "OmniaKey",
      "slug": "omniakey",
-     "in": 3.0004,
-     "out": 15.0022,
-     "rate": 2.0
-    },
-    {
-     "name": "corealgos",
-     "slug": "corealgos",
      "in": 3.0004,
      "out": 15.0022,
      "rate": 2.0
@@ -12837,24 +12795,6 @@
    "bench": null
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": {
-    "in": 0.97,
-    "out": 4.83,
-    "rate": 0.322
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
-   "bench": null
-  },
-  {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
    "tier": "S",
@@ -12867,6 +12807,16 @@
    "invoice_note": "开票仅支持国外 Invoice",
    "refund": null,
    "bench": null
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "tier": "B",
+   "price": {
+    "in": 0.97,
+    "out": 4.83,
+    "rate": 0.322
+   }
   },
   {
    "name": "云影 API",
@@ -12956,16 +12906,6 @@
     "in": 60.0,
     "out": 300.0,
     "rate": 20.0
-   }
-  },
-  {
-   "name": "corealgos",
-   "slug": "corealgos",
-   "tier": "B",
-   "price": {
-    "in": 6.0,
-    "out": 30.0,
-    "rate": 2.0
    }
   },
   {
@@ -13097,17 +13037,7 @@
     "out": 9.0,
     "rate": 0.6
    }
-  },
-  {
-   "name": "537 AI",
-   "slug": "537-ai-net",
-   "tier": "B",
-   "price": {
-    "in": 2.7,
-    "out": 13.5,
-    "rate": 0.9
-   }
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

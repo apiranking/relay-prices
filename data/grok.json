@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 213,
+ "site_count": 215,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -887,6 +887,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "TinyGate",
+   "slug": "tinygate-top",
+   "rate": 0.666,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "GPTeam",
    "slug": "portal-gpteamservices-com",
    "rate": 0.667,
@@ -1009,6 +1015,12 @@
   {
    "name": "Uiuihao API",
    "slug": "api-uiuihao-com",
+   "rate": 1.0,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
    "rate": 1.0,
    "model": "Grok 4.7"
   },
@@ -2325,6 +2337,13 @@
      "rate": 0.65
     },
     {
+     "name": "TinyGate",
+     "slug": "tinygate-top",
+     "in": 1.332,
+     "out": 3.995,
+     "rate": 0.666
+    },
+    {
      "name": "GPTeam",
      "slug": "portal-gpteamservices-com",
      "in": 1.3335,
@@ -2469,6 +2488,13 @@
      "slug": "api-uiuihao-com",
      "in": 2.0,
      "out": 6.0,
+     "rate": 1.0
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 2.0003,
+     "out": 6.0009,
      "rate": 1.0
     },
     {
@@ -3539,24 +3565,6 @@
    "bench": null
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": {
-    "in": 0.28,
-    "out": 0.84,
-    "rate": 0.14
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
-   "bench": null
-  },
-  {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
    "tier": "S",
@@ -3569,6 +3577,16 @@
    "invoice_note": "开票仅支持国外 Invoice",
    "refund": null,
    "bench": null
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "tier": "B",
+   "price": {
+    "in": 0.28,
+    "out": 0.84,
+    "rate": 0.14
+   }
   },
   {
    "name": "悟空API",
@@ -3789,17 +3807,7 @@
     "out": 3.0,
     "rate": 0.5
    }
-  },
-  {
-   "name": "RightCode",
-   "slug": "right-codes",
-   "tier": "B",
-   "price": {
-    "in": 0.2,
-    "out": 0.6,
-    "rate": 0.1
-   }
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

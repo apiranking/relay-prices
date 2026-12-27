@@ -1985,6 +1985,12 @@
    "model": "Claude Opus 5.6"
   },
   {
+   "name": "Yili API",
+   "slug": "api-yili-top",
+   "rate": 1.867,
+   "model": "Claude Opus 5.6"
+  },
+  {
    "name": "CoreCode",
    "slug": "corecode-live",
    "rate": 1.9,
@@ -2103,12 +2109,6 @@
    "slug": "uniapi-ai",
    "rate": 3.334,
    "model": "Claude Opus 5.6"
-  },
-  {
-   "name": "corealgos",
-   "slug": "corealgos",
-   "rate": 3.334,
-   "model": "Claude Fable 5.2"
   },
   {
    "name": "hiapi",
@@ -4529,6 +4529,13 @@
      "rate": 1.867
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 7.4678,
+     "out": 37.3388,
+     "rate": 1.867
+    },
+    {
      "name": "ZeroCode",
      "slug": "zerocode-sbs",
      "in": 7.5,
@@ -6747,6 +6754,13 @@
      "rate": 1.814
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 14.9355,
+     "out": 74.6777,
+     "rate": 1.867
+    },
+    {
      "name": "APINebula",
      "slug": "apinebula-com",
      "in": 15.2,
@@ -6973,13 +6987,6 @@
     {
      "name": "UniAPI",
      "slug": "uniapi-ai",
-     "in": 26.6706,
-     "out": 133.353,
-     "rate": 3.334
-    },
-    {
-     "name": "corealgos",
-     "slug": "corealgos",
      "in": 26.6706,
      "out": 133.353,
      "rate": 3.334
@@ -9119,6 +9126,13 @@
      "rate": 1.867
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 3.7339,
+     "out": 18.6694,
+     "rate": 1.867
+    },
+    {
      "name": "CoreCode",
      "slug": "corecode-live",
      "in": 3.8,
@@ -9460,7 +9474,7 @@
    "model_key": "claude-haiku-5-5",
    "price_slug": "claude-haiku-5-5",
    "label": "Claude Haiku 5.5",
-   "median_rate": 0.775,
+   "median_rate": 0.8,
    "own_page": true,
    "current": true,
    "official_in": 0.1,
@@ -11024,6 +11038,13 @@
     {
      "name": "Runapi",
      "slug": "runapi-to",
+     "in": 0.8668,
+     "out": 4.334,
+     "rate": 8.668
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
      "in": 0.8668,
      "out": 4.334,
      "rate": 8.668
@@ -13334,6 +13355,13 @@
     {
      "name": "OmniaKey",
      "slug": "omniakey",
+     "in": 7.4678,
+     "out": 37.3388,
+     "rate": 1.867
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
      "in": 7.4678,
      "out": 37.3388,
      "rate": 1.867
@@ -15652,6 +15680,13 @@
      "cache_x": "2倍"
     },
     {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 3.7339,
+     "out": 18.6694,
+     "rate": 1.867
+    },
+    {
      "name": "CoreCode",
      "slug": "corecode-live",
      "in": 3.8,
@@ -17473,13 +17508,6 @@
      "rate": 3.334
     },
     {
-     "name": "corealgos",
-     "slug": "corealgos",
-     "in": 33.3383,
-     "out": 166.6912,
-     "rate": 3.334
-    },
-    {
      "name": "HZLinkAPI",
      "slug": "hzlinkapi-com",
      "in": 35.0,
@@ -19263,13 +19291,6 @@
      "rate": 3.334
     },
     {
-     "name": "corealgos",
-     "slug": "corealgos",
-     "in": 16.6691,
-     "out": 83.3456,
-     "rate": 3.334
-    },
-    {
      "name": "yinli",
      "slug": "yinli",
      "in": 17.5,
@@ -20067,13 +20088,6 @@
      "rate": 3.334
     },
     {
-     "name": "corealgos",
-     "slug": "corealgos",
-     "in": 16.6691,
-     "out": 83.3456,
-     "rate": 3.334
-    },
-    {
      "name": "yinli",
      "slug": "yinli",
      "in": 17.5,
@@ -20689,13 +20703,6 @@
      "rate": 3.334
     },
     {
-     "name": "corealgos",
-     "slug": "corealgos",
-     "in": 33.3383,
-     "out": 166.6912,
-     "rate": 3.334
-    },
-    {
      "name": "yinli",
      "slug": "yinli",
      "in": 35.0,
@@ -20764,7 +20771,7 @@
    "model_key": "claude-sonnet-5",
    "price_slug": "claude-sonnet-5",
    "label": "Claude Sonnet 5",
-   "median_rate": 0.7,
+   "median_rate": 0.683,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -21199,13 +21206,6 @@
      "rate": 2.0
     },
     {
-     "name": "corealgos",
-     "slug": "corealgos",
-     "in": 6.6677,
-     "out": 33.3383,
-     "rate": 3.334
-    },
-    {
      "name": "Muxueai API",
      "slug": "muxueai-pro",
      "in": 10.0,
@@ -21453,31 +21453,6 @@
    }
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "tier": "S",
-   "price": {
-    "in": 0.56,
-    "out": 2.8,
-    "rate": 0.14
-   },
-   "water": "模型为真",
-   "anomaly": null,
-   "min_topup": "¥1",
-   "bonus": null,
-   "invoice": "no",
-   "invoice_note": null,
-   "refund": "48小时内可退",
-   "bench": {
-    "model": "Claude Opus 5.6",
-    "billing": "完全对得上",
-    "billing_color": "good",
-    "cache": "缓存优秀",
-    "cache_color": "good",
-    "wait_s": 6.5
-   }
-  },
-  {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
    "tier": "S",
@@ -21500,6 +21475,16 @@
     "cache": "缓存优秀",
     "cache_color": "good",
     "wait_s": 1.9
+   }
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "tier": "B",
+   "price": {
+    "in": 0.56,
+    "out": 2.8,
+    "rate": 0.14
    }
   },
   {
@@ -21741,16 +21726,6 @@
     "out": 24.0,
     "rate": 1.2
    }
-  },
-  {
-   "name": "Kun-Api",
-   "slug": "kunkun666-com",
-   "tier": "B",
-   "price": {
-    "in": 0.12,
-    "out": 0.6,
-    "rate": 0.03
-   }
   }
  ],
  "bench": [
@@ -21825,16 +21800,6 @@
    "wait_s": 4.9
   },
   {
-   "name": "BMCCA",
-   "slug": "cca-maya-today",
-   "model": "Claude Opus 5.6",
-   "cache": "缓存优秀",
-   "billing": "完全对得上",
-   "cache_color": "good",
-   "billing_color": "good",
-   "wait_s": 6.5
-  },
-  {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
    "model": "Claude Opus 5.6",
@@ -21843,6 +21808,16 @@
    "cache_color": "good",
    "billing_color": "good",
    "wait_s": 1.9
+  },
+  {
+   "name": "BMCCA",
+   "slug": "cca-maya-today",
+   "model": "Claude Opus 5.6",
+   "cache": "缓存优秀",
+   "billing": "完全对得上",
+   "cache_color": "good",
+   "billing_color": "good",
+   "wait_s": 6.5
   },
   {
    "name": "boxying",
@@ -21975,5 +21950,5 @@
    "wait_s": 5.9
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
