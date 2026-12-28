@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 215,
+ "site_count": 214,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -1015,12 +1015,6 @@
   {
    "name": "Uiuihao API",
    "slug": "api-uiuihao-com",
-   "rate": 1.0,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "Yili API",
-   "slug": "api-yili-top",
    "rate": 1.0,
    "model": "Grok 4.7"
   },
@@ -2491,13 +2485,6 @@
      "rate": 1.0
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 2.0003,
-     "out": 6.0009,
-     "rate": 1.0
-    },
-    {
      "name": "小水管",
      "slug": "pie-xian-com",
      "in": 2.0,
@@ -3809,5 +3796,5 @@
    }
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

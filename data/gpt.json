@@ -1,6 +1,6 @@
 {
  "vendor": "GPT",
- "site_count": 416,
+ "site_count": 414,
  "min_rate": 0.0,
  "median_rate": 0.12,
  "sites": [
@@ -721,12 +721,6 @@
   {
    "name": "旋转智能｜Radius to Core",
    "slug": "rtoc-cc",
-   "rate": 0.064,
-   "model": "GPT-5.6 Terra"
-  },
-  {
-   "name": "罗非鱼 API",
-   "slug": "lfyapi-cn",
    "rate": 0.064,
    "model": "GPT-5.6 Terra"
   },
@@ -2309,12 +2303,6 @@
    "model": "GPT-6 Luna"
   },
   {
-   "name": "Yili API",
-   "slug": "api-yili-top",
-   "rate": 1.494,
-   "model": "GPT-5.6 Terra"
-  },
-  {
    "name": "Hyperapi",
    "slug": "hyperapi-cc",
    "rate": 1.5,
@@ -3111,13 +3099,6 @@
     {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
-     "in": 0.16,
-     "out": 0.8,
-     "rate": 0.08
-    },
-    {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
      "in": 0.16,
      "out": 0.8,
      "rate": 0.08
@@ -5026,7 +5007,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.175,
+   "median_rate": 0.177,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -6137,13 +6118,6 @@
      "slug": "sssscc-cc",
      "in": 1.2,
      "out": 5.9999,
-     "rate": 0.15
-    },
-    {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 1.2,
-     "out": 6.0,
      "rate": 0.15
     },
     {
@@ -10148,13 +10122,6 @@
      "rate": 0.064
     },
     {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 0.16,
-     "out": 1.12,
-     "rate": 0.064
-    },
-    {
      "name": "观天",
      "slug": "guantian-vip",
      "in": 0.16,
@@ -11700,13 +11667,6 @@
      "in": 3.3338,
      "out": 20.0029,
      "rate": 1.334
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 3.7339,
-     "out": 29.8711,
-     "rate": 1.494
     },
     {
      "name": "12API",
@@ -20692,5 +20652,5 @@
    }
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

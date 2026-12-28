@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 365,
+ "site_count": 364,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -565,12 +565,6 @@
   {
    "name": "旋转智能｜Radius to Core",
    "slug": "rtoc-cc",
-   "rate": 0.08,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "罗非鱼 API",
-   "slug": "lfyapi-cn",
    "rate": 0.08,
    "model": "GPT-6.2 Sol"
   },
@@ -2810,13 +2804,6 @@
      "rate": 0.08
     },
     {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 0.16,
-     "out": 0.8,
-     "rate": 0.08
-    },
-    {
      "name": "Tokence API",
      "slug": "ai-tokence-co",
      "in": 0.1644,
@@ -4720,7 +4707,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.175,
+   "median_rate": 0.177,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -5831,13 +5818,6 @@
      "slug": "sssscc-cc",
      "in": 1.2,
      "out": 5.9999,
-     "rate": 0.15
-    },
-    {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 1.2,
-     "out": 6.0,
      "rate": 0.15
     },
     {
@@ -7532,5 +7512,5 @@
    }
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

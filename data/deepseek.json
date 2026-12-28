@@ -1,8 +1,8 @@
 {
  "vendor": "DeepSeek",
- "site_count": 233,
+ "site_count": 230,
  "min_rate": 0.001,
- "median_rate": 0.2,
+ "median_rate": 0.22,
  "sites": [
   {
    "name": "高效中转站",
@@ -218,12 +218,6 @@
    "name": "程序集科技API",
    "slug": "chengxuji-space",
    "rate": 0.037,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
-   "name": "罗非鱼 API",
-   "slug": "lfyapi-cn",
-   "rate": 0.04,
    "model": "DeepSeek V4.1 Flash"
   },
   {
@@ -620,12 +614,6 @@
    "name": "BOYOND API",
    "slug": "rnapi-hair",
    "rate": 0.175,
-   "model": "DeepSeek V4 Pro"
-  },
-  {
-   "name": "星空API",
-   "slug": "inxk-com",
-   "rate": 0.195,
    "model": "DeepSeek V4 Pro"
   },
   {
@@ -1307,12 +1295,6 @@
    "model": "DeepSeek V4.1 Flash"
   },
   {
-   "name": "Yili API",
-   "slug": "api-yili-top",
-   "rate": 1.296,
-   "model": "DeepSeek V4.1 Flash"
-  },
-  {
    "name": "ZZ OneAPI Console",
    "slug": "zzone-cc-cd",
    "rate": 1.734,
@@ -1652,13 +1634,6 @@
      "in": 0.075,
      "out": 0.3,
      "rate": 0.037
-    },
-    {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 0.08,
-     "out": 0.32,
-     "rate": 0.04
     },
     {
      "name": "星火API",
@@ -2183,13 +2158,6 @@
      "slug": "gensoukyou-xyz",
      "in": 0.4,
      "out": 0.8,
-     "rate": 0.2
-    },
-    {
-     "name": "星空API",
-     "slug": "inxk-com",
-     "in": 0.4001,
-     "out": 1.6002,
      "rate": 0.2
     },
     {
@@ -2922,13 +2890,6 @@
      "rate": 1.26
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 2.5909,
-     "out": 10.3634,
-     "rate": 1.296
-    },
-    {
      "name": "hiapi",
      "slug": "hiapi-ai",
      "in": 2.9338,
@@ -3053,7 +3014,7 @@
    "model_key": "deepseek-v4-pro",
    "price_slug": "deepseek-v4-pro",
    "label": "DeepSeek V4 Pro",
-   "median_rate": 0.247,
+   "median_rate": 0.25,
    "own_page": true,
    "current": false,
    "official_in": 9.0,
@@ -3241,13 +3202,6 @@
      "in": 0.3036,
      "out": 0.9108,
      "rate": 0.034
-    },
-    {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 0.3696,
-     "out": 1.1088,
-     "rate": 0.041
     },
     {
      "name": "Helstare",
@@ -3661,13 +3615,6 @@
      "in": 1.575,
      "out": 4.725,
      "rate": 0.175
-    },
-    {
-     "name": "星空API",
-     "slug": "inxk-com",
-     "in": 1.7603,
-     "out": 5.2808,
-     "rate": 0.195
     },
     {
      "name": "刀刀刀",
@@ -4296,13 +4243,6 @@
      "cache_x": "9倍"
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 11.6589,
-     "out": 34.9766,
-     "rate": 1.296
-    },
-    {
      "name": "球球Token",
      "slug": "qiuqiutoken-com",
      "in": 12.0,
@@ -4814,5 +4754,5 @@
    }
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

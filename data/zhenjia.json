@@ -1,11 +1,11 @@
 {
  "cases": [
   {
-   "model": "Claude Sonnet 5.5",
+   "model": "Claude Opus 5.5",
    "got": "Google Gemini"
   },
   {
-   "model": "Claude Opus 5.5",
+   "model": "Claude Sonnet 5.5",
    "got": "Google Gemini"
   },
   {
@@ -17,5 +17,5 @@
    "got": "Claude"
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-28"
 }

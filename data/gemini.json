@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 288,
+ "site_count": 286,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -809,12 +809,6 @@
    "model": "Gemini 3.8 Flash"
   },
   {
-   "name": "罗非鱼 API",
-   "slug": "lfyapi-cn",
-   "rate": 0.42,
-   "model": "Gemini Helium"
-  },
-  {
    "name": "WeiPang",
    "slug": "weipangai-com",
    "rate": 0.45,
@@ -1377,12 +1371,6 @@
    "slug": "bailili-api",
    "rate": 1.5,
    "model": "Gemini 4 Neon"
-  },
-  {
-   "name": "Yili API",
-   "slug": "api-yili-top",
-   "rate": 1.5,
-   "model": "Gemini 3.8 Flash"
   },
   {
    "name": "无限API",
@@ -2430,13 +2418,6 @@
      "in": 1.35,
      "out": 6.75,
      "rate": 0.45
-    },
-    {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 1.38,
-     "out": 6.9,
-     "rate": 0.46
     },
     {
      "name": "AiHao - AI智能体的加油站",
@@ -4377,13 +4358,6 @@
      "rate": 0.9
     },
     {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 3.68,
-     "out": 18.4,
-     "rate": 0.92
-    },
-    {
      "name": "AIAPI World",
      "slug": "aiapi-world",
      "in": 3.988,
@@ -4951,13 +4925,6 @@
      "rate": 2.667
     },
     {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 12.0018,
-     "out": 60.0089,
-     "rate": 3.0
-    },
-    {
      "name": "Mirgo",
      "slug": "mirgo-top",
      "in": 12.354,
@@ -5320,7 +5287,7 @@
    "model_key": "gemini-helium",
    "price_slug": "gemini-helium",
    "label": "Gemini Helium",
-   "median_rate": 0.54,
+   "median_rate": 0.545,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -5862,13 +5829,6 @@
     {
      "name": "Kedaya AI 中转站",
      "slug": "kedaya-ai",
-     "in": 0.63,
-     "out": 3.15,
-     "rate": 0.42
-    },
-    {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
      "in": 0.63,
      "out": 3.15,
      "rate": 0.42
@@ -6670,7 +6630,7 @@
    "model_key": "gemini-4-hydrogen",
    "price_slug": "gemini-4-hydrogen",
    "label": "Gemini 4 Hydrogen",
-   "median_rate": 0.54,
+   "median_rate": 0.545,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -7212,13 +7172,6 @@
     {
      "name": "Kedaya AI 中转站",
      "slug": "kedaya-ai",
-     "in": 0.63,
-     "out": 3.15,
-     "rate": 0.42
-    },
-    {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
      "in": 0.63,
      "out": 3.15,
      "rate": 0.42
@@ -8020,7 +7973,7 @@
    "model_key": "gemini-3.8-flash",
    "price_slug": "gemini-3-8-flash",
    "label": "Gemini 3.8 Flash",
-   "median_rate": 0.333,
+   "median_rate": 0.325,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -9097,13 +9050,6 @@
      "in": 2.0003,
      "out": 12.0018,
      "rate": 1.334
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 2.2503,
-     "out": 11.2517,
-     "rate": 1.5
     },
     {
      "name": "APIYI",
@@ -11479,13 +11425,6 @@
      "rate": 1.6
     },
     {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 6.4,
-     "out": 32.0,
-     "rate": 1.6
-    },
-    {
      "name": "佛爷API",
      "slug": "988665-xyz",
      "in": 6.6677,
@@ -11722,13 +11661,6 @@
      "in": 11.52,
      "out": 57.6,
      "rate": 2.88
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
-     "in": 12.0018,
-     "out": 60.0089,
-     "rate": 3.0
     },
     {
      "name": "SoleAPI",
@@ -13039,5 +12971,5 @@
    }
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

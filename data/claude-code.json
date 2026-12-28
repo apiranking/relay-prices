@@ -1,8 +1,8 @@
 {
  "vendor": "Claude Code",
- "site_count": 369,
+ "site_count": 367,
  "min_rate": 0.015,
- "median_rate": 0.467,
+ "median_rate": 0.461,
  "sites": [
   {
    "name": "MiloRouter",
@@ -1241,12 +1241,6 @@
    "model": "Claude Opus 5.6"
   },
   {
-   "name": "罗非鱼 API",
-   "slug": "lfyapi-cn",
-   "rate": 0.55,
-   "model": "Claude Opus 5.6"
-  },
-  {
    "name": "4Router",
    "slug": "4router-net",
    "rate": 0.6,
@@ -1879,12 +1873,6 @@
   {
    "name": "OmniaKey",
    "slug": "omniakey",
-   "rate": 1.867,
-   "model": "Claude Opus 5.6"
-  },
-  {
-   "name": "Yili API",
-   "slug": "api-yili-top",
    "rate": 1.867,
    "model": "Claude Opus 5.6"
   },
@@ -3639,13 +3627,6 @@
      "rate": 0.55
     },
     {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 2.2,
-     "out": 11.0,
-     "rate": 0.55
-    },
-    {
      "name": "4Router",
      "slug": "4router-net",
      "in": 2.4,
@@ -4404,13 +4385,6 @@
     {
      "name": "OmniaKey",
      "slug": "omniakey",
-     "in": 7.4678,
-     "out": 37.3388,
-     "rate": 1.867
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
      "in": 7.4678,
      "out": 37.3388,
      "rate": 1.867
@@ -6039,13 +6013,6 @@
      "rate": 0.55
     },
     {
-     "name": "罗非鱼 API",
-     "slug": "lfyapi-cn",
-     "in": 1.1,
-     "out": 5.5,
-     "rate": 0.55
-    },
-    {
      "name": "4Router",
      "slug": "4router-net",
      "in": 1.2,
@@ -6713,13 +6680,6 @@
     {
      "name": "OmniaKey",
      "slug": "omniakey",
-     "in": 3.7339,
-     "out": 18.6694,
-     "rate": 1.867
-    },
-    {
-     "name": "Yili API",
-     "slug": "api-yili-top",
      "in": 3.7339,
      "out": 18.6694,
      "rate": 1.867
@@ -7756,5 +7716,5 @@
    }
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }
