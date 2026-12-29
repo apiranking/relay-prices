@@ -1,10 +1,10 @@
 {
- "site_count": 465,
+ "site_count": 462,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 389,
+   "count": 385,
    "rows": [
     {
      "name": "Prism API",
@@ -61,7 +61,7 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 417,
+   "count": 413,
    "rows": [
     {
      "name": "嘀嘀嘀 AI",
@@ -118,7 +118,7 @@
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 288,
+   "count": 285,
    "rows": [
     {
      "name": "BudgetAI",
@@ -175,7 +175,7 @@
   {
    "key": "grok",
    "label": "Grok",
-   "count": 214,
+   "count": 211,
    "rows": [
     {
      "name": "TVTAPI",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 231,
+   "count": 232,
    "rows": [
     {
      "name": "高效中转站",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

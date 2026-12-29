@@ -1,6 +1,6 @@
 {
  "vendor": "GPT",
- "site_count": 414,
+ "site_count": 410,
  "min_rate": 0.0,
  "median_rate": 0.12,
  "sites": [
@@ -725,6 +725,12 @@
    "model": "GPT-5.6 Terra"
   },
   {
+   "name": "罗非鱼 API",
+   "slug": "lfyapi-cn",
+   "rate": 0.064,
+   "model": "GPT-5.6 Terra"
+  },
+  {
    "name": "观天",
    "slug": "guantian-vip",
    "rate": 0.064,
@@ -887,12 +893,6 @@
    "model": "GPT-5.6 Terra"
   },
   {
-   "name": "RightCode",
-   "slug": "right-codes",
-   "rate": 0.08,
-   "model": "GPT-6 Luna"
-  },
-  {
    "name": "UNIKEY",
    "slug": "getunikey-ai",
    "rate": 0.08,
@@ -939,12 +939,6 @@
    "slug": "codexapis-com",
    "rate": 0.08,
    "model": "GPT-5.6 Terra"
-  },
-  {
-   "name": "合租 Ink",
-   "slug": "hezu-ink",
-   "rate": 0.08,
-   "model": "GPT-6.2 Sol"
   },
   {
    "name": "土豆",
@@ -1071,12 +1065,6 @@
    "slug": "hohocode-ai",
    "rate": 0.1,
    "model": "GPT-6.3 Astra"
-  },
-  {
-   "name": "Rehdasu API",
-   "slug": "rehdasu-cn",
-   "rate": 0.1,
-   "model": "GPT-6.2 Sol"
   },
   {
    "name": "SparkCode",
@@ -1417,12 +1405,6 @@
   {
    "name": "97api",
    "slug": "97api-com",
-   "rate": 0.16,
-   "model": "GPT-5.6 Terra"
-  },
-  {
-   "name": "API SPACE",
-   "slug": "apispace-top",
    "rate": 0.16,
    "model": "GPT-5.6 Terra"
   },
@@ -1925,12 +1907,6 @@
    "model": "GPT-6 Luna"
   },
   {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "rate": 0.404,
-   "model": "GPT-5.6 Terra"
-  },
-  {
    "name": "YCY API",
    "slug": "ycyapi-cn",
    "rate": 0.427,
@@ -2255,12 +2231,6 @@
    "model": "GPT-5.6 Terra"
   },
   {
-   "name": "OhMyGPT",
-   "slug": "x-dogenet-win",
-   "rate": 1.1,
-   "model": "GPT-5.5"
-  },
-  {
    "name": "AIsa",
    "slug": "aisa-one",
    "rate": 1.334,
@@ -2301,6 +2271,12 @@
    "slug": "api-airforce",
    "rate": 1.467,
    "model": "GPT-6 Luna"
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
+   "rate": 1.494,
+   "model": "GPT-5.6 Terra"
   },
   {
    "name": "Hyperapi",
@@ -3083,13 +3059,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.16,
-     "out": 0.8,
-     "rate": 0.08
-    },
-    {
      "name": "悟空API",
      "slug": "wukong-support",
      "in": 0.16,
@@ -3099,6 +3068,13 @@
     {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
+     "in": 0.16,
+     "out": 0.8,
+     "rate": 0.08
+    },
+    {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
      "in": 0.16,
      "out": 0.8,
      "rate": 0.08
@@ -3260,13 +3236,6 @@
     {
      "name": "Pipio",
      "slug": "pipio-io",
-     "in": 0.2,
-     "out": 1.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
      "in": 0.2,
      "out": 1.0,
      "rate": 0.1
@@ -4155,13 +4124,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 0.8,
@@ -4456,13 +4418,6 @@
      "rate": 0.75
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.5065,
-     "out": 7.5326,
-     "rate": 0.753
-    },
-    {
      "name": "元衡 API",
      "slug": "meta-api-vip",
      "in": 1.518,
@@ -4750,13 +4705,6 @@
      "rate": 1.825
     },
     {
-     "name": "API SPACE",
-     "slug": "apispace-top",
-     "in": 4.0,
-     "out": 15.0,
-     "rate": 2.0
-    },
-    {
      "name": "Code Go",
      "slug": "codegoai-com",
      "in": 4.0006,
@@ -5007,7 +4955,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.177,
+   "median_rate": 0.172,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -5638,13 +5586,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.64,
-     "out": 3.2,
-     "rate": 0.08
-    },
-    {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
      "in": 0.64,
@@ -5836,13 +5777,6 @@
     {
      "name": "Pipio",
      "slug": "pipio-io",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
      "in": 0.8,
      "out": 4.0,
      "rate": 0.1
@@ -6118,6 +6052,13 @@
      "slug": "sssscc-cc",
      "in": 1.2,
      "out": 5.9999,
+     "rate": 0.15
+    },
+    {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
+     "in": 1.2,
+     "out": 6.0,
      "rate": 0.15
     },
     {
@@ -6646,13 +6587,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 3.2,
-     "out": 16.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 3.2,
@@ -6697,13 +6631,6 @@
     {
      "name": "4Router",
      "slug": "4router-net",
-     "in": 4.0,
-     "out": 20.0,
-     "rate": 0.5
-    },
-    {
-     "name": "API SPACE",
-     "slug": "apispace-top",
      "in": 4.0,
      "out": 20.0,
      "rate": 0.5
@@ -6763,13 +6690,6 @@
      "in": 4.0,
      "out": 20.0,
      "rate": 0.5
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 4.0409,
-     "out": 20.2044,
-     "rate": 0.505
     },
     {
      "name": "YCY API",
@@ -7891,13 +7811,6 @@
      "rate": 0.08
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.04,
-     "out": 0.06,
-     "rate": 0.08
-    },
-    {
      "name": "UNIKEY",
      "slug": "getunikey-ai",
      "in": 0.04,
@@ -7914,13 +7827,6 @@
     {
      "name": "云影 API",
      "slug": "yyapi-cloud",
-     "in": 0.04,
-     "out": 0.06,
-     "rate": 0.08
-    },
-    {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
      "in": 0.04,
      "out": 0.06,
      "rate": 0.08
@@ -8021,13 +7927,6 @@
      "slug": "omini-ominiapi-top",
      "in": 0.05,
      "out": 0.25,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.05,
-     "out": 0.075,
      "rate": 0.1
     },
     {
@@ -8794,13 +8693,6 @@
      "rate": 1.0
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 0.5049,
-     "out": 3.0293,
-     "rate": 1.01
-    },
-    {
      "name": "APIB",
      "slug": "apib-ai",
      "in": 0.5334,
@@ -9129,13 +9021,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.4,
-     "out": 2.4,
-     "rate": 0.08
-    },
-    {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
      "in": 0.425,
@@ -9161,13 +9046,6 @@
      "slug": "aiapi-world",
      "in": 0.4985,
      "out": 2.9912,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.5,
-     "out": 3.0,
      "rate": 0.1
     },
     {
@@ -9388,13 +9266,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 2.0,
-     "out": 12.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 2.0,
@@ -9463,13 +9334,6 @@
      "in": 3.7506,
      "out": 22.5033,
      "rate": 0.75
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 3.7663,
-     "out": 22.5977,
-     "rate": 0.753
     },
     {
      "name": "GPT Agent",
@@ -9589,7 +9453,7 @@
    "model_key": "gpt-5.6-terra",
    "price_slug": "gpt-5-6-terra",
    "label": "GPT-5.6 Terra",
-   "median_rate": 0.138,
+   "median_rate": 0.136,
    "own_page": true,
    "current": false,
    "official_in": 2.5,
@@ -10122,6 +9986,13 @@
      "rate": 0.064
     },
     {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
+     "in": 0.16,
+     "out": 1.12,
+     "rate": 0.064
+    },
+    {
      "name": "观天",
      "slug": "guantian-vip",
      "in": 0.16,
@@ -10353,13 +10224,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.2,
-     "out": 1.2,
-     "rate": 0.08
-    },
-    {
      "name": "土豆",
      "slug": "2dou-net",
      "in": 0.2,
@@ -10504,13 +10368,6 @@
      "slug": "bytecatcode-org",
      "in": 0.25,
      "out": 2.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.25,
-     "out": 1.5,
      "rate": 0.1
     },
     {
@@ -10810,13 +10667,6 @@
     {
      "name": "97api",
      "slug": "97api-com",
-     "in": 0.4,
-     "out": 2.4,
-     "rate": 0.16
-    },
-    {
-     "name": "API SPACE",
-     "slug": "apispace-top",
      "in": 0.4,
      "out": 2.4,
      "rate": 0.16
@@ -11228,13 +11078,6 @@
      "rate": 0.32
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.8,
-     "out": 4.8,
-     "rate": 0.32
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 0.8,
@@ -11345,13 +11188,6 @@
      "in": 1.0,
      "out": 6.0,
      "rate": 0.4
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.0098,
-     "out": 6.0586,
-     "rate": 0.404
     },
     {
      "name": "YCY API",
@@ -11667,6 +11503,13 @@
      "in": 3.3338,
      "out": 20.0029,
      "rate": 1.334
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 3.7339,
+     "out": 29.8711,
+     "rate": 1.494
     },
     {
      "name": "12API",
@@ -12446,13 +12289,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.64,
-     "out": 3.2,
-     "rate": 0.08
-    },
-    {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
      "in": 0.64,
@@ -12630,13 +12466,6 @@
     {
      "name": "Pipio",
      "slug": "pipio-io",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
      "in": 0.8,
      "out": 4.0,
      "rate": 0.1
@@ -13308,13 +13137,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 3.2,
-     "out": 16.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 3.2,
@@ -13361,13 +13183,6 @@
      "slug": "4router-net",
      "in": 4.0,
      "out": 20.0,
-     "rate": 0.5
-    },
-    {
-     "name": "API SPACE",
-     "slug": "apispace-top",
-     "in": 4.0,
-     "out": 15.0,
      "rate": 0.5
     },
     {
@@ -13418,13 +13233,6 @@
      "in": 4.0,
      "out": 20.0,
      "rate": 0.5
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 4.0409,
-     "out": 20.2044,
-     "rate": 0.505
     },
     {
      "name": "YCY API",
@@ -14378,13 +14186,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.4,
-     "out": 2.4,
-     "rate": 0.08
-    },
-    {
      "name": "土豆",
      "slug": "2dou-net",
      "in": 0.4,
@@ -14499,13 +14300,6 @@
     {
      "name": "DunDun  吨吨",
      "slug": "dunduntoken-com",
-     "in": 0.5,
-     "out": 3.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
      "in": 0.5,
      "out": 3.0,
      "rate": 0.1
@@ -14691,13 +14485,6 @@
      "in": 0.75,
      "out": 4.5,
      "rate": 0.15
-    },
-    {
-     "name": "API SPACE",
-     "slug": "apispace-top",
-     "in": 0.8,
-     "out": 4.8,
-     "rate": 0.16
     },
     {
      "name": "Rainbow Gate AI",
@@ -15176,13 +14963,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 2.0,
-     "out": 12.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 2.0,
@@ -15286,13 +15066,6 @@
      "in": 2.5,
      "out": 15.0,
      "rate": 0.5
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 2.5244,
-     "out": 15.1466,
-     "rate": 0.505
     },
     {
      "name": "ephone",
@@ -15524,13 +15297,6 @@
      "in": 5.0,
      "out": 30.0,
      "rate": 1.0
-    },
-    {
-     "name": "OhMyGPT",
-     "slug": "x-dogenet-win",
-     "in": 5.5,
-     "out": 33.0,
-     "rate": 1.1
     },
     {
      "name": "三头牛",
@@ -16120,13 +15886,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.16,
-     "out": 0.8,
-     "rate": 0.08
-    },
-    {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
      "in": 0.16,
@@ -16227,13 +15986,6 @@
     {
      "name": "Pipio",
      "slug": "pipio-io",
-     "in": 0.2,
-     "out": 1.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
      "in": 0.2,
      "out": 1.0,
      "rate": 0.1
@@ -16827,13 +16579,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 0.8,
@@ -17128,13 +16873,6 @@
      "in": 1.5,
      "out": 2.25,
      "rate": 0.75
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.5068,
-     "out": 7.5342,
-     "rate": 0.753
     },
     {
      "name": "元衡 API",
@@ -17913,13 +17651,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.08
-    },
-    {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
      "in": 0.8,
@@ -18062,13 +17793,6 @@
     {
      "name": "Pipio",
      "slug": "pipio-io",
-     "in": 1.0,
-     "out": 5.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
      "in": 1.0,
      "out": 5.0,
      "rate": 0.1
@@ -18592,13 +18316,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 4.0,
-     "out": 20.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 4.0,
@@ -18702,13 +18419,6 @@
      "in": 5.0,
      "out": 25.0,
      "rate": 0.5
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 5.0489,
-     "out": 25.2443,
-     "rate": 0.505
     },
     {
      "name": "YCY API",
@@ -19277,13 +18987,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.16,
-     "out": 0.8,
-     "rate": 0.08
-    },
-    {
      "name": "AI 搬运工",
      "slug": "aimover-cc",
      "in": 0.17,
@@ -19309,13 +19012,6 @@
      "slug": "aiapi-world",
      "in": 0.1994,
      "out": 0.997,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.2,
-     "out": 1.0,
      "rate": 0.1
     },
     {
@@ -19536,13 +19232,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 0.8,
@@ -19611,13 +19300,6 @@
      "in": 1.5002,
      "out": 7.5011,
      "rate": 0.75
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.5065,
-     "out": 7.5326,
-     "rate": 0.753
     },
     {
      "name": "GPT Agent",
@@ -19737,7 +19419,7 @@
    "model_key": "gpt-5.6-luna",
    "price_slug": "gpt-5-6-luna",
    "label": "GPT-5.6 Luna",
-   "median_rate": 0.25,
+   "median_rate": 0.275,
    "own_page": false,
    "current": false,
    "official_in": 1.0,
@@ -19836,22 +19518,8 @@
      "rate": 0.065
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.08,
-     "out": 0.48,
-     "rate": 0.08
-    },
-    {
      "name": "云影 API",
      "slug": "yyapi-cloud",
-     "in": 0.08,
-     "out": 0.48,
-     "rate": 0.08
-    },
-    {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
      "in": 0.08,
      "out": 0.48,
      "rate": 0.08
@@ -19875,13 +19543,6 @@
      "slug": "bytecatcode-org",
      "in": 0.1,
      "out": 0.8,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.1,
-     "out": 0.6,
      "rate": 0.1
     },
     {
@@ -20107,13 +19768,6 @@
      "in": 1.0,
      "out": 6.0,
      "rate": 1.0
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.0095,
-     "out": 6.0573,
-     "rate": 1.01
     },
     {
      "name": "Hyperapi",
@@ -20432,16 +20086,6 @@
    }
   },
   {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "tier": "B",
-   "price": {
-    "in": 1.51,
-    "out": 7.53,
-    "rate": 0.753
-   }
-  },
-  {
    "name": "SubRouter",
    "slug": "subrouter-ai",
    "tier": "B",
@@ -20652,5 +20296,5 @@
    }
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

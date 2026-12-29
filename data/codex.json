@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 364,
+ "site_count": 360,
  "min_rate": 0.005,
  "median_rate": 0.2,
  "sites": [
@@ -551,12 +551,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "合租 Ink",
-   "slug": "hezu-ink",
-   "rate": 0.08,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "悟空API",
    "slug": "wukong-support",
    "rate": 0.08,
@@ -565,6 +559,12 @@
   {
    "name": "旋转智能｜Radius to Core",
    "slug": "rtoc-cc",
+   "rate": 0.08,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "罗非鱼 API",
+   "slug": "lfyapi-cn",
    "rate": 0.08,
    "model": "GPT-6.2 Sol"
   },
@@ -751,12 +751,6 @@
   {
    "name": "Pipio",
    "slug": "pipio-io",
-   "rate": 0.1,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Rehdasu API",
-   "slug": "rehdasu-cn",
    "rate": 0.1,
    "model": "GPT-6.2 Sol"
   },
@@ -1493,12 +1487,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "RightCode",
-   "slug": "right-codes",
-   "rate": 0.4,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "SSSAICode",
    "slug": "sssaicode-com",
    "rate": 0.4,
@@ -1571,12 +1559,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "API SPACE",
-   "slug": "apispace-top",
-   "rate": 0.5,
-   "model": "GPT-6.3 Astra"
-  },
-  {
    "name": "Bailili API",
    "slug": "bailili-api",
    "rate": 0.5,
@@ -1647,12 +1629,6 @@
    "slug": "yh-m7ai-com",
    "rate": 0.5,
    "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "rate": 0.505,
-   "model": "GPT-6.3 Astra"
   },
   {
    "name": "YCY API",
@@ -2783,13 +2759,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.16,
-     "out": 0.8,
-     "rate": 0.08
-    },
-    {
      "name": "悟空API",
      "slug": "wukong-support",
      "in": 0.16,
@@ -2799,6 +2768,13 @@
     {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
+     "in": 0.16,
+     "out": 0.8,
+     "rate": 0.08
+    },
+    {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
      "in": 0.16,
      "out": 0.8,
      "rate": 0.08
@@ -2960,13 +2936,6 @@
     {
      "name": "Pipio",
      "slug": "pipio-io",
-     "in": 0.2,
-     "out": 1.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
      "in": 0.2,
      "out": 1.0,
      "rate": 0.1
@@ -3855,13 +3824,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 0.8,
@@ -4156,13 +4118,6 @@
      "rate": 0.75
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.5065,
-     "out": 7.5326,
-     "rate": 0.753
-    },
-    {
      "name": "元衡 API",
      "slug": "meta-api-vip",
      "in": 1.518,
@@ -4450,13 +4405,6 @@
      "rate": 1.825
     },
     {
-     "name": "API SPACE",
-     "slug": "apispace-top",
-     "in": 4.0,
-     "out": 15.0,
-     "rate": 2.0
-    },
-    {
      "name": "Code Go",
      "slug": "codegoai-com",
      "in": 4.0006,
@@ -4707,7 +4655,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.177,
+   "median_rate": 0.172,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -5338,13 +5286,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.64,
-     "out": 3.2,
-     "rate": 0.08
-    },
-    {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
      "in": 0.64,
@@ -5536,13 +5477,6 @@
     {
      "name": "Pipio",
      "slug": "pipio-io",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.1
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
      "in": 0.8,
      "out": 4.0,
      "rate": 0.1
@@ -5818,6 +5752,13 @@
      "slug": "sssscc-cc",
      "in": 1.2,
      "out": 5.9999,
+     "rate": 0.15
+    },
+    {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
+     "in": 1.2,
+     "out": 6.0,
      "rate": 0.15
     },
     {
@@ -6346,13 +6287,6 @@
      "rate": 0.4
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 3.2,
-     "out": 16.0,
-     "rate": 0.4
-    },
-    {
      "name": "SSSAICode",
      "slug": "sssaicode-com",
      "in": 3.2,
@@ -6397,13 +6331,6 @@
     {
      "name": "4Router",
      "slug": "4router-net",
-     "in": 4.0,
-     "out": 20.0,
-     "rate": 0.5
-    },
-    {
-     "name": "API SPACE",
-     "slug": "apispace-top",
      "in": 4.0,
      "out": 20.0,
      "rate": 0.5
@@ -6463,13 +6390,6 @@
      "in": 4.0,
      "out": 20.0,
      "rate": 0.5
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 4.0409,
-     "out": 20.2044,
-     "rate": 0.505
     },
     {
      "name": "YCY API",
@@ -7292,16 +7212,6 @@
    }
   },
   {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "tier": "B",
-   "price": {
-    "in": 1.51,
-    "out": 7.53,
-    "rate": 0.753
-   }
-  },
-  {
    "name": "SubRouter",
    "slug": "subrouter-ai",
    "tier": "B",
@@ -7512,5 +7422,5 @@
    }
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

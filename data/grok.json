@@ -1,6 +1,6 @@
 {
  "vendor": "Grok",
- "site_count": 214,
+ "site_count": 211,
  "min_rate": 0.001,
  "median_rate": 0.25,
  "sites": [
@@ -161,12 +161,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "合租 Ink",
-   "slug": "hezu-ink",
-   "rate": 0.08,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "Jasper",
    "slug": "yjs-im",
    "rate": 0.1,
@@ -181,12 +175,6 @@
   {
    "name": "OpenOx",
    "slug": "openox",
-   "rate": 0.1,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "RightCode",
-   "slug": "right-codes",
    "rate": 0.1,
    "model": "Grok 4.7"
   },
@@ -599,12 +587,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "API SPACE",
-   "slug": "apispace-top",
-   "rate": 0.24,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "API VibeCoding",
    "slug": "apiclaude-cc",
    "rate": 0.25,
@@ -947,12 +929,6 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "rate": 0.807,
-   "model": "Grok 4.7"
-  },
-  {
    "name": "Code Duo",
    "slug": "codeduo-ai",
    "rate": 0.84,
@@ -1015,6 +991,12 @@
   {
    "name": "Uiuihao API",
    "slug": "api-uiuihao-com",
+   "rate": 1.0,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
    "rate": 1.0,
    "model": "Grok 4.7"
   },
@@ -1484,13 +1466,6 @@
      "rate": 0.08
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.16,
-     "out": 0.48,
-     "rate": 0.08
-    },
-    {
      "name": "Jasper",
      "slug": "yjs-im",
      "in": 0.2,
@@ -1502,13 +1477,6 @@
      "slug": "openox",
      "in": 0.1998,
      "out": 0.5993,
-     "rate": 0.1
-    },
-    {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.2,
-     "out": 0.6,
      "rate": 0.1
     },
     {
@@ -1995,13 +1963,6 @@
      "rate": 0.22
     },
     {
-     "name": "API SPACE",
-     "slug": "apispace-top",
-     "in": 0.48,
-     "out": 0.96,
-     "rate": 0.24
-    },
-    {
      "name": "API VibeCoding",
      "slug": "apiclaude-cc",
      "in": 0.5,
@@ -2401,13 +2362,6 @@
      "rate": 0.8
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.6156,
-     "out": 4.8469,
-     "rate": 0.807
-    },
-    {
      "name": "Code Duo",
      "slug": "codeduo-ai",
      "in": 1.68,
@@ -2482,6 +2436,13 @@
      "slug": "api-uiuihao-com",
      "in": 2.0,
      "out": 6.0,
+     "rate": 1.0
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 2.0003,
+     "out": 6.0009,
      "rate": 1.0
     },
     {
@@ -2805,7 +2766,7 @@
    "model_key": "grok-4.5",
    "price_slug": "grok-4-5",
    "label": "Grok 4.5",
-   "median_rate": 0.4,
+   "median_rate": 0.45,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -2841,22 +2802,8 @@
      "rate": 0.06
     },
     {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.16,
-     "out": 0.48,
-     "rate": 0.08
-    },
-    {
      "name": "LantAPI",
      "slug": "gerlantapi",
-     "in": 0.2,
-     "out": 0.6,
-     "rate": 0.1
-    },
-    {
-     "name": "RightCode",
-     "slug": "right-codes",
      "in": 0.2,
      "out": 0.6,
      "rate": 0.1
@@ -3042,13 +2989,6 @@
      "in": 1.6,
      "out": 4.8,
      "rate": 0.8
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.615,
-     "out": 4.845,
-     "rate": 0.807
     },
     {
      "name": "Die Ge",
@@ -3119,7 +3059,7 @@
    "model_key": "grok-4.6",
    "price_slug": "grok-4-6",
    "label": "Grok 4.6",
-   "median_rate": 0.45,
+   "median_rate": 0.5,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -3153,20 +3093,6 @@
      "in": 0.12,
      "out": 0.36,
      "rate": 0.06
-    },
-    {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.16,
-     "out": 0.48,
-     "rate": 0.08
-    },
-    {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.2,
-     "out": 0.6,
-     "rate": 0.1
     },
     {
      "name": "xiaojing",
@@ -3349,13 +3275,6 @@
      "in": 1.6,
      "out": 4.8,
      "rate": 0.8
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.615,
-     "out": 4.845,
-     "rate": 0.807
     },
     {
      "name": "Die Ge",
@@ -3586,16 +3505,6 @@
    }
   },
   {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "tier": "B",
-   "price": {
-    "in": 1.62,
-    "out": 4.85,
-    "rate": 0.807
-   }
-  },
-  {
    "name": "黑黑",
    "slug": "heilovehei",
    "tier": "B",
@@ -3796,5 +3705,5 @@
    }
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

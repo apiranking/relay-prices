@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 286,
+ "site_count": 283,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -233,12 +233,6 @@
    "model": "Gemini 4 Neon"
   },
   {
-   "name": "API SPACE",
-   "slug": "apispace-top",
-   "rate": 0.15,
-   "model": "Gemini 3.8 Flash"
-  },
-  {
    "name": "Bot Compute Fabric",
    "slug": "botcf-com",
    "rate": 0.15,
@@ -277,12 +271,6 @@
   {
    "name": "Openai_",
    "slug": "aiooapi-com",
-   "rate": 0.15,
-   "model": "Gemini 4 Neon"
-  },
-  {
-   "name": "Rehdasu API",
-   "slug": "rehdasu-cn",
    "rate": 0.15,
    "model": "Gemini 4 Neon"
   },
@@ -617,12 +605,6 @@
    "model": "Gemini 4 Neon"
   },
   {
-   "name": "RightCode",
-   "slug": "right-codes",
-   "rate": 0.3,
-   "model": "Gemini 4 Neon"
-  },
-  {
    "name": "Ruoli API",
    "slug": "ruoli-dev",
    "rate": 0.3,
@@ -807,6 +789,12 @@
    "slug": "zeusnorun-com",
    "rate": 0.412,
    "model": "Gemini 3.8 Flash"
+  },
+  {
+   "name": "罗非鱼 API",
+   "slug": "lfyapi-cn",
+   "rate": 0.42,
+   "model": "Gemini Helium"
   },
   {
    "name": "WeiPang",
@@ -1133,12 +1121,6 @@
    "model": "Gemini 4 Neon"
   },
   {
-   "name": "OhMyGPT",
-   "slug": "x-dogenet-win",
-   "rate": 0.9,
-   "model": "Gemini 4 Neon"
-  },
-  {
    "name": "二道贩子API",
    "slug": "middleman-asia",
    "rate": 0.9,
@@ -1319,12 +1301,6 @@
    "model": "Gemini 3.8 Flash"
   },
   {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "rate": 1.262,
-   "model": "Gemini 4 Neon"
-  },
-  {
    "name": "ZZ OneAPI Console",
    "slug": "zzone-cc-cd",
    "rate": 1.3,
@@ -1371,6 +1347,12 @@
    "slug": "bailili-api",
    "rate": 1.5,
    "model": "Gemini 4 Neon"
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
+   "rate": 1.5,
+   "model": "Gemini 3.8 Flash"
   },
   {
    "name": "无限API",
@@ -1958,13 +1940,6 @@
      "rate": 0.15
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.45,
-     "out": 2.25,
-     "rate": 0.15
-    },
-    {
      "name": "TK API",
      "slug": "tkapi-cc-cd",
      "in": 0.45,
@@ -2224,13 +2199,6 @@
      "rate": 0.3
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.9,
-     "out": 4.5,
-     "rate": 0.3
-    },
-    {
      "name": "Ruoli API",
      "slug": "ruoli-dev",
      "in": 0.9,
@@ -2418,6 +2386,13 @@
      "in": 1.35,
      "out": 6.75,
      "rate": 0.45
+    },
+    {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
+     "in": 1.38,
+     "out": 6.9,
+     "rate": 0.46
     },
     {
      "name": "AiHao - AI智能体的加油站",
@@ -2896,13 +2871,6 @@
      "rate": 0.9
     },
     {
-     "name": "OhMyGPT",
-     "slug": "x-dogenet-win",
-     "in": 2.7,
-     "out": 13.5,
-     "rate": 0.9
-    },
-    {
      "name": "AIAPI World",
      "slug": "aiapi-world",
      "in": 3.0009,
@@ -3118,13 +3086,6 @@
      "in": 3.75,
      "out": 18.75,
      "rate": 1.25
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 3.7873,
-     "out": 18.9365,
-     "rate": 1.262
     },
     {
      "name": "维塔斯 AI",
@@ -3721,13 +3682,6 @@
      "rate": 0.137
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.15
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.72,
@@ -4148,13 +4102,6 @@
      "rate": 0.6
     },
     {
-     "name": "API SPACE",
-     "slug": "apispace-top",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.6
-    },
-    {
      "name": "DasuAPI",
      "slug": "dasuapi-com",
      "in": 2.4,
@@ -4171,13 +4118,6 @@
     {
      "name": "RelayCat",
      "slug": "relaycat-best",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.6
-    },
-    {
-     "name": "RightCode",
-     "slug": "right-codes",
      "in": 2.4,
      "out": 12.0,
      "rate": 0.6
@@ -4351,11 +4291,11 @@
      "rate": 0.9
     },
     {
-     "name": "OhMyGPT",
-     "slug": "x-dogenet-win",
-     "in": 3.6,
-     "out": 18.0,
-     "rate": 0.9
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
+     "in": 3.68,
+     "out": 18.4,
+     "rate": 0.92
     },
     {
      "name": "AIAPI World",
@@ -4890,13 +4830,6 @@
      "rate": 2.52
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 10.0968,
-     "out": 50.4839,
-     "rate": 2.524
-    },
-    {
      "name": "api.68886868.xyz",
      "slug": "api-68886868-xyz",
      "in": 10.4015,
@@ -4923,6 +4856,13 @@
      "in": 10.6682,
      "out": 53.3412,
      "rate": 2.667
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 12.0018,
+     "out": 60.0089,
+     "rate": 3.0
     },
     {
      "name": "Mirgo",
@@ -5287,7 +5227,7 @@
    "model_key": "gemini-helium",
    "price_slug": "gemini-helium",
    "label": "Gemini Helium",
-   "median_rate": 0.545,
+   "median_rate": 0.54,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -5715,13 +5655,6 @@
      "rate": 0.3
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.45,
-     "out": 2.25,
-     "rate": 0.3
-    },
-    {
      "name": "Tokeness",
      "slug": "tokeness-ai",
      "in": 0.45,
@@ -5829,6 +5762,13 @@
     {
      "name": "Kedaya AI 中转站",
      "slug": "kedaya-ai",
+     "in": 0.63,
+     "out": 3.15,
+     "rate": 0.42
+    },
+    {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
      "in": 0.63,
      "out": 3.15,
      "rate": 0.42
@@ -6317,13 +6257,6 @@
      "rate": 1.26
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.8937,
-     "out": 9.4683,
-     "rate": 1.262
-    },
-    {
      "name": "维塔斯 AI",
      "slug": "aiwts-com",
      "in": 1.9999,
@@ -6630,7 +6563,7 @@
    "model_key": "gemini-4-hydrogen",
    "price_slug": "gemini-4-hydrogen",
    "label": "Gemini 4 Hydrogen",
-   "median_rate": 0.545,
+   "median_rate": 0.54,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -7058,13 +6991,6 @@
      "rate": 0.3
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.45,
-     "out": 2.25,
-     "rate": 0.3
-    },
-    {
      "name": "Tokeness",
      "slug": "tokeness-ai",
      "in": 0.45,
@@ -7172,6 +7098,13 @@
     {
      "name": "Kedaya AI 中转站",
      "slug": "kedaya-ai",
+     "in": 0.63,
+     "out": 3.15,
+     "rate": 0.42
+    },
+    {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
      "in": 0.63,
      "out": 3.15,
      "rate": 0.42
@@ -7660,13 +7593,6 @@
      "rate": 1.26
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.8937,
-     "out": 9.4683,
-     "rate": 1.262
-    },
-    {
      "name": "维塔斯 AI",
      "slug": "aiwts-com",
      "in": 2.0,
@@ -7973,7 +7899,7 @@
    "model_key": "gemini-3.8-flash",
    "price_slug": "gemini-3-8-flash",
    "label": "Gemini 3.8 Flash",
-   "median_rate": 0.325,
+   "median_rate": 0.34,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -8210,13 +8136,6 @@
      "in": 0.2188,
      "out": 1.0938,
      "rate": 0.146
-    },
-    {
-     "name": "API SPACE",
-     "slug": "apispace-top",
-     "in": 0.225,
-     "out": 1.125,
-     "rate": 0.15
     },
     {
      "name": "Bot Compute Fabric",
@@ -8557,13 +8476,6 @@
     {
      "name": "LinkAGI",
      "slug": "api-linktoagi-com",
-     "in": 0.45,
-     "out": 2.25,
-     "rate": 0.3
-    },
-    {
-     "name": "RightCode",
-     "slug": "right-codes",
      "in": 0.45,
      "out": 2.25,
      "rate": 0.3
@@ -9003,13 +8915,6 @@
      "rate": 1.26
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.8937,
-     "out": 9.4683,
-     "rate": 1.262
-    },
-    {
      "name": "ZZ OneAPI Console",
      "slug": "zzone-cc-cd",
      "in": 1.9503,
@@ -9050,6 +8955,13 @@
      "in": 2.0003,
      "out": 12.0018,
      "rate": 1.334
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 2.2503,
+     "out": 11.2517,
+     "rate": 1.5
     },
     {
      "name": "APIYI",
@@ -9294,13 +9206,6 @@
      "in": 0.274,
      "out": 1.644,
      "rate": 0.137
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.3,
-     "out": 1.8,
-     "rate": 0.15
     },
     {
      "name": "TK API",
@@ -9779,13 +9684,6 @@
      "rate": 0.6
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 1.2,
-     "out": 7.2,
-     "rate": 0.6
-    },
-    {
      "name": "哟词元",
      "slug": "yostoken-top",
      "in": 1.2,
@@ -9921,13 +9819,6 @@
     {
      "name": "537 AI",
      "slug": "537-ai-net",
-     "in": 1.8,
-     "out": 10.8,
-     "rate": 0.9
-    },
-    {
-     "name": "OhMyGPT",
-     "slug": "x-dogenet-win",
      "in": 1.8,
      "out": 10.8,
      "rate": 0.9
@@ -10248,13 +10139,6 @@
      "rate": 2.5
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 5.0489,
-     "out": 30.2932,
-     "rate": 2.524
-    },
-    {
      "name": "api.68886868.xyz",
      "slug": "api-68886868-xyz",
      "in": 5.2008,
@@ -10543,13 +10427,6 @@
     {
      "name": "Kedaya AI 中转站",
      "slug": "kedaya-ai",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.15
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
      "in": 0.6,
      "out": 3.0,
      "rate": 0.15
@@ -10976,22 +10853,8 @@
      "rate": 0.6
     },
     {
-     "name": "API SPACE",
-     "slug": "apispace-top",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.6
-    },
-    {
      "name": "DasuAPI",
      "slug": "dasuapi-com",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.6
-    },
-    {
-     "name": "RightCode",
-     "slug": "right-codes",
      "in": 2.4,
      "out": 12.0,
      "rate": 0.6
@@ -11139,13 +11002,6 @@
     {
      "name": "537 AI",
      "slug": "537-ai-net",
-     "in": 3.6,
-     "out": 18.0,
-     "rate": 0.9
-    },
-    {
-     "name": "OhMyGPT",
-     "slug": "x-dogenet-win",
      "in": 3.6,
      "out": 18.0,
      "rate": 0.9
@@ -11425,6 +11281,13 @@
      "rate": 1.6
     },
     {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
+     "in": 6.4,
+     "out": 32.0,
+     "rate": 1.6
+    },
+    {
      "name": "佛爷API",
      "slug": "988665-xyz",
      "in": 6.6677,
@@ -11621,13 +11484,6 @@
      "rate": 2.5
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 10.0968,
-     "out": 50.4839,
-     "rate": 2.524
-    },
-    {
      "name": "api.68886868.xyz",
      "slug": "api-68886868-xyz",
      "in": 10.4015,
@@ -11661,6 +11517,13 @@
      "in": 11.52,
      "out": 57.6,
      "rate": 2.88
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
+     "in": 12.0018,
+     "out": 60.0089,
+     "rate": 3.0
     },
     {
      "name": "SoleAPI",
@@ -12019,13 +11882,6 @@
      "rate": 0.137
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.225,
-     "out": 1.35,
-     "rate": 0.15
-    },
-    {
      "name": "deepkey",
      "slug": "deepkey-top",
      "in": 0.225,
@@ -12124,13 +11980,6 @@
      "rate": 0.5
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.9,
-     "out": 5.4,
-     "rate": 0.6
-    },
-    {
      "name": "旺旺中转站",
      "slug": "api-bbww-top",
      "in": 0.9,
@@ -12192,13 +12041,6 @@
      "in": 1.2,
      "out": 7.2,
      "rate": 0.8
-    },
-    {
-     "name": "OhMyGPT",
-     "slug": "x-dogenet-win",
-     "in": 1.35,
-     "out": 8.1,
-     "rate": 0.9
     },
     {
      "name": "AIAPI World",
@@ -12276,13 +12118,6 @@
      "in": 1.5,
      "out": 9.0,
      "rate": 1.0
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.8937,
-     "out": 11.3619,
-     "rate": 1.262
     },
     {
      "name": "GPTeam",
@@ -12515,13 +12350,6 @@
      "rate": 0.3
     },
     {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.45,
-     "out": 2.25,
-     "rate": 0.3
-    },
-    {
      "name": "APINebula",
      "slug": "apinebula-com",
      "in": 0.6,
@@ -12555,13 +12383,6 @@
      "in": 1.5,
      "out": 7.5,
      "rate": 1.0
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.8933,
-     "out": 9.4666,
-     "rate": 1.262
     },
     {
      "name": "OmniaKey",
@@ -12771,16 +12592,6 @@
    }
   },
   {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "tier": "B",
-   "price": {
-    "in": 3.79,
-    "out": 18.94,
-    "rate": 1.262
-   }
-  },
-  {
    "name": "SubRouter",
    "slug": "subrouter-ai",
    "tier": "B",
@@ -12971,5 +12782,5 @@
    }
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

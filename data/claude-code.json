@@ -1,8 +1,8 @@
 {
  "vendor": "Claude Code",
- "site_count": 367,
+ "site_count": 363,
  "min_rate": 0.015,
- "median_rate": 0.461,
+ "median_rate": 0.467,
  "sites": [
   {
    "name": "MiloRouter",
@@ -659,18 +659,6 @@
    "model": "Claude Opus 5.6"
   },
   {
-   "name": "Rehdasu API",
-   "slug": "rehdasu-cn",
-   "rate": 0.2,
-   "model": "Claude Sonnet 5.6"
-  },
-  {
-   "name": "RightCode",
-   "slug": "right-codes",
-   "rate": 0.2,
-   "model": "Claude Sonnet 5.6"
-  },
-  {
    "name": "Traxnode",
    "slug": "traxnode-com",
    "rate": 0.2,
@@ -741,12 +729,6 @@
    "slug": "dddai-dev",
    "rate": 0.23,
    "model": "Claude Opus 5.6"
-  },
-  {
-   "name": "合租 Ink",
-   "slug": "hezu-ink",
-   "rate": 0.233,
-   "model": "Claude Sonnet 5.6"
   },
   {
    "name": "AI Chat",
@@ -823,12 +805,6 @@
   {
    "name": "AI神鸡",
    "slug": "aishenji-top",
-   "rate": 0.3,
-   "model": "Claude Opus 5.6"
-  },
-  {
-   "name": "API SPACE",
-   "slug": "apispace-top",
    "rate": 0.3,
    "model": "Claude Opus 5.6"
   },
@@ -1241,6 +1217,12 @@
    "model": "Claude Opus 5.6"
   },
   {
+   "name": "罗非鱼 API",
+   "slug": "lfyapi-cn",
+   "rate": 0.55,
+   "model": "Claude Opus 5.6"
+  },
+  {
    "name": "4Router",
    "slug": "4router-net",
    "rate": 0.6,
@@ -1499,12 +1481,6 @@
    "model": "Claude Opus 5.6"
   },
   {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "rate": 0.959,
-   "model": "Claude Opus 5.6"
-  },
-  {
    "name": "AIAPI World",
    "slug": "aiapi-world",
    "rate": 0.996,
@@ -1616,12 +1592,6 @@
    "name": "PingCode",
    "slug": "pingcode",
    "rate": 1.05,
-   "model": "Claude Opus 5.6"
-  },
-  {
-   "name": "OhMyGPT",
-   "slug": "x-dogenet-win",
-   "rate": 1.1,
    "model": "Claude Opus 5.6"
   },
   {
@@ -1873,6 +1843,12 @@
   {
    "name": "OmniaKey",
    "slug": "omniakey",
+   "rate": 1.867,
+   "model": "Claude Opus 5.6"
+  },
+  {
+   "name": "Yili API",
+   "slug": "api-yili-top",
    "rate": 1.867,
    "model": "Claude Opus 5.6"
   },
@@ -3151,13 +3127,6 @@
      "rate": 0.3
     },
     {
-     "name": "API SPACE",
-     "slug": "apispace-top",
-     "in": 1.2,
-     "out": 6.0,
-     "rate": 0.3
-    },
-    {
      "name": "H API",
      "slug": "h-api",
      "in": 1.2,
@@ -3188,20 +3157,6 @@
     {
      "name": "RayinAPI",
      "slug": "rayinai-com",
-     "in": 1.2,
-     "out": 6.0,
-     "rate": 0.3
-    },
-    {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 1.2,
-     "out": 6.0,
-     "rate": 0.3
-    },
-    {
-     "name": "RightCode",
-     "slug": "right-codes",
      "in": 1.2,
      "out": 6.0,
      "rate": 0.3
@@ -3335,13 +3290,6 @@
     {
      "name": "云智AI-稳定可靠",
      "slug": "yzcld-com",
-     "in": 1.4,
-     "out": 7.0,
-     "rate": 0.35
-    },
-    {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
      "in": 1.4,
      "out": 7.0,
      "rate": 0.35
@@ -3622,6 +3570,13 @@
     {
      "name": "To-Tokens",
      "slug": "totokens-cc",
+     "in": 2.2,
+     "out": 11.0,
+     "rate": 0.55
+    },
+    {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
      "in": 2.2,
      "out": 11.0,
      "rate": 0.55
@@ -3921,13 +3876,6 @@
      "rate": 0.95
     },
     {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 3.8348,
-     "out": 19.1738,
-     "rate": 0.959
-    },
-    {
      "name": "AIAPI World",
      "slug": "aiapi-world",
      "in": 3.986,
@@ -4073,13 +4021,6 @@
      "in": 4.2,
      "out": 21.0,
      "rate": 1.05
-    },
-    {
-     "name": "OhMyGPT",
-     "slug": "x-dogenet-win",
-     "in": 4.4,
-     "out": 22.0,
-     "rate": 1.1
     },
     {
      "name": "BOYOND API",
@@ -4385,6 +4326,13 @@
     {
      "name": "OmniaKey",
      "slug": "omniakey",
+     "in": 7.4678,
+     "out": 37.3388,
+     "rate": 1.867
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
      "in": 7.4678,
      "out": 37.3388,
      "rate": 1.867
@@ -5481,20 +5429,6 @@
      "rate": 0.2
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.4,
-     "out": 2.0,
-     "rate": 0.2
-    },
-    {
-     "name": "RightCode",
-     "slug": "right-codes",
-     "in": 0.4,
-     "out": 2.0,
-     "rate": 0.2
-    },
-    {
      "name": "Yunbay",
      "slug": "yunbay-xyz",
      "in": 0.4,
@@ -5556,13 +5490,6 @@
      "in": 0.46,
      "out": 2.3,
      "rate": 0.23
-    },
-    {
-     "name": "合租 Ink",
-     "slug": "hezu-ink",
-     "in": 0.4666,
-     "out": 2.333,
-     "rate": 0.233
     },
     {
      "name": "Flux",
@@ -6013,6 +5940,13 @@
      "rate": 0.55
     },
     {
+     "name": "罗非鱼 API",
+     "slug": "lfyapi-cn",
+     "in": 1.1,
+     "out": 5.5,
+     "rate": 0.55
+    },
+    {
      "name": "4Router",
      "slug": "4router-net",
      "in": 1.2,
@@ -6284,13 +6218,6 @@
      "in": 1.9,
      "out": 9.5,
      "rate": 0.95
-    },
-    {
-     "name": "LMU AI · 灵眸",
-     "slug": "api-lmuai-com",
-     "in": 1.9174,
-     "out": 9.5869,
-     "rate": 0.959
     },
     {
      "name": "AIAPI World",
@@ -6680,6 +6607,13 @@
     {
      "name": "OmniaKey",
      "slug": "omniakey",
+     "in": 3.7339,
+     "out": 18.6694,
+     "rate": 1.867
+    },
+    {
+     "name": "Yili API",
+     "slug": "api-yili-top",
      "in": 3.7339,
      "out": 18.6694,
      "rate": 1.867
@@ -7196,7 +7130,7 @@
   },
   {
    "name": "RightCode",
-   "slug": "right-codes",
+   "slug": null,
    "model": "Claude Opus 5.6",
    "cache": "缓存优秀",
    "billing": "完全对得上",
@@ -7496,16 +7430,6 @@
    }
   },
   {
-   "name": "LMU AI · 灵眸",
-   "slug": "api-lmuai-com",
-   "tier": "B",
-   "price": {
-    "in": 3.83,
-    "out": 19.17,
-    "rate": 0.959
-   }
-  },
-  {
    "name": "SubRouter",
    "slug": "subrouter-ai",
    "tier": "B",
@@ -7716,5 +7640,5 @@
    }
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
