@@ -1,8 +1,8 @@
 {
  "vendor": "Grok",
- "site_count": 211,
+ "site_count": 232,
  "min_rate": 0.001,
- "median_rate": 0.25,
+ "median_rate": 0.269,
  "sites": [
   {
    "name": "TVTAPI",
@@ -269,8 +269,20 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "叙鸥·Xuo",
+   "slug": "api-xuo-cc",
+   "rate": 0.133,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "BMCCA",
    "slug": "cca-maya-today",
+   "rate": 0.14,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "CDKAPI",
+   "slug": "cdkapi-com",
    "rate": 0.14,
    "model": "Grok 4.7"
   },
@@ -284,6 +296,12 @@
    "name": "超稳API",
    "slug": "apiniuma-com",
    "rate": 0.147,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "API Token Route",
+   "slug": "apitokenroute-com",
+   "rate": 0.15,
    "model": "Grok 4.7"
   },
   {
@@ -319,6 +337,12 @@
   {
    "name": "Traxnode",
    "slug": "traxnode-com",
+   "rate": 0.15,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "Vexlune Hub",
+   "slug": "hub-vexlune-com",
    "rate": 0.15,
    "model": "Grok 4.7"
   },
@@ -368,6 +392,12 @@
    "name": "悟空API",
    "slug": "wukong-support",
    "rate": 0.15,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "悦语YueYu",
+   "slug": "api-yueyu-blog",
+   "rate": 0.154,
    "model": "Grok 4.7"
   },
   {
@@ -521,6 +551,18 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "小伴",
+   "slug": "yongxiaoban-com",
+   "rate": 0.2,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "方澄云AI",
+   "slug": "ai-fcynet-com",
+   "rate": 0.2,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "旋转智能｜Radius to Core",
    "slug": "rtoc-cc",
    "rate": 0.2,
@@ -584,6 +626,18 @@
    "name": "OtterAPI",
    "slug": "otterapi-top",
    "rate": 0.22,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "API SPACE",
+   "slug": "apispace-top",
+   "rate": 0.24,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "大灵",
+   "slug": "da0-top",
+   "rate": 0.24,
    "model": "Grok 4.7"
   },
   {
@@ -659,6 +713,18 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "API Console",
+   "slug": "oenai-cc-cd",
+   "rate": 0.3,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "Anytoken",
+   "slug": "anytime-us-ci",
+   "rate": 0.3,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "Codex2API",
    "slug": "codex2api",
    "rate": 0.3,
@@ -667,6 +733,12 @@
   {
    "name": "CodingRouter",
    "slug": "codingrouter",
+   "rate": 0.3,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "FLYSTAR飞心",
+   "slug": "api-flystarai-com",
    "rate": 0.3,
    "model": "Grok 4.7"
   },
@@ -691,6 +763,12 @@
   {
    "name": "Xiaoye API",
    "slug": "ai-xiaoye-io",
+   "rate": 0.3,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "合简 Hesyno",
+   "slug": "hesyno-com",
    "rate": 0.3,
    "model": "Grok 4.7"
   },
@@ -773,6 +851,18 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "321AI",
+   "slug": "321ai-cc",
+   "rate": 0.45,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "MioFlux",
+   "slug": "mioflux-com",
+   "rate": 0.45,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "APINebula",
    "slug": "apinebula-com",
    "rate": 0.5,
@@ -821,6 +911,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "Aimyria",
+   "slug": "aimyria-com",
+   "rate": 0.565,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "CDNAI",
    "slug": "cdnai-org",
    "rate": 0.588,
@@ -830,12 +926,6 @@
    "name": "Tokenaas",
    "slug": "tokenaas-ai",
    "rate": 0.588,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "12API",
-   "slug": "12ai-org",
-   "rate": 0.6,
    "model": "Grok 4.7"
   },
   {
@@ -1043,6 +1133,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "魔云 MOYUN AI",
+   "slug": "moyunai-net",
+   "rate": 1.2,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "龙虾计划",
    "slug": "openclawplan-com",
    "rate": 1.25,
@@ -1097,6 +1193,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "Sub站",
+   "slug": "sub-yyaizh-com",
+   "rate": 1.556,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "MoleAPI",
    "slug": "moleapi-com",
    "rate": 2.0,
@@ -1136,6 +1238,12 @@
    "name": "GPT Agent",
    "slug": "gpt-agent-cc",
    "rate": 3.0,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "A6api.co",
+   "slug": "a6api-co",
+   "rate": 3.334,
    "model": "Grok 4.7"
   },
   {
@@ -1205,8 +1313,20 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "星桥",
+   "slug": "newapi-xingqiaoapi-cn",
+   "rate": 7.125,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "27API",
    "slug": "27api-com",
+   "rate": 7.5,
+   "model": "Grok 4.7"
+  },
+  {
+   "name": "MyToken API",
+   "slug": "mytk-lol",
    "rate": 7.5,
    "model": "Grok 4.7"
   },
@@ -1227,6 +1347,12 @@
    "slug": "api-sbbbbbbbbb-xyz",
    "rate": 8.335,
    "model": "Grok 4.5"
+  },
+  {
+   "name": "NOVA AI",
+   "slug": "aitk-lol",
+   "rate": 9.375,
+   "model": "Grok 4.7"
   },
   {
    "name": "OmniaKey",
@@ -1276,7 +1402,7 @@
    "model_key": "grok-4.7",
    "price_slug": "grok-4-7",
    "label": "Grok 4.7",
-   "median_rate": 0.25,
+   "median_rate": 0.269,
    "own_page": true,
    "current": true,
    "official_in": 2.0,
@@ -1585,8 +1711,22 @@
      "rate": 0.133
     },
     {
+     "name": "叙鸥·Xuo",
+     "slug": "api-xuo-cc",
+     "in": 0.2667,
+     "out": 0.8001,
+     "rate": 0.133
+    },
+    {
      "name": "BMCCA",
      "slug": "cca-maya-today",
+     "in": 0.28,
+     "out": 0.84,
+     "rate": 0.14
+    },
+    {
+     "name": "CDKAPI",
+     "slug": "cdkapi-com",
      "in": 0.28,
      "out": 0.84,
      "rate": 0.14
@@ -1604,6 +1744,13 @@
      "in": 0.2941,
      "out": 0.8824,
      "rate": 0.147
+    },
+    {
+     "name": "API Token Route",
+     "slug": "apitokenroute-com",
+     "in": 0.3,
+     "out": 0.9,
+     "rate": 0.15
     },
     {
      "name": "Clauddy API",
@@ -1643,6 +1790,13 @@
     {
      "name": "Traxnode",
      "slug": "traxnode-com",
+     "in": 0.3,
+     "out": 0.9,
+     "rate": 0.15
+    },
+    {
+     "name": "Vexlune Hub",
+     "slug": "hub-vexlune-com",
      "in": 0.3,
      "out": 0.9,
      "rate": 0.15
@@ -1702,6 +1856,13 @@
      "in": 0.3,
      "out": 0.9,
      "rate": 0.15
+    },
+    {
+     "name": "悦语YueYu",
+     "slug": "api-yueyu-blog",
+     "in": 0.308,
+     "out": 0.924,
+     "rate": 0.154
     },
     {
      "name": "LantAPI",
@@ -1886,6 +2047,20 @@
      "rate": 0.2
     },
     {
+     "name": "小伴",
+     "slug": "yongxiaoban-com",
+     "in": 0.4,
+     "out": 1.2,
+     "rate": 0.2
+    },
+    {
+     "name": "方澄云AI",
+     "slug": "ai-fcynet-com",
+     "in": 0.4,
+     "out": 1.2,
+     "rate": 0.2
+    },
+    {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
      "in": 0.4,
@@ -1961,6 +2136,20 @@
      "in": 0.44,
      "out": 1.32,
      "rate": 0.22
+    },
+    {
+     "name": "API SPACE",
+     "slug": "apispace-top",
+     "in": 0.48,
+     "out": 0.96,
+     "rate": 0.24
+    },
+    {
+     "name": "大灵",
+     "slug": "da0-top",
+     "in": 0.48,
+     "out": 1.44,
+     "rate": 0.24
     },
     {
      "name": "API VibeCoding",
@@ -2047,6 +2236,20 @@
      "rate": 0.3
     },
     {
+     "name": "API Console",
+     "slug": "oenai-cc-cd",
+     "in": 0.6,
+     "out": 1.8,
+     "rate": 0.3
+    },
+    {
+     "name": "Anytoken",
+     "slug": "anytime-us-ci",
+     "in": 0.6,
+     "out": 1.8,
+     "rate": 0.3
+    },
+    {
      "name": "Codex2API",
      "slug": "codex2api",
      "in": 0.6,
@@ -2056,6 +2259,13 @@
     {
      "name": "CodingRouter",
      "slug": "codingrouter",
+     "in": 0.6,
+     "out": 1.8,
+     "rate": 0.3
+    },
+    {
+     "name": "FLYSTAR飞心",
+     "slug": "api-flystarai-com",
      "in": 0.6,
      "out": 1.8,
      "rate": 0.3
@@ -2084,6 +2294,13 @@
     {
      "name": "Xiaoye API",
      "slug": "ai-xiaoye-io",
+     "in": 0.6,
+     "out": 1.8,
+     "rate": 0.3
+    },
+    {
+     "name": "合简 Hesyno",
+     "slug": "hesyno-com",
      "in": 0.6,
      "out": 1.8,
      "rate": 0.3
@@ -2180,6 +2397,20 @@
      "rate": 0.4
     },
     {
+     "name": "321AI",
+     "slug": "321ai-cc",
+     "in": 0.9001,
+     "out": 2.7004,
+     "rate": 0.45
+    },
+    {
+     "name": "MioFlux",
+     "slug": "mioflux-com",
+     "in": 0.9,
+     "out": 2.7,
+     "rate": 0.45
+    },
+    {
      "name": "APINebula",
      "slug": "apinebula-com",
      "in": 1.0,
@@ -2236,6 +2467,13 @@
      "rate": 0.56
     },
     {
+     "name": "Aimyria",
+     "slug": "aimyria-com",
+     "in": 1.13,
+     "out": 3.38,
+     "rate": 0.565
+    },
+    {
      "name": "CDNAI",
      "slug": "cdnai-org",
      "in": 1.1767,
@@ -2248,13 +2486,6 @@
      "in": 1.1767,
      "out": 3.53,
      "rate": 0.588
-    },
-    {
-     "name": "12API",
-     "slug": "12ai-org",
-     "in": 1.2,
-     "out": 3.6,
-     "rate": 0.6
     },
     {
      "name": "Global AI",
@@ -2495,6 +2726,13 @@
      "rate": 1.2
     },
     {
+     "name": "魔云 MOYUN AI",
+     "slug": "moyunai-net",
+     "in": 2.4004,
+     "out": 7.2011,
+     "rate": 1.2
+    },
+    {
      "name": "龙虾计划",
      "slug": "openclawplan-com",
      "in": 2.5004,
@@ -2558,6 +2796,13 @@
      "rate": 1.5
     },
     {
+     "name": "Sub站",
+     "slug": "sub-yyaizh-com",
+     "in": 3.1116,
+     "out": 9.3347,
+     "rate": 1.556
+    },
+    {
      "name": "MoleAPI",
      "slug": "moleapi-com",
      "in": 4.0006,
@@ -2605,6 +2850,13 @@
      "in": 6.0,
      "out": 18.0,
      "rate": 3.0
+    },
+    {
+     "name": "A6api.co",
+     "slug": "a6api-co",
+     "in": 6.6677,
+     "out": 6.6677,
+     "rate": 3.334
     },
     {
      "name": "Cooper-API",
@@ -2684,10 +2936,24 @@
      "rate": 6.668
     },
     {
+     "name": "星桥",
+     "slug": "newapi-xingqiaoapi-cn",
+     "in": 14.25,
+     "out": 14.25,
+     "rate": 7.125
+    },
+    {
      "name": "27API",
      "slug": "27api-com",
      "in": 15.0,
      "out": 90.0,
+     "rate": 7.5
+    },
+    {
+     "name": "MyToken API",
+     "slug": "mytk-lol",
+     "in": 15.0,
+     "out": 15.0,
      "rate": 7.5
     },
     {
@@ -2703,6 +2969,13 @@
      "in": 16.56,
      "out": 49.68,
      "rate": 8.28
+    },
+    {
+     "name": "NOVA AI",
+     "slug": "aitk-lol",
+     "in": 18.75,
+     "out": 18.75,
+     "rate": 9.375
     },
     {
      "name": "OmniaKey",
@@ -3705,5 +3978,5 @@
    }
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

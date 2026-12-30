@@ -1,16 +1,11 @@
 {
- "site_count": 462,
+ "site_count": 502,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 385,
+   "count": 419,
    "rows": [
-    {
-     "name": "Prism API",
-     "slug": "prismapi-site",
-     "rate": 0.014
-    },
     {
      "name": "MiloRouter",
      "slug": "milorouter",
@@ -55,14 +50,24 @@
      "name": "Kun-Api",
      "slug": "kunkun666-com",
      "rate": 0.03
+    },
+    {
+     "name": "BMCCA",
+     "slug": "cca-maya-today",
+     "rate": 0.031
     }
    ]
   },
   {
    "key": "openai",
    "label": "GPT",
-   "count": 413,
+   "count": 452,
    "rows": [
+    {
+     "name": "Vexlune Hub",
+     "slug": "hub-vexlune-com",
+     "rate": 0.0
+    },
     {
      "name": "嘀嘀嘀 AI",
      "slug": "dddai-dev",
@@ -89,6 +94,11 @@
      "rate": 0.004
     },
     {
+     "name": "SglblAPI",
+     "slug": "ai-sglbl-cn",
+     "rate": 0.004
+    },
+    {
      "name": "寒鹤的小破站",
      "slug": "hanhegufei-online",
      "rate": 0.005
@@ -102,23 +112,13 @@
      "name": "Tokeness",
      "slug": "tokeness-ai",
      "rate": 0.006
-    },
-    {
-     "name": "YunServer API",
-     "slug": "api-yunserver-cn",
-     "rate": 0.007
-    },
-    {
-     "name": "AI giá rẻ",
-     "slug": "llm-trnhieu-dev",
-     "rate": 0.008
     }
    ]
   },
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 285,
+   "count": 320,
    "rows": [
     {
      "name": "BudgetAI",
@@ -146,6 +146,11 @@
      "rate": 0.046
     },
     {
+     "name": "API Token Route",
+     "slug": "apitokenroute-com",
+     "rate": 0.05
+    },
+    {
      "name": "不吃坤肉",
      "slug": "yunfei-best",
      "rate": 0.05
@@ -164,18 +169,13 @@
      "name": "100 Hub",
      "slug": "aiboys-xyz",
      "rate": 0.075
-    },
-    {
-     "name": "YunServer API",
-     "slug": "api-yunserver-cn",
-     "rate": 0.088
     }
    ]
   },
   {
    "key": "grok",
    "label": "Grok",
-   "count": 211,
+   "count": 232,
    "rows": [
     {
      "name": "TVTAPI",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 232,
+   "count": 266,
    "rows": [
     {
      "name": "高效中转站",
@@ -287,5 +287,5 @@
    ]
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
