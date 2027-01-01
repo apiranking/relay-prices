@@ -1,15 +1,15 @@
 {
- "site_count": 502,
+ "site_count": 501,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 419,
+   "count": 418,
    "rows": [
     {
-     "name": "MiloRouter",
-     "slug": "milorouter",
-     "rate": 0.015
+     "name": "Prism API",
+     "slug": "prismapi-site",
+     "rate": 0.014
     },
     {
      "name": "AI giá rẻ",
@@ -61,7 +61,7 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 452,
+   "count": 450,
    "rows": [
     {
      "name": "Vexlune Hub",
@@ -72,11 +72,6 @@
      "name": "嘀嘀嘀 AI",
      "slug": "dddai-dev",
      "rate": 0.0
-    },
-    {
-     "name": "MiloRouter",
-     "slug": "milorouter",
-     "rate": 0.001
     },
     {
      "name": "Token云桥",
@@ -112,13 +107,18 @@
      "name": "Tokeness",
      "slug": "tokeness-ai",
      "rate": 0.006
+    },
+    {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "rate": 0.007
     }
    ]
   },
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 320,
+   "count": 319,
    "rows": [
     {
      "name": "BudgetAI",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 266,
+   "count": 265,
    "rows": [
     {
      "name": "高效中转站",
@@ -270,11 +270,6 @@
      "rate": 0.007
     },
     {
-     "name": "MiloRouter",
-     "slug": "milorouter",
-     "rate": 0.007
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "rate": 0.007
@@ -283,9 +278,14 @@
      "name": "飞速API",
      "slug": "flyapi-pro",
      "rate": 0.007
+    },
+    {
+     "name": "yier",
+     "slug": "lukyface-com",
+     "rate": 0.008
     }
    ]
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

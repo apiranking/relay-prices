@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 400,
+ "site_count": 398,
  "min_rate": 0.004,
  "median_rate": 0.2,
  "sites": [
@@ -13,12 +13,6 @@
   {
    "name": "DWON API",
    "slug": "api-ruan-dpdns-org",
-   "rate": 0.005,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "MiloRouter",
-   "slug": "milorouter",
    "rate": 0.005,
    "model": "GPT-6.2 Sol"
   },
@@ -129,6 +123,12 @@
    "slug": "menghuan-si",
    "rate": 0.03,
    "model": "GPT-6.3 Astra"
+  },
+  {
+   "name": "MiloRouter",
+   "slug": "milorouter",
+   "rate": 0.033,
+   "model": "GPT-6.2 Sol"
   },
   {
    "name": "Nexrel Technologies",
@@ -359,14 +359,14 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "myAPI",
-   "slug": "myapi-ai-com",
+   "name": "sub.yunhuai.sbs",
+   "slug": "sub-yunhuai-sbs",
    "rate": 0.06,
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "sub.yunhuai.sbs",
-   "slug": "sub-yunhuai-sbs",
+   "name": "墨云 API",
+   "slug": "myapi-ai-com",
    "rate": 0.06,
    "model": "GPT-6.2 Sol"
   },
@@ -857,12 +857,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "Rehdasu API",
-   "slug": "rehdasu-cn",
-   "rate": 0.1,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "Vexlune Hub",
    "slug": "hub-vexlune-com",
    "rate": 0.1,
@@ -1061,12 +1055,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "Claude API",
-   "slug": "claude-api-org",
-   "rate": 0.15,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "Codex For",
    "slug": "blackaicoding-com",
    "rate": 0.15,
@@ -1097,6 +1085,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "Volt",
+   "slug": "claude-api-org",
+   "rate": 0.15,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "Xcode",
    "slug": "xcode-best",
    "rate": 0.15,
@@ -1121,8 +1115,8 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "星域AI",
-   "slug": "xywg-cn",
+   "name": "有应 OOCue",
+   "slug": "oocue-com",
    "rate": 0.15,
    "model": "GPT-6.2 Sol"
   },
@@ -1511,12 +1505,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "rate": 0.3,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "合简 Hesyno",
    "slug": "hesyno-com",
    "rate": 0.3,
@@ -1829,6 +1817,12 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "12API",
+   "slug": "12ai-org",
+   "rate": 0.6,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "3DP TokenHub",
    "slug": "token-3dpclub-com",
    "rate": 0.6,
@@ -2087,12 +2081,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "有应 OOCue",
-   "slug": "oocue-com",
-   "rate": 1.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "草莓 API",
    "slug": "caomei-api-com",
    "rate": 1.0,
@@ -2255,6 +2243,12 @@
    "model": "GPT-6.3 Astra"
   },
   {
+   "name": "ZTAPI",
+   "slug": "ztapi-vip",
+   "rate": 4.243,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "ClaudeApi",
    "slug": "claudeapi-com",
    "rate": 4.334,
@@ -2345,12 +2339,6 @@
    "model": "GPT-6.3 Astra"
   },
   {
-   "name": "ZTAPI",
-   "slug": "ztapi-vip",
-   "rate": 8.487,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "NassaAPI",
    "slug": "nassaapi-xyz",
    "rate": 10.001,
@@ -2420,13 +2408,6 @@
     {
      "name": "DWON API",
      "slug": "api-ruan-dpdns-org",
-     "in": 0.01,
-     "out": 0.05,
-     "rate": 0.005
-    },
-    {
-     "name": "MiloRouter",
-     "slug": "milorouter",
      "in": 0.01,
      "out": 0.05,
      "rate": 0.005
@@ -2549,6 +2530,13 @@
      "in": 0.06,
      "out": 0.3,
      "rate": 0.03
+    },
+    {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "in": 0.0667,
+     "out": 0.3334,
+     "rate": 0.033
     },
     {
      "name": "词元交易市场",
@@ -2789,15 +2777,15 @@
      "rate": 0.06
     },
     {
-     "name": "myAPI",
-     "slug": "myapi-ai-com",
+     "name": "sub.yunhuai.sbs",
+     "slug": "sub-yunhuai-sbs",
      "in": 0.12,
      "out": 0.6,
      "rate": 0.06
     },
     {
-     "name": "sub.yunhuai.sbs",
-     "slug": "sub-yunhuai-sbs",
+     "name": "墨云 API",
+     "slug": "myapi-ai-com",
      "in": 0.12,
      "out": 0.6,
      "rate": 0.06
@@ -3272,13 +3260,6 @@
      "rate": 0.1
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.2,
-     "out": 1.0,
-     "rate": 0.1
-    },
-    {
      "name": "Vexlune Hub",
      "slug": "hub-vexlune-com",
      "in": 0.2,
@@ -3510,13 +3491,6 @@
      "rate": 0.15
     },
     {
-     "name": "Claude API",
-     "slug": "claude-api-org",
-     "in": 0.3,
-     "out": 1.5,
-     "rate": 0.15
-    },
-    {
      "name": "Codex For",
      "slug": "blackaicoding-com",
      "in": 0.3004,
@@ -3552,6 +3526,13 @@
      "rate": 0.15
     },
     {
+     "name": "Volt",
+     "slug": "claude-api-org",
+     "in": 0.3,
+     "out": 1.5,
+     "rate": 0.15
+    },
+    {
      "name": "光锥之外",
      "slug": "api-beyondcone-top",
      "in": 0.3,
@@ -3566,8 +3547,8 @@
      "rate": 0.15
     },
     {
-     "name": "星域AI",
-     "slug": "xywg-cn",
+     "name": "有应 OOCue",
+     "slug": "oocue-com",
      "in": 0.3,
      "out": 1.5,
      "rate": 0.15
@@ -4084,13 +4065,6 @@
      "rate": 0.3
     },
     {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.3
-    },
-    {
      "name": "合简 Hesyno",
      "slug": "hesyno-com",
      "in": 0.6,
@@ -4442,6 +4416,13 @@
      "rate": 0.533
     },
     {
+     "name": "12API",
+     "slug": "12ai-org",
+     "in": 1.2,
+     "out": 6.0,
+     "rate": 0.6
+    },
+    {
      "name": "3DP TokenHub",
      "slug": "token-3dpclub-com",
      "in": 1.2002,
@@ -4743,13 +4724,6 @@
      "rate": 1.0
     },
     {
-     "name": "有应 OOCue",
-     "slug": "oocue-com",
-     "in": 2.0003,
-     "out": 10.0015,
-     "rate": 1.0
-    },
-    {
      "name": "草莓 API",
      "slug": "caomei-api-com",
      "in": 2.0003,
@@ -4939,6 +4913,13 @@
      "rate": 4.0
     },
     {
+     "name": "ZTAPI",
+     "slug": "ztapi-vip",
+     "in": 8.4866,
+     "out": 42.4309,
+     "rate": 4.243
+    },
+    {
      "name": "ClaudeApi",
      "slug": "claudeapi-com",
      "in": 8.6679,
@@ -5065,13 +5046,6 @@
      "rate": 8.0
     },
     {
-     "name": "ZTAPI",
-     "slug": "ztapi-vip",
-     "in": 16.9732,
-     "out": 63.6467,
-     "rate": 8.487
-    },
-    {
      "name": "龙虾计划",
      "slug": "openclawplan-com",
      "in": 20.0029,
@@ -5164,13 +5138,6 @@
     {
      "name": "DWON API",
      "slug": "api-ruan-dpdns-org",
-     "in": 0.04,
-     "out": 0.2,
-     "rate": 0.005
-    },
-    {
-     "name": "MiloRouter",
-     "slug": "milorouter",
      "in": 0.04,
      "out": 0.2,
      "rate": 0.005
@@ -5293,6 +5260,13 @@
      "in": 0.24,
      "out": 1.2,
      "rate": 0.03
+    },
+    {
+     "name": "MiloRouter",
+     "slug": "milorouter",
+     "in": 0.2667,
+     "out": 1.3335,
+     "rate": 0.033
     },
     {
      "name": "Nexrel Technologies",
@@ -5547,15 +5521,15 @@
      "rate": 0.06
     },
     {
-     "name": "myAPI",
-     "slug": "myapi-ai-com",
+     "name": "sub.yunhuai.sbs",
+     "slug": "sub-yunhuai-sbs",
      "in": 0.48,
      "out": 2.4,
      "rate": 0.06
     },
     {
-     "name": "sub.yunhuai.sbs",
-     "slug": "sub-yunhuai-sbs",
+     "name": "墨云 API",
+     "slug": "myapi-ai-com",
      "in": 0.48,
      "out": 2.4,
      "rate": 0.06
@@ -6086,13 +6060,6 @@
      "rate": 0.1
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.8,
-     "out": 4.0,
-     "rate": 0.1
-    },
-    {
      "name": "SuperAI",
      "slug": "superai-sbs",
      "in": 0.8,
@@ -6317,13 +6284,6 @@
      "rate": 0.15
     },
     {
-     "name": "Claude API",
-     "slug": "claude-api-org",
-     "in": 1.2,
-     "out": 6.0,
-     "rate": 0.15
-    },
-    {
      "name": "Codex For",
      "slug": "blackaicoding-com",
      "in": 1.2016,
@@ -6359,6 +6319,13 @@
      "rate": 0.15
     },
     {
+     "name": "Volt",
+     "slug": "claude-api-org",
+     "in": 1.2,
+     "out": 6.0,
+     "rate": 0.15
+    },
+    {
      "name": "Xcode",
      "slug": "xcode-best",
      "in": 1.2,
@@ -6387,17 +6354,17 @@
      "rate": 0.15
     },
     {
-     "name": "星域AI",
-     "slug": "xywg-cn",
-     "in": 1.2,
-     "out": 6.0,
-     "rate": 0.15
-    },
-    {
      "name": "星火API",
      "slug": "sssscc-cc",
      "in": 1.2,
      "out": 5.9999,
+     "rate": 0.15
+    },
+    {
+     "name": "有应 OOCue",
+     "slug": "oocue-com",
+     "in": 1.2,
+     "out": 6.0,
      "rate": 0.15
     },
     {
@@ -6828,13 +6795,6 @@
      "rate": 0.3
     },
     {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
-     "in": 2.4,
-     "out": 12.0,
-     "rate": 0.3
-    },
-    {
      "name": "合简 Hesyno",
      "slug": "hesyno-com",
      "in": 2.4,
@@ -7115,6 +7075,13 @@
      "rate": 0.533
     },
     {
+     "name": "12API",
+     "slug": "12ai-org",
+     "in": 4.8,
+     "out": 24.0,
+     "rate": 0.6
+    },
+    {
      "name": "CC中转",
      "slug": "yancc-cloud",
      "in": 4.8007,
@@ -7367,13 +7334,6 @@
      "rate": 1.0
     },
     {
-     "name": "有应 OOCue",
-     "slug": "oocue-com",
-     "in": 8.0012,
-     "out": 40.0059,
-     "rate": 1.0
-    },
-    {
      "name": "维塔斯 AI",
      "slug": "aiwts-com",
      "in": 8.0,
@@ -7556,6 +7516,13 @@
      "rate": 4.001
     },
     {
+     "name": "ZTAPI",
+     "slug": "ztapi-vip",
+     "in": 33.945,
+     "out": 169.7224,
+     "rate": 4.243
+    },
+    {
      "name": "ClaudeApi",
      "slug": "claudeapi-com",
      "in": 34.6718,
@@ -7652,13 +7619,6 @@
      "in": 64.0094,
      "out": 320.0472,
      "rate": 8.001
-    },
-    {
-     "name": "ZTAPI",
-     "slug": "ztapi-vip",
-     "in": 67.89,
-     "out": 254.5835,
-     "rate": 8.487
     },
     {
      "name": "NassaAPI",
@@ -7997,7 +7957,7 @@
    }
   },
   {
-   "name": "Claude API",
+   "name": "Volt",
    "slug": "claude-api-org",
    "tier": "B",
    "price": {
@@ -8137,16 +8097,6 @@
    }
   },
   {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "tier": "B",
-   "price": {
-    "in": 0.6,
-    "out": 3.0,
-    "rate": 0.3
-   }
-  },
-  {
    "name": "1024Token",
    "slug": "1024token-club",
    "tier": "B",
@@ -8187,5 +8137,5 @@
    }
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

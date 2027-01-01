@@ -833,14 +833,14 @@
    "model": "Grok 4.7"
   },
   {
-   "name": "myAPI",
-   "slug": "myapi-ai-com",
+   "name": "万象智联",
+   "slug": "api-5544-me",
    "rate": 0.4,
    "model": "Grok 4.7"
   },
   {
-   "name": "万象智联",
-   "slug": "api-5544-me",
+   "name": "墨云 API",
+   "slug": "myapi-ai-com",
    "rate": 0.4,
    "model": "Grok 4.7"
   },
@@ -929,6 +929,12 @@
    "model": "Grok 4.7"
   },
   {
+   "name": "12API",
+   "slug": "12ai-org",
+   "rate": 0.6,
+   "model": "Grok 4.7"
+  },
+  {
    "name": "Global AI",
    "slug": "globalai-vip",
    "rate": 0.6,
@@ -1003,12 +1009,6 @@
   {
    "name": "Bailili API",
    "slug": "bailili-api",
-   "rate": 0.75,
-   "model": "Grok 4.7"
-  },
-  {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
    "rate": 0.75,
    "model": "Grok 4.7"
   },
@@ -2376,15 +2376,15 @@
      "rate": 0.4
     },
     {
-     "name": "myAPI",
-     "slug": "myapi-ai-com",
+     "name": "万象智联",
+     "slug": "api-5544-me",
      "in": 0.8,
      "out": 2.4,
      "rate": 0.4
     },
     {
-     "name": "万象智联",
-     "slug": "api-5544-me",
+     "name": "墨云 API",
+     "slug": "myapi-ai-com",
      "in": 0.8,
      "out": 2.4,
      "rate": 0.4
@@ -2488,6 +2488,13 @@
      "rate": 0.588
     },
     {
+     "name": "12API",
+     "slug": "12ai-org",
+     "in": 1.2,
+     "out": 3.6,
+     "rate": 0.6
+    },
+    {
      "name": "Global AI",
      "slug": "globalai-vip",
      "in": 1.2,
@@ -2576,13 +2583,6 @@
      "slug": "bailili-api",
      "in": 1.5,
      "out": 4.5,
-     "rate": 0.75
-    },
-    {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
-     "in": 1.5,
-     "out": 9.0,
      "rate": 0.75
     },
     {
@@ -3039,7 +3039,7 @@
    "model_key": "grok-4.5",
    "price_slug": "grok-4-5",
    "label": "Grok 4.5",
-   "median_rate": 0.45,
+   "median_rate": 0.4,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -3250,13 +3250,6 @@
      "rate": 0.75
     },
     {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
-     "in": 1.5,
-     "out": 4.5,
-     "rate": 0.75
-    },
-    {
      "name": "LinkAPI",
      "slug": "linkapi-ai",
      "in": 1.6,
@@ -3332,7 +3325,7 @@
    "model_key": "grok-4.6",
    "price_slug": "grok-4-6",
    "label": "Grok 4.6",
-   "median_rate": 0.5,
+   "median_rate": 0.45,
    "own_page": false,
    "current": false,
    "official_in": 2.0,
@@ -3531,13 +3524,6 @@
     {
      "name": "Bailili API",
      "slug": "bailili-api",
-     "in": 1.5,
-     "out": 4.5,
-     "rate": 0.75
-    },
-    {
-     "name": "卡皮巴拉API",
-     "slug": "kapibala-asia",
      "in": 1.5,
      "out": 4.5,
      "rate": 0.75
@@ -3888,16 +3874,6 @@
    }
   },
   {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "tier": "B",
-   "price": {
-    "in": 1.5,
-    "out": 9.0,
-    "rate": 0.75
-   }
-  },
-  {
    "name": "API VibeCoding",
    "slug": "apiclaude-cc",
    "tier": "B",
@@ -3978,5 +3954,5 @@
    }
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

@@ -1,6 +1,6 @@
 {
  "vendor": "Gemini",
- "site_count": 318,
+ "site_count": 317,
  "min_rate": 0.03,
  "median_rate": 0.5,
  "sites": [
@@ -287,12 +287,6 @@
    "model": "Gemini 4 Neon"
   },
   {
-   "name": "Rehdasu API",
-   "slug": "rehdasu-cn",
-   "rate": 0.15,
-   "model": "Gemini 4 Neon"
-  },
-  {
    "name": "TK API",
    "slug": "tkapi-cc-cd",
    "rate": 0.15,
@@ -521,12 +515,6 @@
    "model": "Gemini 3.8 Flash"
   },
   {
-   "name": "Claude API",
-   "slug": "claude-api-org",
-   "rate": 0.25,
-   "model": "Gemini 4 Neon"
-  },
-  {
    "name": "MZLynk",
    "slug": "mzlynk-top",
    "rate": 0.25,
@@ -549,6 +537,12 @@
    "slug": "uuapi-net",
    "rate": 0.25,
    "model": "Gemini 3.5 Flash"
+  },
+  {
+   "name": "Volt",
+   "slug": "claude-api-org",
+   "rate": 0.25,
+   "model": "Gemini 4 Neon"
   },
   {
    "name": "x-llm",
@@ -591,12 +585,6 @@
    "slug": "rtoc-cc",
    "rate": 0.25,
    "model": "Gemini 4 Neon"
-  },
-  {
-   "name": "星域AI",
-   "slug": "xywg-cn",
-   "rate": 0.25,
-   "model": "Gemini 3.8 Flash"
   },
   {
    "name": "星桥",
@@ -827,7 +815,7 @@
    "model": "Gemini 3.8 Flash"
   },
   {
-   "name": "myAPI",
+   "name": "墨云 API",
    "slug": "myapi-ai-com",
    "rate": 0.375,
    "model": "Gemini 3.8 Flash"
@@ -998,6 +986,12 @@
    "name": "芒果ai",
    "slug": "ai-mggoo-com",
    "rate": 0.55,
+   "model": "Gemini 4 Neon"
+  },
+  {
+   "name": "12API",
+   "slug": "12ai-org",
+   "rate": 0.6,
    "model": "Gemini 4 Neon"
   },
   {
@@ -2150,13 +2144,6 @@
      "rate": 0.15
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.45,
-     "out": 2.25,
-     "rate": 0.15
-    },
-    {
      "name": "TK API",
      "slug": "tkapi-cc-cd",
      "in": 0.45,
@@ -2339,13 +2326,6 @@
      "rate": 0.24
     },
     {
-     "name": "Claude API",
-     "slug": "claude-api-org",
-     "in": 0.75,
-     "out": 3.75,
-     "rate": 0.25
-    },
-    {
      "name": "LAYSO",
      "slug": "laysoai-com",
      "in": 0.75,
@@ -2355,6 +2335,13 @@
     {
      "name": "RelayCore",
      "slug": "relaycore-cn",
+     "in": 0.75,
+     "out": 3.75,
+     "rate": 0.25
+    },
+    {
+     "name": "Volt",
+     "slug": "claude-api-org",
      "in": 0.75,
      "out": 3.75,
      "rate": 0.25
@@ -2787,7 +2774,7 @@
      "rate": 0.533
     },
     {
-     "name": "myAPI",
+     "name": "墨云 API",
      "slug": "myapi-ai-com",
      "in": 1.62,
      "out": 8.1,
@@ -2834,6 +2821,13 @@
      "in": 1.65,
      "out": 8.25,
      "rate": 0.55
+    },
+    {
+     "name": "12API",
+     "slug": "12ai-org",
+     "in": 1.8,
+     "out": 9.0,
+     "rate": 0.6
     },
     {
      "name": "CC API",
@@ -4109,13 +4103,6 @@
      "rate": 0.137
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.15
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.72,
@@ -4611,6 +4598,13 @@
      "in": 2.31,
      "out": 11.6,
      "rate": 0.578
+    },
+    {
+     "name": "12API",
+     "slug": "12ai-org",
+     "in": 2.4,
+     "out": 12.0,
+     "rate": 0.6
     },
     {
      "name": "API SPACE",
@@ -5152,7 +5146,7 @@
      "rate": 1.45
     },
     {
-     "name": "myAPI",
+     "name": "墨云 API",
      "slug": "myapi-ai-com",
      "in": 5.84,
      "out": 29.2,
@@ -6250,15 +6244,15 @@
      "rate": 0.24
     },
     {
-     "name": "Claude API",
-     "slug": "claude-api-org",
+     "name": "LAYSO",
+     "slug": "laysoai-com",
      "in": 0.375,
      "out": 1.875,
      "rate": 0.25
     },
     {
-     "name": "LAYSO",
-     "slug": "laysoai-com",
+     "name": "Volt",
+     "slug": "claude-api-org",
      "in": 0.375,
      "out": 1.875,
      "rate": 0.25
@@ -6614,7 +6608,7 @@
      "rate": 0.533
     },
     {
-     "name": "myAPI",
+     "name": "墨云 API",
      "slug": "myapi-ai-com",
      "in": 0.81,
      "out": 4.05,
@@ -6661,6 +6655,13 @@
      "in": 0.825,
      "out": 4.125,
      "rate": 0.55
+    },
+    {
+     "name": "12API",
+     "slug": "12ai-org",
+     "in": 0.9,
+     "out": 4.5,
+     "rate": 0.6
     },
     {
      "name": "Code-Plan（内部站点）",
@@ -7417,7 +7418,7 @@
    "model_key": "gemini-helium",
    "price_slug": "gemini-helium",
    "label": "Gemini Helium",
-   "median_rate": 0.55,
+   "median_rate": 0.575,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -7789,15 +7790,15 @@
      "rate": 0.24
     },
     {
-     "name": "Claude API",
-     "slug": "claude-api-org",
+     "name": "LAYSO",
+     "slug": "laysoai-com",
      "in": 0.375,
      "out": 1.875,
      "rate": 0.25
     },
     {
-     "name": "LAYSO",
-     "slug": "laysoai-com",
+     "name": "Volt",
+     "slug": "claude-api-org",
      "in": 0.375,
      "out": 1.875,
      "rate": 0.25
@@ -8118,7 +8119,7 @@
      "rate": 0.533
     },
     {
-     "name": "myAPI",
+     "name": "墨云 API",
      "slug": "myapi-ai-com",
      "in": 0.81,
      "out": 4.05,
@@ -8158,6 +8159,13 @@
      "in": 0.825,
      "out": 4.125,
      "rate": 0.55
+    },
+    {
+     "name": "12API",
+     "slug": "12ai-org",
+     "in": 0.9,
+     "out": 4.5,
+     "rate": 0.6
     },
     {
      "name": "Code-Plan（内部站点）",
@@ -8893,7 +8901,7 @@
    "model_key": "gemini-3.8-flash",
    "price_slug": "gemini-3-8-flash",
    "label": "Gemini 3.8 Flash",
-   "median_rate": 0.325,
+   "median_rate": 0.333,
    "own_page": true,
    "current": true,
    "official_in": 1.5,
@@ -9419,13 +9427,6 @@
      "rate": 0.247
     },
     {
-     "name": "Claude API",
-     "slug": "claude-api-org",
-     "in": 0.375,
-     "out": 1.875,
-     "rate": 0.25
-    },
-    {
      "name": "MZLynk",
      "slug": "mzlynk-top",
      "in": 0.375,
@@ -9435,6 +9436,13 @@
     {
      "name": "Traxnode",
      "slug": "traxnode-com",
+     "in": 0.375,
+     "out": 1.875,
+     "rate": 0.25
+    },
+    {
+     "name": "Volt",
+     "slug": "claude-api-org",
      "in": 0.375,
      "out": 1.875,
      "rate": 0.25
@@ -9477,13 +9485,6 @@
     {
      "name": "旋转智能｜Radius to Core",
      "slug": "rtoc-cc",
-     "in": 0.375,
-     "out": 1.875,
-     "rate": 0.25
-    },
-    {
-     "name": "星域AI",
-     "slug": "xywg-cn",
      "in": 0.375,
      "out": 1.875,
      "rate": 0.25
@@ -9657,7 +9658,7 @@
      "rate": 0.35
     },
     {
-     "name": "myAPI",
+     "name": "墨云 API",
      "slug": "myapi-ai-com",
      "in": 0.5625,
      "out": 2.8125,
@@ -9788,6 +9789,13 @@
      "in": 0.8662,
      "out": 4.33,
      "rate": 0.578
+    },
+    {
+     "name": "12API",
+     "slug": "12ai-org",
+     "in": 0.9,
+     "out": 4.5,
+     "rate": 0.6
     },
     {
      "name": "APIDDD",
@@ -10349,13 +10357,6 @@
      "rate": 0.137
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.3,
-     "out": 1.8,
-     "rate": 0.15
-    },
-    {
      "name": "TK API",
      "slug": "tkapi-cc-cd",
      "in": 0.3,
@@ -10825,8 +10826,8 @@
      "rate": 0.55
     },
     {
-     "name": "Claude API",
-     "slug": "claude-api-org",
+     "name": "12API",
+     "slug": "12ai-org",
      "in": 1.2,
      "out": 7.2,
      "rate": 0.6
@@ -10834,6 +10835,13 @@
     {
      "name": "LinkAGI",
      "slug": "api-linktoagi-com",
+     "in": 1.2,
+     "out": 7.2,
+     "rate": 0.6
+    },
+    {
+     "name": "Volt",
+     "slug": "claude-api-org",
      "in": 1.2,
      "out": 7.2,
      "rate": 0.6
@@ -11119,7 +11127,7 @@
      "rate": 1.1
     },
     {
-     "name": "myAPI",
+     "name": "墨云 API",
      "slug": "myapi-ai-com",
      "in": 2.2,
      "out": 13.2,
@@ -11629,13 +11637,6 @@
      "rate": 0.15
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.6,
-     "out": 3.0,
-     "rate": 0.15
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "in": 0.72,
@@ -12099,6 +12100,13 @@
      "rate": 0.58
     },
     {
+     "name": "12API",
+     "slug": "12ai-org",
+     "in": 2.4,
+     "out": 12.0,
+     "rate": 0.6
+    },
+    {
      "name": "API SPACE",
      "slug": "apispace-top",
      "in": 2.4,
@@ -12421,7 +12429,7 @@
      "rate": 1.04
     },
     {
-     "name": "myAPI",
+     "name": "墨云 API",
      "slug": "myapi-ai-com",
      "in": 4.32,
      "out": 21.6,
@@ -13163,13 +13171,6 @@
      "rate": 0.137
     },
     {
-     "name": "Rehdasu API",
-     "slug": "rehdasu-cn",
-     "in": 0.225,
-     "out": 1.35,
-     "rate": 0.15
-    },
-    {
      "name": "deepkey",
      "slug": "deepkey-top",
      "in": 0.225,
@@ -13890,7 +13891,7 @@
    }
   },
   {
-   "name": "Claude API",
+   "name": "Volt",
    "slug": "claude-api-org",
    "tier": "B",
    "price": {
@@ -14070,5 +14071,5 @@
    }
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }

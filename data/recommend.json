@@ -164,7 +164,7 @@
    }
   },
   {
-   "name": "Claude API",
+   "name": "Volt",
    "slug": "claude-api-org",
    "rates": {
     "openai": 0.03,
@@ -317,5 +317,5 @@
    }
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2027-01-01"
 }

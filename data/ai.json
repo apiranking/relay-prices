@@ -21,8 +21,19 @@
    "label": "DeepSeek"
   }
  ],
- "site_count": 502,
+ "site_count": 501,
  "rows": [
+  {
+   "name": "12API",
+   "slug": "12ai-org",
+   "rates": {
+    "claude": 0.8,
+    "openai": 0.6,
+    "gemini": 0.6,
+    "grok": 0.6,
+    "deepseek": 0.35
+   }
+  },
   {
    "name": "147 AI",
    "slug": "147ai-com",
@@ -1113,17 +1124,6 @@
    }
   },
   {
-   "name": "myAPI",
-   "slug": "myapi-ai-com",
-   "rates": {
-    "claude": 0.072,
-    "openai": 0.012,
-    "grok": 0.4,
-    "gemini": 0.375,
-    "deepseek": 0.14
-   }
-  },
-  {
    "name": "nexfaro 探索科技",
    "slug": "nexfaro-com",
    "rates": {
@@ -1352,6 +1352,17 @@
     "gemini": 0.115,
     "grok": 0.3,
     "deepseek": 0.034
+   }
+  },
+  {
+   "name": "墨云 API",
+   "slug": "myapi-ai-com",
+   "rates": {
+    "claude": 0.072,
+    "openai": 0.012,
+    "grok": 0.4,
+    "gemini": 0.375,
+    "deepseek": 0.14
    }
   },
   {
@@ -2389,16 +2400,6 @@
    }
   },
   {
-   "name": "卡皮巴拉API",
-   "slug": "kapibala-asia",
-   "rates": {
-    "openai": 0.12,
-    "claude": 0.18,
-    "deepseek": 0.525,
-    "grok": 0.75
-   }
-  },
-  {
    "name": "反正稳AI",
    "slug": "fzw-ai",
    "rates": {
@@ -2436,16 +2437,6 @@
     "openai": 0.208,
     "gemini": 0.111,
     "grok": 0.4
-   }
-  },
-  {
-   "name": "星域AI",
-   "slug": "xywg-cn",
-   "rates": {
-    "claude": 0.3,
-    "openai": 0.15,
-    "gemini": 0.25,
-    "deepseek": 0.12
    }
   },
   {
@@ -2805,15 +2796,6 @@
    }
   },
   {
-   "name": "Claude API",
-   "slug": "claude-api-org",
-   "rates": {
-    "openai": 0.03,
-    "claude": 0.069,
-    "gemini": 0.25
-   }
-  },
-  {
    "name": "ClaudeApi",
    "slug": "claudeapi-com",
    "rates": {
@@ -2934,9 +2916,9 @@
    "name": "MiloRouter",
    "slug": "milorouter",
    "rates": {
-    "claude": 0.015,
-    "openai": 0.001,
-    "deepseek": 0.007
+    "claude": 0.1,
+    "openai": 0.007,
+    "deepseek": 0.049
    }
   },
   {
@@ -3018,15 +3000,6 @@
     "openai": 0.19,
     "claude": 0.3,
     "gemini": 0.75
-   }
-  },
-  {
-   "name": "Rehdasu API",
-   "slug": "rehdasu-cn",
-   "rates": {
-    "openai": 0.1,
-    "claude": 0.2,
-    "gemini": 0.15
    }
   },
   {
@@ -3183,6 +3156,15 @@
    }
   },
   {
+   "name": "Volt",
+   "slug": "claude-api-org",
+   "rates": {
+    "openai": 0.03,
+    "claude": 0.069,
+    "gemini": 0.25
+   }
+  },
+  {
    "name": "Wisteria AI",
    "slug": "wisteria-day",
    "rates": {
@@ -3286,7 +3268,7 @@
    "slug": "ztapi-vip",
    "rates": {
     "claude": 4.243,
-    "openai": 2.08,
+    "openai": 1.04,
     "deepseek": 0.219
    }
   },
@@ -4522,6 +4504,13 @@
    }
   },
   {
+   "name": "Prism API",
+   "slug": "prismapi-site",
+   "rates": {
+    "claude": 0.014
+   }
+  },
+  {
    "name": "Privnode",
    "slug": "privnode-com",
    "rates": {
@@ -4679,7 +4668,7 @@
    "name": "有应 OOCue",
    "slug": "oocue-com",
    "rates": {
-    "openai": 1.0
+    "openai": 0.15
    }
   },
   {
@@ -4853,5 +4842,5 @@
    "bench": null
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2027-01-01"
 }
