@@ -1,10 +1,10 @@
 {
- "site_count": 501,
+ "site_count": 496,
  "families": [
   {
    "key": "claude",
    "label": "Claude",
-   "count": 418,
+   "count": 413,
    "rows": [
     {
      "name": "Prism API",
@@ -61,7 +61,7 @@
   {
    "key": "openai",
    "label": "GPT",
-   "count": 450,
+   "count": 445,
    "rows": [
     {
      "name": "Vexlune Hub",
@@ -118,7 +118,7 @@
   {
    "key": "gemini",
    "label": "Gemini",
-   "count": 319,
+   "count": 316,
    "rows": [
     {
      "name": "BudgetAI",
@@ -175,7 +175,7 @@
   {
    "key": "grok",
    "label": "Grok",
-   "count": 232,
+   "count": 228,
    "rows": [
     {
      "name": "TVTAPI",
@@ -232,7 +232,7 @@
   {
    "key": "deepseek",
    "label": "DeepSeek",
-   "count": 265,
+   "count": 261,
    "rows": [
     {
      "name": "高效中转站",
@@ -265,11 +265,6 @@
      "rate": 0.006
     },
     {
-     "name": "Mcapple HUB",
-     "slug": "api-mcapple-top",
-     "rate": 0.007
-    },
-    {
      "name": "Moyuu",
      "slug": "moyuu-cc",
      "rate": 0.007
@@ -283,9 +278,14 @@
      "name": "yier",
      "slug": "lukyface-com",
      "rate": 0.008
+    },
+    {
+     "name": "DWON API",
+     "slug": "api-ruan-dpdns-org",
+     "rate": 0.01
     }
    ]
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }

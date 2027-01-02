@@ -1,6 +1,6 @@
 {
  "vendor": "Codex",
- "site_count": 398,
+ "site_count": 393,
  "min_rate": 0.004,
  "median_rate": 0.2,
  "sites": [
@@ -191,12 +191,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "Mcapple HUB",
-   "slug": "api-mcapple-top",
-   "rate": 0.045,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "XINGYI API",
    "slug": "xingyi888-com",
    "rate": 0.045,
@@ -241,12 +235,6 @@
   {
    "name": "apikl.ai",
    "slug": "apikl-ai",
-   "rate": 0.05,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "luciferai",
-   "slug": "luciferai-cc",
    "rate": 0.05,
    "model": "GPT-6.2 Sol"
   },
@@ -413,12 +401,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "66API",
-   "slug": "66api",
-   "rate": 0.062,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "狸念API",
    "slug": "api-linianai-com",
    "rate": 0.062,
@@ -543,12 +525,6 @@
    "slug": "botcf-com",
    "rate": 0.08,
    "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "CallAI中转",
-   "slug": "callai-one",
-   "rate": 0.08,
-   "model": "GPT-6.3 Astra"
   },
   {
    "name": "LinkAGI",
@@ -1309,7 +1285,7 @@
   {
    "name": "二道贩子API",
    "slug": "middleman-asia",
-   "rate": 0.233,
+   "rate": 0.234,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -1561,13 +1537,13 @@
   {
    "name": "Impact Relay",
    "slug": "impact-relay-com",
-   "rate": 0.333,
+   "rate": 0.334,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "SubRouter",
    "slug": "subrouter-ai",
-   "rate": 0.333,
+   "rate": 0.334,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -1631,12 +1607,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "GPTeam",
-   "slug": "portal-gpteamservices-com",
-   "rate": 0.4,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "I Code Easy",
    "slug": "icodeeasy-cc",
    "rate": 0.4,
@@ -1673,9 +1643,15 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "GPTeam",
+   "slug": "portal-gpteamservices-com",
+   "rate": 0.401,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "AIPM",
    "slug": "aipm9527-online",
-   "rate": 0.433,
+   "rate": 0.434,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -1807,36 +1783,18 @@
   {
    "name": "YCY API",
    "slug": "ycyapi-cn",
-   "rate": 0.533,
+   "rate": 0.534,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "佛爷API",
    "slug": "988665-xyz",
-   "rate": 0.533,
+   "rate": 0.534,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "12API",
    "slug": "12ai-org",
-   "rate": 0.6,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "3DP TokenHub",
-   "slug": "token-3dpclub-com",
-   "rate": 0.6,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "CC中转",
-   "slug": "yancc-cloud",
-   "rate": 0.6,
-   "model": "GPT-6.3 Astra"
-  },
-  {
-   "name": "OmniaKey",
-   "slug": "omniakey",
    "rate": 0.6,
    "model": "GPT-6.2 Sol"
   },
@@ -1859,27 +1817,45 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "3DP TokenHub",
+   "slug": "token-3dpclub-com",
+   "rate": 0.601,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "CC中转",
+   "slug": "yancc-cloud",
+   "rate": 0.601,
+   "model": "GPT-6.3 Astra"
+  },
+  {
+   "name": "OmniaKey",
+   "slug": "omniakey",
+   "rate": 0.601,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "Aiozium",
    "slug": "aiozium-com",
-   "rate": 0.667,
+   "rate": 0.668,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "MoleAPI",
    "slug": "moleapi-com",
-   "rate": 0.667,
+   "rate": 0.668,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "Sub站",
    "slug": "sub-yyaizh-com",
-   "rate": 0.667,
+   "rate": 0.668,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "鱼鱼连线",
    "slug": "yylx-io",
-   "rate": 0.667,
+   "rate": 0.668,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -1931,20 +1907,8 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "BigModel",
-   "slug": "bigmodel-ltd",
-   "rate": 0.8,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "GPT Agent",
    "slug": "gpt-agent-cc",
-   "rate": 0.8,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Passion8 API",
-   "slug": "passion8-cc",
    "rate": 0.8,
    "model": "GPT-6.2 Sol"
   },
@@ -1961,16 +1925,22 @@
    "model": "GPT-6.3 Astra"
   },
   {
-   "name": "A6api.co",
-   "slug": "a6api-co",
-   "rate": 0.833,
-   "model": "GPT-6.3 Astra"
+   "name": "BigModel",
+   "slug": "bigmodel-ltd",
+   "rate": 0.801,
+   "model": "GPT-6.2 Sol"
   },
   {
-   "name": "BOYOND API",
-   "slug": "rnapi-hair",
-   "rate": 0.84,
+   "name": "Passion8 API",
+   "slug": "passion8-cc",
+   "rate": 0.801,
    "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "A6api.co",
+   "slug": "a6api-co",
+   "rate": 0.835,
+   "model": "GPT-6.3 Astra"
   },
   {
    "name": "Code Duo",
@@ -1987,7 +1957,7 @@
   {
    "name": "Cooper-API",
    "slug": "cooper-api-com",
-   "rate": 0.867,
+   "rate": 0.868,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2011,12 +1981,6 @@
   {
    "name": "Apilio",
    "slug": "apilio-ai",
-   "rate": 1.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "HaoAI",
-   "slug": "hao-ai",
    "rate": 1.0,
    "model": "GPT-6.2 Sol"
   },
@@ -2045,18 +2009,6 @@
    "model": "GPT-6.2 Sol"
   },
   {
-   "name": "TimiCC",
-   "slug": "timicc-com",
-   "rate": 1.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "UnoRouter",
-   "slug": "unorouter-com",
-   "rate": 1.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "V-API",
    "slug": "api-gpt-ge",
    "rate": 1.0,
@@ -2075,15 +2027,33 @@
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "HaoAI",
+   "slug": "hao-ai",
+   "rate": 1.001,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "TimiCC",
+   "slug": "timicc-com",
+   "rate": 1.001,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "UnoRouter",
+   "slug": "unorouter-com",
+   "rate": 1.001,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "星期天AI",
    "slug": "weekly-day-top",
-   "rate": 1.0,
+   "rate": 1.001,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "草莓 API",
    "slug": "caomei-api-com",
-   "rate": 1.0,
+   "rate": 1.001,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2095,19 +2065,19 @@
   {
    "name": "起源Gateway",
    "slug": "gateway-qiorigin-com",
-   "rate": 1.2,
+   "rate": 1.202,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "ToAPIs",
    "slug": "toapis-cn",
-   "rate": 1.334,
+   "rate": 1.335,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "三头牛",
    "slug": "36niu-com",
-   "rate": 1.334,
+   "rate": 1.335,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2143,31 +2113,31 @@
   {
    "name": "1KEY",
    "slug": "1key-work",
-   "rate": 1.667,
+   "rate": 1.669,
    "model": "GPT-6.3 Astra"
   },
   {
    "name": "AgentGate",
    "slug": "agentgate-cc",
-   "rate": 1.667,
+   "rate": 1.669,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "FlyRouter",
    "slug": "flyrouter-ai",
-   "rate": 1.667,
+   "rate": 1.669,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "hiapi",
    "slug": "hiapi-ai",
-   "rate": 1.667,
+   "rate": 1.669,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "321AI",
    "slug": "321ai-cc",
-   "rate": 1.728,
+   "rate": 1.73,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2183,27 +2153,27 @@
    "model": "GPT-6.3 Astra"
   },
   {
-   "name": "Code Go",
-   "slug": "codegoai-com",
-   "rate": 2.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
-   "name": "Kie.ai",
-   "slug": "kie-ai",
-   "rate": 2.0,
-   "model": "GPT-6.2 Sol"
-  },
-  {
    "name": "OneChats",
    "slug": "chatapi-onechats-top",
    "rate": 2.0,
    "model": "GPT-6.2 Sol"
   },
   {
+   "name": "Code Go",
+   "slug": "codegoai-com",
+   "rate": 2.003,
+   "model": "GPT-6.2 Sol"
+  },
+  {
+   "name": "Kie.ai",
+   "slug": "kie-ai",
+   "rate": 2.003,
+   "model": "GPT-6.2 Sol"
+  },
+  {
    "name": "MartLLM",
    "slug": "martllm-com",
-   "rate": 2.31,
+   "rate": 2.313,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2215,19 +2185,19 @@
   {
    "name": "APIYI",
    "slug": "apiyi-com",
-   "rate": 3.334,
+   "rate": 3.338,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "Qiny API",
    "slug": "chatnewai-com",
-   "rate": 3.334,
+   "rate": 3.338,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "UniAPI",
    "slug": "uniapi-ai",
-   "rate": 3.334,
+   "rate": 3.338,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2239,37 +2209,37 @@
   {
    "name": "龙虾计划",
    "slug": "openclawplan-com",
-   "rate": 4.001,
+   "rate": 4.006,
    "model": "GPT-6.3 Astra"
   },
   {
    "name": "ZTAPI",
    "slug": "ztapi-vip",
-   "rate": 4.243,
+   "rate": 4.249,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "ClaudeApi",
    "slug": "claudeapi-com",
-   "rate": 4.334,
+   "rate": 4.34,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "Blank API",
    "slug": "blankapi-com",
-   "rate": 5.001,
+   "rate": 5.007,
    "model": "GPT-6.3 Astra"
   },
   {
    "name": "APIB",
    "slug": "apib-ai",
-   "rate": 5.334,
+   "rate": 5.341,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "GetGoAPI",
    "slug": "getgoapi-com",
-   "rate": 5.334,
+   "rate": 5.341,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2281,31 +2251,31 @@
   {
    "name": "AIsa",
    "slug": "aisa-one",
-   "rate": 6.668,
+   "rate": 6.676,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "Crazyrouter",
    "slug": "crazyrouter-com",
-   "rate": 6.668,
+   "rate": 6.676,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "DMXAPI Global",
    "slug": "dmxapi-com",
-   "rate": 6.668,
+   "rate": 6.676,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "OfoxAI",
    "slug": "ofox-io",
-   "rate": 6.668,
+   "rate": 6.676,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "OminiGate",
    "slug": "ominigate-ai",
-   "rate": 6.668,
+   "rate": 6.676,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2335,37 +2305,37 @@
   {
    "name": "yume API",
    "slug": "yumeapi-cn",
-   "rate": 8.001,
+   "rate": 8.012,
    "model": "GPT-6.3 Astra"
   },
   {
    "name": "NassaAPI",
    "slug": "nassaapi-xyz",
-   "rate": 10.001,
+   "rate": 10.014,
    "model": "GPT-6.3 Astra"
   },
   {
    "name": "EastX",
    "slug": "eastx-ai",
-   "rate": 10.668,
+   "rate": 10.682,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "Neco Api",
    "slug": "api-sbbbbbbbbb-xyz",
-   "rate": 12.502,
+   "rate": 12.518,
    "model": "GPT-6.3 Astra"
   },
   {
    "name": "睿库API",
    "slug": "rkapi-com",
-   "rate": 13.335,
+   "rate": 13.353,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "知界API",
    "slug": "zjapi-com",
-   "rate": 13.335,
+   "rate": 13.353,
    "model": "GPT-6.2 Sol"
   },
   {
@@ -2377,19 +2347,19 @@
   {
    "name": "CCLL.xyz",
    "slug": "ccll-xyz",
-   "rate": 20.003,
+   "rate": 20.029,
    "model": "GPT-6.3 Astra"
   },
   {
    "name": "SillyDream",
    "slug": "sillydream-top",
-   "rate": 53.341,
+   "rate": 53.41,
    "model": "GPT-6.2 Sol"
   },
   {
    "name": "New API",
    "slug": "apinexus-dpdns-org",
-   "rate": 63.343,
+   "rate": 63.425,
    "model": "GPT-6.3 Astra"
   }
  ],
@@ -2534,8 +2504,8 @@
     {
      "name": "MiloRouter",
      "slug": "milorouter",
-     "in": 0.0667,
-     "out": 0.3334,
+     "in": 0.0668,
+     "out": 0.3338,
      "rate": 0.033
     },
     {
@@ -2595,13 +2565,6 @@
      "rate": 0.04
     },
     {
-     "name": "Mcapple HUB",
-     "slug": "api-mcapple-top",
-     "in": 0.09,
-     "out": 0.45,
-     "rate": 0.045
-    },
-    {
      "name": "Nexrel Technologies",
      "slug": "api-nexrel-top",
      "in": 0.09,
@@ -2625,8 +2588,8 @@
     {
      "name": "TVTAPI",
      "slug": "tvtapi-com",
-     "in": 0.0945,
-     "out": 0.4724,
+     "in": 0.0946,
+     "out": 0.473,
      "rate": 0.047
     },
     {
@@ -2653,13 +2616,6 @@
     {
      "name": "apikl.ai",
      "slug": "apikl-ai",
-     "in": 0.1,
-     "out": 0.5,
-     "rate": 0.05
-    },
-    {
-     "name": "luciferai",
-     "slug": "luciferai-cc",
      "in": 0.1,
      "out": 0.5,
      "rate": 0.05
@@ -2716,8 +2672,8 @@
     {
      "name": "Fruit API",
      "slug": "cscxigua-com",
-     "in": 0.112,
-     "out": 0.6321,
+     "in": 0.1122,
+     "out": 0.6329,
      "rate": 0.056
     },
     {
@@ -2847,13 +2803,6 @@
      "rate": 0.06
     },
     {
-     "name": "66API",
-     "slug": "66api",
-     "in": 0.1232,
-     "out": 0.616,
-     "rate": 0.062
-    },
-    {
      "name": "Codex2API",
      "slug": "codex2api",
      "in": 0.13,
@@ -2877,8 +2826,8 @@
     {
      "name": "叙鸥·Xuo",
      "slug": "api-xuo-cc",
-     "in": 0.1334,
-     "out": 0.6668,
+     "in": 0.1335,
+     "out": 0.6676,
      "rate": 0.067
     },
     {
@@ -3073,8 +3022,8 @@
     {
      "name": "Tokence API",
      "slug": "ai-tokence-co",
-     "in": 0.1644,
-     "out": 0.822,
+     "in": 0.1646,
+     "out": 0.8231,
      "rate": 0.082
     },
     {
@@ -3220,8 +3169,8 @@
     {
      "name": "GetVibeAPI",
      "slug": "getvibeapi-com",
-     "in": 0.1994,
-     "out": 0.9955,
+     "in": 0.1996,
+     "out": 0.9968,
      "rate": 0.099
     },
     {
@@ -3428,13 +3377,6 @@
      "rate": 0.125
     },
     {
-     "name": "CallAI中转",
-     "slug": "callai-one",
-     "in": 0.26,
-     "out": 1.3,
-     "rate": 0.13
-    },
-    {
      "name": "Hi-Code",
      "slug": "hi-code-cc",
      "in": 0.26,
@@ -3451,8 +3393,8 @@
     {
      "name": "喵枢api",
      "slug": "miaomux-com",
-     "in": 0.274,
-     "out": 1.3701,
+     "in": 0.2744,
+     "out": 1.3718,
      "rate": 0.137
     },
     {
@@ -3696,8 +3638,8 @@
     {
      "name": "Helstare",
      "slug": "api-star-mc-top",
-     "in": 0.4001,
-     "out": 2.0003,
+     "in": 0.4006,
+     "out": 2.0029,
      "rate": 0.2
     },
     {
@@ -3738,8 +3680,8 @@
     {
      "name": "Runapi",
      "slug": "runapi-to",
-     "in": 0.4001,
-     "out": 2.0003,
+     "in": 0.4006,
+     "out": 2.0029,
      "rate": 0.2
     },
     {
@@ -3773,8 +3715,8 @@
     {
      "name": "lucen",
      "slug": "lucen-cc",
-     "in": 0.4001,
-     "out": 2.0003,
+     "in": 0.4006,
+     "out": 2.0029,
      "rate": 0.2
     },
     {
@@ -3808,9 +3750,9 @@
     {
      "name": "二道贩子API",
      "slug": "middleman-asia",
-     "in": 0.4667,
-     "out": 2.3337,
-     "rate": 0.233
+     "in": 0.4673,
+     "out": 2.3367,
+     "rate": 0.234
     },
     {
      "name": "AIHub",
@@ -3899,8 +3841,8 @@
     {
      "name": "ZZ OneAPI Console",
      "slug": "zzone-cc-cd",
-     "in": 0.5201,
-     "out": 2.6004,
+     "in": 0.5208,
+     "out": 2.6038,
      "rate": 0.26
     },
     {
@@ -3913,15 +3855,15 @@
     {
      "name": "sendapi",
      "slug": "sendapi-top",
-     "in": 0.5334,
-     "out": 2.6671,
+     "in": 0.5341,
+     "out": 2.6705,
      "rate": 0.267
     },
     {
      "name": "魔云 MOYUN AI",
      "slug": "moyunai-net",
-     "in": 0.5334,
-     "out": 2.6671,
+     "in": 0.5341,
+     "out": 2.6705,
      "rate": 0.267
     },
     {
@@ -3934,15 +3876,15 @@
     {
      "name": "CDNAI",
      "slug": "cdnai-org",
-     "in": 0.5884,
-     "out": 2.942,
+     "in": 0.5892,
+     "out": 2.9459,
      "rate": 0.294
     },
     {
      "name": "Tokenaas",
      "slug": "tokenaas-ai",
-     "in": 0.5884,
-     "out": 2.942,
+     "in": 0.5892,
+     "out": 2.9459,
      "rate": 0.294
     },
     {
@@ -4081,8 +4023,8 @@
     {
      "name": "智渡API",
      "slug": "zhiduapi-cc",
-     "in": 0.6001,
-     "out": 3.0004,
+     "in": 0.6009,
+     "out": 3.0043,
      "rate": 0.3
     },
     {
@@ -4116,16 +4058,16 @@
     {
      "name": "Impact Relay",
      "slug": "impact-relay-com",
-     "in": 0.6668,
-     "out": 3.3338,
-     "rate": 0.333
+     "in": 0.6676,
+     "out": 3.3382,
+     "rate": 0.334
     },
     {
      "name": "SubRouter",
      "slug": "subrouter-ai",
-     "in": 0.6668,
-     "out": 3.3338,
-     "rate": 0.333
+     "in": 0.6676,
+     "out": 3.3382,
+     "rate": 0.334
     },
     {
      "name": "Fantasy",
@@ -4151,15 +4093,15 @@
     {
      "name": "ToToAPI",
      "slug": "totoapi-cc",
-     "in": 0.7334,
-     "out": 3.6672,
+     "in": 0.7344,
+     "out": 3.672,
      "rate": 0.367
     },
     {
      "name": "Zerouter",
      "slug": "zerouter-ai",
-     "in": 0.762,
-     "out": 3.8101,
+     "in": 0.763,
+     "out": 3.815,
      "rate": 0.381
     },
     {
@@ -4202,13 +4144,6 @@
      "slug": "easyai-host",
      "in": 0.8,
      "out": 4.0,
-     "rate": 0.4
-    },
-    {
-     "name": "GPTeam",
-     "slug": "portal-gpteamservices-com",
-     "in": 0.8001,
-     "out": 4.0006,
      "rate": 0.4
     },
     {
@@ -4255,11 +4190,18 @@
      "rate": 0.4
     },
     {
+     "name": "GPTeam",
+     "slug": "portal-gpteamservices-com",
+     "in": 0.8012,
+     "out": 4.0058,
+     "rate": 0.401
+    },
+    {
      "name": "AIPM",
      "slug": "aipm9527-online",
-     "in": 0.8668,
-     "out": 4.334,
-     "rate": 0.433
+     "in": 0.8679,
+     "out": 4.3396,
+     "rate": 0.434
     },
     {
      "name": "CCCX中转站",
@@ -4404,16 +4346,16 @@
     {
      "name": "YCY API",
      "slug": "ycyapi-cn",
-     "in": 1.0668,
-     "out": 5.3341,
-     "rate": 0.533
+     "in": 1.0682,
+     "out": 5.341,
+     "rate": 0.534
     },
     {
      "name": "佛爷API",
      "slug": "988665-xyz",
-     "in": 1.0668,
-     "out": 5.3341,
-     "rate": 0.533
+     "in": 1.0682,
+     "out": 5.341,
+     "rate": 0.534
     },
     {
      "name": "12API",
@@ -4423,31 +4365,10 @@
      "rate": 0.6
     },
     {
-     "name": "3DP TokenHub",
-     "slug": "token-3dpclub-com",
-     "in": 1.2002,
-     "out": 6.0009,
-     "rate": 0.6
-    },
-    {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 1.2002,
-     "out": 6.0009,
-     "rate": 0.6
-    },
-    {
      "name": "TryAllAI",
      "slug": "api-tryallai-com",
      "in": 1.2,
      "out": 6.0,
-     "rate": 0.6
-    },
-    {
-     "name": "Wokey",
-     "slug": "wokey-ai",
-     "in": 1.2002,
-     "out": 6.0009,
      "rate": 0.6
     },
     {
@@ -4465,32 +4386,53 @@
      "rate": 0.6
     },
     {
+     "name": "3DP TokenHub",
+     "slug": "token-3dpclub-com",
+     "in": 1.2017,
+     "out": 6.0087,
+     "rate": 0.601
+    },
+    {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 1.2017,
+     "out": 6.0087,
+     "rate": 0.601
+    },
+    {
+     "name": "Wokey",
+     "slug": "wokey-ai",
+     "in": 1.2017,
+     "out": 6.0087,
+     "rate": 0.601
+    },
+    {
      "name": "Aiozium",
      "slug": "aiozium-com",
-     "in": 1.3335,
-     "out": 6.6677,
-     "rate": 0.667
+     "in": 1.3353,
+     "out": 6.6763,
+     "rate": 0.668
     },
     {
      "name": "MoleAPI",
      "slug": "moleapi-com",
-     "in": 1.3335,
-     "out": 6.6677,
-     "rate": 0.667
+     "in": 1.3353,
+     "out": 6.6763,
+     "rate": 0.668
     },
     {
      "name": "Sub站",
      "slug": "sub-yyaizh-com",
-     "in": 1.3335,
-     "out": 6.6677,
-     "rate": 0.667
+     "in": 1.3353,
+     "out": 6.6763,
+     "rate": 0.668
     },
     {
      "name": "鱼鱼连线",
      "slug": "yylx-io",
-     "in": 1.3335,
-     "out": 6.6677,
-     "rate": 0.667
+     "in": 1.3353,
+     "out": 6.6763,
+     "rate": 0.668
     },
     {
      "name": "CoreCode",
@@ -4549,24 +4491,10 @@
      "rate": 0.759
     },
     {
-     "name": "BigModel",
-     "slug": "bigmodel-ltd",
-     "in": 1.6002,
-     "out": 8.0012,
-     "rate": 0.8
-    },
-    {
      "name": "GPT Agent",
      "slug": "gpt-agent-cc",
      "in": 1.6,
      "out": 8.0,
-     "rate": 0.8
-    },
-    {
-     "name": "Passion8 API",
-     "slug": "passion8-cc",
-     "in": 1.6002,
-     "out": 8.0012,
      "rate": 0.8
     },
     {
@@ -4577,11 +4505,18 @@
      "rate": 0.8
     },
     {
-     "name": "BOYOND API",
-     "slug": "rnapi-hair",
-     "in": 1.68,
-     "out": 8.4,
-     "rate": 0.84
+     "name": "BigModel",
+     "slug": "bigmodel-ltd",
+     "in": 1.6023,
+     "out": 8.0116,
+     "rate": 0.801
+    },
+    {
+     "name": "Passion8 API",
+     "slug": "passion8-cc",
+     "in": 1.6023,
+     "out": 8.0116,
+     "rate": 0.801
     },
     {
      "name": "Code Duo",
@@ -4600,9 +4535,9 @@
     {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
-     "in": 1.7336,
-     "out": 8.6679,
-     "rate": 0.867
+     "in": 1.7358,
+     "out": 8.6792,
+     "rate": 0.868
     },
     {
      "name": "To-Tokens",
@@ -4647,13 +4582,6 @@
      "rate": 1.0
     },
     {
-     "name": "HaoAI",
-     "slug": "hao-ai",
-     "in": 2.0003,
-     "out": 10.0015,
-     "rate": 1.0
-    },
-    {
      "name": "Kkaiapi",
      "slug": "kkaiapi-com",
      "in": 2.0,
@@ -4682,20 +4610,6 @@
      "rate": 1.0
     },
     {
-     "name": "TimiCC",
-     "slug": "timicc-com",
-     "in": 2.0003,
-     "out": 10.0015,
-     "rate": 1.0
-    },
-    {
-     "name": "UnoRouter",
-     "slug": "unorouter-com",
-     "in": 2.0003,
-     "out": 10.0015,
-     "rate": 1.0
-    },
-    {
      "name": "V-API",
      "slug": "api-gpt-ge",
      "in": 2.0,
@@ -4717,18 +4631,39 @@
      "rate": 1.0
     },
     {
+     "name": "HaoAI",
+     "slug": "hao-ai",
+     "in": 2.0029,
+     "out": 10.0145,
+     "rate": 1.001
+    },
+    {
+     "name": "TimiCC",
+     "slug": "timicc-com",
+     "in": 2.0029,
+     "out": 10.0145,
+     "rate": 1.001
+    },
+    {
+     "name": "UnoRouter",
+     "slug": "unorouter-com",
+     "in": 2.0029,
+     "out": 10.0145,
+     "rate": 1.001
+    },
+    {
      "name": "星期天AI",
      "slug": "weekly-day-top",
-     "in": 2.0003,
-     "out": 10.0015,
-     "rate": 1.0
+     "in": 2.0029,
+     "out": 10.0145,
+     "rate": 1.001
     },
     {
      "name": "草莓 API",
      "slug": "caomei-api-com",
-     "in": 2.0003,
-     "out": 10.0015,
-     "rate": 1.0
+     "in": 2.0029,
+     "out": 10.0145,
+     "rate": 1.001
     },
     {
      "name": "PPToken CC",
@@ -4740,23 +4675,23 @@
     {
      "name": "起源Gateway",
      "slug": "gateway-qiorigin-com",
-     "in": 2.4004,
-     "out": 12.0018,
-     "rate": 1.2
+     "in": 2.4035,
+     "out": 12.0173,
+     "rate": 1.202
     },
     {
      "name": "ToAPIs",
      "slug": "toapis-cn",
-     "in": 2.6671,
-     "out": 13.3353,
-     "rate": 1.334
+     "in": 2.6705,
+     "out": 13.3526,
+     "rate": 1.335
     },
     {
      "name": "三头牛",
      "slug": "36niu-com",
-     "in": 2.6671,
-     "out": 13.3353,
-     "rate": 1.334
+     "in": 2.6705,
+     "out": 13.3526,
+     "rate": 1.335
     },
     {
      "name": "Lumda AI",
@@ -4789,37 +4724,37 @@
     {
      "name": "AgentGate",
      "slug": "agentgate-cc",
-     "in": 3.3338,
-     "out": 16.6691,
-     "rate": 1.667
+     "in": 3.3382,
+     "out": 16.6908,
+     "rate": 1.669
     },
     {
      "name": "CC中转",
      "slug": "yancc-cloud",
-     "in": 3.3338,
-     "out": 16.6691,
-     "rate": 1.667
+     "in": 3.3382,
+     "out": 16.6908,
+     "rate": 1.669
     },
     {
      "name": "FlyRouter",
      "slug": "flyrouter-ai",
-     "in": 3.3338,
-     "out": 16.6691,
-     "rate": 1.667
+     "in": 3.3382,
+     "out": 16.6908,
+     "rate": 1.669
     },
     {
      "name": "hiapi",
      "slug": "hiapi-ai",
-     "in": 3.3338,
-     "out": 16.6691,
-     "rate": 1.667
+     "in": 3.3382,
+     "out": 16.6908,
+     "rate": 1.669
     },
     {
      "name": "321AI",
      "slug": "321ai-cc",
-     "in": 3.4565,
-     "out": 17.2825,
-     "rate": 1.728
+     "in": 3.461,
+     "out": 17.305,
+     "rate": 1.73
     },
     {
      "name": "ccgo",
@@ -4843,20 +4778,6 @@
      "rate": 2.0
     },
     {
-     "name": "Code Go",
-     "slug": "codegoai-com",
-     "in": 4.0006,
-     "out": 20.0029,
-     "rate": 2.0
-    },
-    {
-     "name": "Kie.ai",
-     "slug": "kie-ai",
-     "in": 4.0006,
-     "out": 20.0029,
-     "rate": 2.0
-    },
-    {
      "name": "OneChats",
      "slug": "chatapi-onechats-top",
      "in": 4.0,
@@ -4864,11 +4785,25 @@
      "rate": 2.0
     },
     {
+     "name": "Code Go",
+     "slug": "codegoai-com",
+     "in": 4.0058,
+     "out": 20.0289,
+     "rate": 2.003
+    },
+    {
+     "name": "Kie.ai",
+     "slug": "kie-ai",
+     "in": 4.0058,
+     "out": 20.0289,
+     "rate": 2.003
+    },
+    {
      "name": "MartLLM",
      "slug": "martllm-com",
-     "in": 4.6207,
-     "out": 23.1034,
-     "rate": 2.31
+     "in": 4.6267,
+     "out": 23.1334,
+     "rate": 2.313
     },
     {
      "name": "Lanln",
@@ -4880,30 +4815,30 @@
     {
      "name": "A6api.co",
      "slug": "a6api-co",
-     "in": 6.6677,
-     "out": 6.6677,
-     "rate": 3.334
+     "in": 6.6763,
+     "out": 6.6763,
+     "rate": 3.338
     },
     {
      "name": "APIYI",
      "slug": "apiyi-com",
-     "in": 6.6677,
-     "out": 33.3383,
-     "rate": 3.334
+     "in": 6.6763,
+     "out": 33.3815,
+     "rate": 3.338
     },
     {
      "name": "Qiny API",
      "slug": "chatnewai-com",
-     "in": 6.6677,
-     "out": 33.3383,
-     "rate": 3.334
+     "in": 6.6763,
+     "out": 33.3815,
+     "rate": 3.338
     },
     {
      "name": "UniAPI",
      "slug": "uniapi-ai",
-     "in": 6.6677,
-     "out": 33.3383,
-     "rate": 3.334
+     "in": 6.6763,
+     "out": 33.3815,
+     "rate": 3.338
     },
     {
      "name": "momoAPICodex",
@@ -4915,16 +4850,16 @@
     {
      "name": "ZTAPI",
      "slug": "ztapi-vip",
-     "in": 8.4866,
-     "out": 42.4309,
-     "rate": 4.243
+     "in": 8.4976,
+     "out": 42.486,
+     "rate": 4.249
     },
     {
      "name": "ClaudeApi",
      "slug": "claudeapi-com",
-     "in": 8.6679,
-     "out": 43.3397,
-     "rate": 4.334
+     "in": 8.6792,
+     "out": 43.3959,
+     "rate": 4.34
     },
     {
      "name": "MyToken API",
@@ -4936,16 +4871,16 @@
     {
      "name": "APIB",
      "slug": "apib-ai",
-     "in": 10.6682,
-     "out": 53.3412,
-     "rate": 5.334
+     "in": 10.6821,
+     "out": 53.4104,
+     "rate": 5.341
     },
     {
      "name": "GetGoAPI",
      "slug": "getgoapi-com",
-     "in": 10.6682,
-     "out": 53.3412,
-     "rate": 5.334
+     "in": 10.6821,
+     "out": 53.4104,
+     "rate": 5.341
     },
     {
      "name": "NOVA AI",
@@ -4971,51 +4906,51 @@
     {
      "name": "Blank API",
      "slug": "blankapi-com",
-     "in": 12.5018,
-     "out": 62.5092,
-     "rate": 6.251
+     "in": 12.5181,
+     "out": 62.5903,
+     "rate": 6.259
     },
     {
      "name": "AIsa",
      "slug": "aisa-one",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 6.668
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 6.676
     },
     {
      "name": "Crazyrouter",
      "slug": "crazyrouter-com",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 6.668
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 6.676
     },
     {
      "name": "DMXAPI Global",
      "slug": "dmxapi-com",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 6.668
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 6.676
     },
     {
      "name": "OfoxAI",
      "slug": "ofox-io",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 6.668
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 6.676
     },
     {
      "name": "OminiGate",
      "slug": "ominigate-ai",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 6.668
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 6.676
     },
     {
      "name": "V-API",
      "slug": "vveai-com",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 6.668
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 6.676
     },
     {
      "name": "JuAPI 助力企业AI转型",
@@ -5048,37 +4983,37 @@
     {
      "name": "龙虾计划",
      "slug": "openclawplan-com",
-     "in": 20.0029,
-     "out": 100.0148,
-     "rate": 10.001
+     "in": 20.0289,
+     "out": 100.1445,
+     "rate": 10.014
     },
     {
      "name": "EastX",
      "slug": "eastx-ai",
-     "in": 21.3365,
-     "out": 80.0118,
-     "rate": 10.668
+     "in": 21.3642,
+     "out": 80.1156,
+     "rate": 10.682
     },
     {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
-     "in": 26.6706,
-     "out": 160.0236,
-     "rate": 13.335
+     "in": 26.7052,
+     "out": 160.2312,
+     "rate": 13.353
     },
     {
      "name": "睿库API",
      "slug": "rkapi-com",
-     "in": 26.6706,
-     "out": 133.353,
-     "rate": 13.335
+     "in": 26.7052,
+     "out": 133.526,
+     "rate": 13.353
     },
     {
      "name": "知界API",
      "slug": "zjapi-com",
-     "in": 26.6706,
-     "out": 133.353,
-     "rate": 13.335
+     "in": 26.7052,
+     "out": 133.526,
+     "rate": 13.353
     },
     {
      "name": "Wytkt API",
@@ -5090,9 +5025,9 @@
     {
      "name": "NassaAPI",
      "slug": "nassaapi-xyz",
-     "in": 33.3383,
-     "out": 166.6912,
-     "rate": 16.669
+     "in": 33.3815,
+     "out": 166.9075,
+     "rate": 16.691
     },
     {
      "name": "Clodex",
@@ -5104,16 +5039,16 @@
     {
      "name": "SillyDream",
      "slug": "sillydream-top",
-     "in": 106.6824,
-     "out": 533.412,
-     "rate": 53.341
+     "in": 106.8208,
+     "out": 534.104,
+     "rate": 53.41
     },
     {
      "name": "New API",
      "slug": "apinexus-dpdns-org",
-     "in": 500.0738,
-     "out": 2500.3688,
-     "rate": 250.037
+     "in": 500.7225,
+     "out": 2503.6125,
+     "rate": 250.361
     }
    ]
   },
@@ -5121,7 +5056,7 @@
    "model_key": "gpt-6-3-astra",
    "price_slug": "gpt-6-3-astra",
    "label": "GPT-6.3 Astra",
-   "median_rate": 0.16,
+   "median_rate": 0.163,
    "own_page": true,
    "current": true,
    "official_in": 8.0,
@@ -5264,8 +5199,8 @@
     {
      "name": "MiloRouter",
      "slug": "milorouter",
-     "in": 0.2667,
-     "out": 1.3335,
+     "in": 0.2671,
+     "out": 1.3353,
      "rate": 0.033
     },
     {
@@ -5339,13 +5274,6 @@
      "rate": 0.04
     },
     {
-     "name": "Mcapple HUB",
-     "slug": "api-mcapple-top",
-     "in": 0.36,
-     "out": 1.8,
-     "rate": 0.045
-    },
-    {
      "name": "XINGYI API",
      "slug": "xingyi888-com",
      "in": 0.36,
@@ -5397,13 +5325,6 @@
     {
      "name": "apikl.ai",
      "slug": "apikl-ai",
-     "in": 0.4,
-     "out": 2.0,
-     "rate": 0.05
-    },
-    {
-     "name": "luciferai",
-     "slug": "luciferai-cc",
      "in": 0.4,
      "out": 2.0,
      "rate": 0.05
@@ -5577,13 +5498,6 @@
      "rate": 0.06
     },
     {
-     "name": "66API",
-     "slug": "66api",
-     "in": 0.4928,
-     "out": 2.464,
-     "rate": 0.062
-    },
-    {
      "name": "狸念API",
      "slug": "api-linianai-com",
      "in": 0.5,
@@ -5614,8 +5528,8 @@
     {
      "name": "叙鸥·Xuo",
      "slug": "api-xuo-cc",
-     "in": 0.5334,
-     "out": 2.6671,
+     "in": 0.5341,
+     "out": 2.6705,
      "rate": 0.067
     },
     {
@@ -5719,8 +5633,8 @@
     {
      "name": "TVTAPI",
      "slug": "tvtapi-com",
-     "in": 0.6241,
-     "out": 3.1205,
+     "in": 0.6249,
+     "out": 3.1245,
      "rate": 0.078
     },
     {
@@ -5733,13 +5647,6 @@
     {
      "name": "Bot Compute Fabric",
      "slug": "botcf-com",
-     "in": 0.64,
-     "out": 3.2,
-     "rate": 0.08
-    },
-    {
-     "name": "CallAI中转",
-     "slug": "callai-one",
      "in": 0.64,
      "out": 3.2,
      "rate": 0.08
@@ -5992,8 +5899,8 @@
     {
      "name": "GetVibeAPI",
      "slug": "getvibeapi-com",
-     "in": 0.7948,
-     "out": 3.9739,
+     "in": 0.7958,
+     "out": 3.9791,
      "rate": 0.099
     },
     {
@@ -6251,8 +6158,8 @@
     {
      "name": "喵枢api",
      "slug": "miaomux-com",
-     "in": 1.0961,
-     "out": 5.4803,
+     "in": 1.0975,
+     "out": 5.4874,
      "rate": 0.137
     },
     {
@@ -6482,8 +6389,8 @@
     {
      "name": "Helstare",
      "slug": "api-star-mc-top",
-     "in": 1.6002,
-     "out": 8.0012,
+     "in": 1.6023,
+     "out": 8.0116,
      "rate": 0.2
     },
     {
@@ -6517,8 +6424,8 @@
     {
      "name": "Runapi",
      "slug": "runapi-to",
-     "in": 1.6002,
-     "out": 8.0012,
+     "in": 1.6023,
+     "out": 8.0116,
      "rate": 0.2
     },
     {
@@ -6559,8 +6466,8 @@
     {
      "name": "lucen",
      "slug": "lucen-cc",
-     "in": 1.6002,
-     "out": 8.0012,
+     "in": 1.6023,
+     "out": 8.0116,
      "rate": 0.2
     },
     {
@@ -6580,9 +6487,9 @@
     {
      "name": "二道贩子API",
      "slug": "middleman-asia",
-     "in": 1.8669,
-     "out": 9.3347,
-     "rate": 0.233
+     "in": 1.8694,
+     "out": 9.3468,
+     "rate": 0.234
     },
     {
      "name": "AutoRouter",
@@ -6657,22 +6564,22 @@
     {
      "name": "ZZ OneAPI Console",
      "slug": "zzone-cc-cd",
-     "in": 2.0803,
-     "out": 10.4015,
+     "in": 2.083,
+     "out": 10.415,
      "rate": 0.26
     },
     {
      "name": "sendapi",
      "slug": "sendapi-top",
-     "in": 2.1336,
-     "out": 10.6682,
+     "in": 2.1364,
+     "out": 10.6821,
      "rate": 0.267
     },
     {
      "name": "魔云 MOYUN AI",
      "slug": "moyunai-net",
-     "in": 2.1336,
-     "out": 10.6682,
+     "in": 2.1364,
+     "out": 10.6821,
      "rate": 0.267
     },
     {
@@ -6692,29 +6599,29 @@
     {
      "name": "Wisteria AI",
      "slug": "wisteria-day",
-     "in": 2.2861,
-     "out": 11.4303,
+     "in": 2.289,
+     "out": 11.4451,
      "rate": 0.286
     },
     {
      "name": "CDNAI",
      "slug": "cdnai-org",
-     "in": 2.3523,
-     "out": 11.7617,
+     "in": 2.3554,
+     "out": 11.777,
      "rate": 0.294
     },
     {
      "name": "Fruit API",
      "slug": "cscxigua-com",
-     "in": 2.3536,
-     "out": 11.7681,
+     "in": 2.3567,
+     "out": 11.7834,
      "rate": 0.294
     },
     {
      "name": "Tokenaas",
      "slug": "tokenaas-ai",
-     "in": 2.3539,
-     "out": 11.7697,
+     "in": 2.357,
+     "out": 11.785,
      "rate": 0.294
     },
     {
@@ -6811,8 +6718,8 @@
     {
      "name": "智渡API",
      "slug": "zhiduapi-cc",
-     "in": 2.4004,
-     "out": 12.0018,
+     "in": 2.4035,
+     "out": 12.0173,
      "rate": 0.3
     },
     {
@@ -6853,16 +6760,16 @@
     {
      "name": "Impact Relay",
      "slug": "impact-relay-com",
-     "in": 2.6671,
-     "out": 13.3353,
-     "rate": 0.333
+     "in": 2.6705,
+     "out": 13.3526,
+     "rate": 0.334
     },
     {
      "name": "SubRouter",
      "slug": "subrouter-ai",
-     "in": 2.6671,
-     "out": 13.3353,
-     "rate": 0.333
+     "in": 2.6705,
+     "out": 13.3526,
+     "rate": 0.334
     },
     {
      "name": "Fantasy",
@@ -6874,22 +6781,22 @@
     {
      "name": "ToToAPI",
      "slug": "totoapi-cc",
-     "in": 2.9338,
-     "out": 14.6688,
+     "in": 2.9376,
+     "out": 14.6879,
      "rate": 0.367
     },
     {
      "name": "Wokey",
      "slug": "wokey-ai",
-     "in": 2.9338,
-     "out": 14.6688,
+     "in": 2.9376,
+     "out": 14.6879,
      "rate": 0.367
     },
     {
      "name": "Zerouter",
      "slug": "zerouter-ai",
-     "in": 3.0458,
-     "out": 15.2289,
+     "in": 3.0497,
+     "out": 15.2487,
      "rate": 0.381
     },
     {
@@ -6928,13 +6835,6 @@
      "rate": 0.4
     },
     {
-     "name": "GPTeam",
-     "slug": "portal-gpteamservices-com",
-     "in": 3.2005,
-     "out": 16.0024,
-     "rate": 0.4
-    },
-    {
      "name": "I Code Easy",
      "slug": "icodeeasy-cc",
      "in": 3.2,
@@ -6956,11 +6856,18 @@
      "rate": 0.4
     },
     {
+     "name": "GPTeam",
+     "slug": "portal-gpteamservices-com",
+     "in": 3.2046,
+     "out": 16.0231,
+     "rate": 0.401
+    },
+    {
      "name": "AIPM",
      "slug": "aipm9527-online",
-     "in": 3.4672,
-     "out": 17.3359,
-     "rate": 0.433
+     "in": 3.4717,
+     "out": 17.3584,
+     "rate": 0.434
     },
     {
      "name": "LaneAI",
@@ -7063,36 +6970,22 @@
     {
      "name": "YCY API",
      "slug": "ycyapi-cn",
-     "in": 4.2673,
-     "out": 21.3365,
-     "rate": 0.533
+     "in": 4.2728,
+     "out": 21.3642,
+     "rate": 0.534
     },
     {
      "name": "佛爷API",
      "slug": "988665-xyz",
-     "in": 4.2673,
-     "out": 21.3365,
-     "rate": 0.533
+     "in": 4.2728,
+     "out": 21.3642,
+     "rate": 0.534
     },
     {
      "name": "12API",
      "slug": "12ai-org",
      "in": 4.8,
      "out": 24.0,
-     "rate": 0.6
-    },
-    {
-     "name": "CC中转",
-     "slug": "yancc-cloud",
-     "in": 4.8007,
-     "out": 24.0035,
-     "rate": 0.6
-    },
-    {
-     "name": "OmniaKey",
-     "slug": "omniakey",
-     "in": 4.8007,
-     "out": 24.0035,
      "rate": 0.6
     },
     {
@@ -7110,32 +7003,46 @@
      "rate": 0.6
     },
     {
+     "name": "CC中转",
+     "slug": "yancc-cloud",
+     "in": 4.8069,
+     "out": 24.0347,
+     "rate": 0.601
+    },
+    {
+     "name": "OmniaKey",
+     "slug": "omniakey",
+     "in": 4.8069,
+     "out": 24.0347,
+     "rate": 0.601
+    },
+    {
      "name": "Aiozium",
      "slug": "aiozium-com",
-     "in": 5.3341,
-     "out": 26.6706,
-     "rate": 0.667
+     "in": 5.341,
+     "out": 26.7052,
+     "rate": 0.668
     },
     {
      "name": "MoleAPI",
      "slug": "moleapi-com",
-     "in": 5.3341,
-     "out": 26.6706,
-     "rate": 0.667
+     "in": 5.341,
+     "out": 26.7052,
+     "rate": 0.668
     },
     {
      "name": "Sub站",
      "slug": "sub-yyaizh-com",
-     "in": 5.3341,
-     "out": 26.6706,
-     "rate": 0.667
+     "in": 5.341,
+     "out": 26.7052,
+     "rate": 0.668
     },
     {
      "name": "鱼鱼连线",
      "slug": "yylx-io",
-     "in": 5.3341,
-     "out": 26.6706,
-     "rate": 0.667
+     "in": 5.341,
+     "out": 26.7052,
+     "rate": 0.668
     },
     {
      "name": "CoreCode",
@@ -7180,24 +7087,10 @@
      "rate": 0.759
     },
     {
-     "name": "BigModel",
-     "slug": "bigmodel-ltd",
-     "in": 6.4009,
-     "out": 32.0047,
-     "rate": 0.8
-    },
-    {
      "name": "GPT Agent",
      "slug": "gpt-agent-cc",
      "in": 6.4,
      "out": 32.0,
-     "rate": 0.8
-    },
-    {
-     "name": "Passion8 API",
-     "slug": "passion8-cc",
-     "in": 6.4009,
-     "out": 32.0047,
      "rate": 0.8
     },
     {
@@ -7215,11 +7108,25 @@
      "rate": 0.8
     },
     {
+     "name": "BigModel",
+     "slug": "bigmodel-ltd",
+     "in": 6.4092,
+     "out": 32.0462,
+     "rate": 0.801
+    },
+    {
+     "name": "Passion8 API",
+     "slug": "passion8-cc",
+     "in": 6.4092,
+     "out": 32.0462,
+     "rate": 0.801
+    },
+    {
      "name": "A6api.co",
      "slug": "a6api-co",
-     "in": 6.6677,
-     "out": 6.6677,
-     "rate": 0.833
+     "in": 6.6763,
+     "out": 6.6763,
+     "rate": 0.835
     },
     {
      "name": "Code Duo",
@@ -7238,9 +7145,9 @@
     {
      "name": "Cooper-API",
      "slug": "cooper-api-com",
-     "in": 6.9344,
-     "out": 34.6718,
-     "rate": 0.867
+     "in": 6.9434,
+     "out": 34.7168,
+     "rate": 0.868
     },
     {
      "name": "YQI AI · 元启",
@@ -7271,13 +7178,6 @@
      "rate": 1.0
     },
     {
-     "name": "HaoAI",
-     "slug": "hao-ai",
-     "in": 8.0012,
-     "out": 40.0059,
-     "rate": 1.0
-    },
-    {
      "name": "Kkaiapi",
      "slug": "kkaiapi-com",
      "in": 8.0,
@@ -7299,20 +7199,6 @@
      "rate": 1.0
     },
     {
-     "name": "TimiCC",
-     "slug": "timicc-com",
-     "in": 8.0012,
-     "out": 40.0059,
-     "rate": 1.0
-    },
-    {
-     "name": "UnoRouter",
-     "slug": "unorouter-com",
-     "in": 8.0012,
-     "out": 40.0059,
-     "rate": 1.0
-    },
-    {
      "name": "V-API",
      "slug": "api-gpt-ge",
      "in": 8.0,
@@ -7327,13 +7213,6 @@
      "rate": 1.0
     },
     {
-     "name": "星期天AI",
-     "slug": "weekly-day-top",
-     "in": 8.0012,
-     "out": 40.0059,
-     "rate": 1.0
-    },
-    {
      "name": "维塔斯 AI",
      "slug": "aiwts-com",
      "in": 8.0,
@@ -7341,11 +7220,39 @@
      "rate": 1.0
     },
     {
+     "name": "HaoAI",
+     "slug": "hao-ai",
+     "in": 8.0116,
+     "out": 40.0578,
+     "rate": 1.001
+    },
+    {
+     "name": "TimiCC",
+     "slug": "timicc-com",
+     "in": 8.0116,
+     "out": 40.0578,
+     "rate": 1.001
+    },
+    {
+     "name": "UnoRouter",
+     "slug": "unorouter-com",
+     "in": 8.0116,
+     "out": 40.0578,
+     "rate": 1.001
+    },
+    {
+     "name": "星期天AI",
+     "slug": "weekly-day-top",
+     "in": 8.0116,
+     "out": 40.0578,
+     "rate": 1.001
+    },
+    {
      "name": "草莓 API",
      "slug": "caomei-api-com",
-     "in": 8.0012,
-     "out": 40.0059,
-     "rate": 1.0
+     "in": 8.0116,
+     "out": 40.0578,
+     "rate": 1.001
     },
     {
      "name": "MyToken API",
@@ -7357,23 +7264,23 @@
     {
      "name": "起源Gateway",
      "slug": "gateway-qiorigin-com",
-     "in": 9.6014,
-     "out": 48.0071,
-     "rate": 1.2
+     "in": 9.6139,
+     "out": 48.0694,
+     "rate": 1.202
     },
     {
      "name": "ToAPIs",
      "slug": "toapis-cn",
-     "in": 10.6682,
-     "out": 53.3412,
-     "rate": 1.334
+     "in": 10.6821,
+     "out": 53.4104,
+     "rate": 1.335
     },
     {
      "name": "三头牛",
      "slug": "36niu-com",
-     "in": 10.6682,
-     "out": 53.3412,
-     "rate": 1.334
+     "in": 10.6821,
+     "out": 53.4104,
+     "rate": 1.335
     },
     {
      "name": "Portdan AI",
@@ -7420,37 +7327,37 @@
     {
      "name": "1KEY",
      "slug": "1key-work",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 1.667
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 1.669
     },
     {
      "name": "AgentGate",
      "slug": "agentgate-cc",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 1.667
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 1.669
     },
     {
      "name": "FlyRouter",
      "slug": "flyrouter-ai",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 1.667
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 1.669
     },
     {
      "name": "hiapi",
      "slug": "hiapi-ai",
-     "in": 13.3353,
-     "out": 66.6765,
-     "rate": 1.667
+     "in": 13.3526,
+     "out": 66.763,
+     "rate": 1.669
     },
     {
      "name": "321AI",
      "slug": "321ai-cc",
-     "in": 14.4021,
-     "out": 72.0106,
-     "rate": 1.8
+     "in": 14.4208,
+     "out": 72.104,
+     "rate": 1.803
     },
     {
      "name": "UNIKEY",
@@ -7460,13 +7367,6 @@
      "rate": 1.875
     },
     {
-     "name": "Code Go",
-     "slug": "codegoai-com",
-     "in": 16.0024,
-     "out": 80.0118,
-     "rate": 2.0
-    },
-    {
      "name": "OneChats",
      "slug": "chatapi-onechats-top",
      "in": 16.0,
@@ -7474,11 +7374,18 @@
      "rate": 2.0
     },
     {
+     "name": "Code Go",
+     "slug": "codegoai-com",
+     "in": 16.0231,
+     "out": 80.1156,
+     "rate": 2.003
+    },
+    {
      "name": "MartLLM",
      "slug": "martllm-com",
-     "in": 20.7231,
-     "out": 103.6153,
-     "rate": 2.59
+     "in": 20.7499,
+     "out": 103.7497,
+     "rate": 2.594
     },
     {
      "name": "Lanln",
@@ -7490,65 +7397,65 @@
     {
      "name": "APIYI",
      "slug": "apiyi-com",
-     "in": 26.6706,
-     "out": 133.353,
-     "rate": 3.334
+     "in": 26.7052,
+     "out": 133.526,
+     "rate": 3.338
     },
     {
      "name": "Qiny API",
      "slug": "chatnewai-com",
-     "in": 26.6706,
-     "out": 133.353,
-     "rate": 3.334
+     "in": 26.7052,
+     "out": 133.526,
+     "rate": 3.338
     },
     {
      "name": "UniAPI",
      "slug": "uniapi-ai",
-     "in": 26.6706,
-     "out": 133.353,
-     "rate": 3.334
+     "in": 26.7052,
+     "out": 133.526,
+     "rate": 3.338
     },
     {
      "name": "龙虾计划",
      "slug": "openclawplan-com",
-     "in": 32.0047,
-     "out": 160.0236,
-     "rate": 4.001
+     "in": 32.0462,
+     "out": 160.2312,
+     "rate": 4.006
     },
     {
      "name": "ZTAPI",
      "slug": "ztapi-vip",
-     "in": 33.945,
-     "out": 169.7224,
-     "rate": 4.243
+     "in": 33.989,
+     "out": 169.9425,
+     "rate": 4.249
     },
     {
      "name": "ClaudeApi",
      "slug": "claudeapi-com",
-     "in": 34.6718,
-     "out": 173.3589,
-     "rate": 4.334
+     "in": 34.7168,
+     "out": 173.5838,
+     "rate": 4.34
     },
     {
      "name": "Blank API",
      "slug": "blankapi-com",
-     "in": 40.0059,
-     "out": 200.0295,
-     "rate": 5.001
+     "in": 40.0578,
+     "out": 200.289,
+     "rate": 5.007
     },
     {
      "name": "APIB",
      "slug": "apib-ai",
-     "in": 42.673,
-     "out": 213.3648,
-     "rate": 5.334
+     "in": 42.7283,
+     "out": 213.6416,
+     "rate": 5.341
     },
     {
      "name": "GetGoAPI",
      "slug": "getgoapi-com",
-     "in": 42.673,
-     "out": 213.3648,
-     "rate": 5.334
+     "in": 42.7283,
+     "out": 213.6416,
+     "rate": 5.341
     },
     {
      "name": "Xiamiapi",
@@ -7560,37 +7467,37 @@
     {
      "name": "AIsa",
      "slug": "aisa-one",
-     "in": 53.3412,
-     "out": 266.706,
-     "rate": 6.668
+     "in": 53.4104,
+     "out": 267.052,
+     "rate": 6.676
     },
     {
      "name": "Crazyrouter",
      "slug": "crazyrouter-com",
-     "in": 53.3412,
-     "out": 266.706,
-     "rate": 6.668
+     "in": 53.4104,
+     "out": 267.052,
+     "rate": 6.676
     },
     {
      "name": "DMXAPI Global",
      "slug": "dmxapi-com",
-     "in": 53.3412,
-     "out": 266.706,
-     "rate": 6.668
+     "in": 53.4104,
+     "out": 267.052,
+     "rate": 6.676
     },
     {
      "name": "OfoxAI",
      "slug": "ofox-io",
-     "in": 53.3412,
-     "out": 266.706,
-     "rate": 6.668
+     "in": 53.4104,
+     "out": 267.052,
+     "rate": 6.676
     },
     {
      "name": "V-API",
      "slug": "vveai-com",
-     "in": 53.3412,
-     "out": 266.706,
-     "rate": 6.668
+     "in": 53.4104,
+     "out": 267.052,
+     "rate": 6.676
     },
     {
      "name": "JuAPI 助力企业AI转型",
@@ -7616,44 +7523,44 @@
     {
      "name": "yume API",
      "slug": "yumeapi-cn",
-     "in": 64.0094,
-     "out": 320.0472,
-     "rate": 8.001
+     "in": 64.0925,
+     "out": 320.4624,
+     "rate": 8.012
     },
     {
      "name": "NassaAPI",
      "slug": "nassaapi-xyz",
-     "in": 80.0118,
-     "out": 400.059,
-     "rate": 10.001
+     "in": 80.1156,
+     "out": 400.578,
+     "rate": 10.014
     },
     {
      "name": "EastX",
      "slug": "eastx-ai",
-     "in": 85.3459,
-     "out": 426.7296,
-     "rate": 10.668
+     "in": 85.4566,
+     "out": 427.2832,
+     "rate": 10.682
     },
     {
      "name": "Neco Api",
      "slug": "api-sbbbbbbbbb-xyz",
-     "in": 100.0148,
-     "out": 500.0738,
-     "rate": 12.502
+     "in": 100.1445,
+     "out": 500.7225,
+     "rate": 12.518
     },
     {
      "name": "睿库API",
      "slug": "rkapi-com",
-     "in": 106.6824,
-     "out": 533.412,
-     "rate": 13.335
+     "in": 106.8208,
+     "out": 534.104,
+     "rate": 13.353
     },
     {
      "name": "知界API",
      "slug": "zjapi-com",
-     "in": 106.6824,
-     "out": 533.412,
-     "rate": 13.335
+     "in": 106.8208,
+     "out": 534.104,
+     "rate": 13.353
     },
     {
      "name": "Wytkt API",
@@ -7665,23 +7572,23 @@
     {
      "name": "CCLL.xyz",
      "slug": "ccll-xyz",
-     "in": 160.0236,
-     "out": 800.118,
-     "rate": 20.003
+     "in": 160.2312,
+     "out": 801.156,
+     "rate": 20.029
     },
     {
      "name": "SillyDream",
      "slug": "sillydream-top",
-     "in": 426.7296,
-     "out": 2133.648,
-     "rate": 53.341
+     "in": 427.2832,
+     "out": 2136.416,
+     "rate": 53.41
     },
     {
      "name": "New API",
      "slug": "apinexus-dpdns-org",
-     "in": 506.7414,
-     "out": 2533.707,
-     "rate": 63.343
+     "in": 507.3988,
+     "out": 2536.994,
+     "rate": 63.425
     }
    ]
   }
@@ -7942,8 +7849,8 @@
    "tier": "B",
    "price": {
     "in": 0.67,
-    "out": 3.33,
-    "rate": 0.333
+    "out": 3.34,
+    "rate": 0.334
    }
   },
   {
@@ -8062,8 +7969,8 @@
    "tier": "B",
    "price": {
     "in": 1.2,
-    "out": 6.0,
-    "rate": 0.6
+    "out": 6.01,
+    "rate": 0.601
    }
   },
   {
@@ -8092,8 +7999,8 @@
    "tier": "B",
    "price": {
     "in": 2.67,
-    "out": 13.34,
-    "rate": 1.334
+    "out": 13.35,
+    "rate": 1.335
    }
   },
   {
@@ -8137,5 +8044,5 @@
    }
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }

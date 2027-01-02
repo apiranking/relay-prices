@@ -150,9 +150,9 @@
    "name": "SubRouter",
    "slug": "subrouter-ai",
    "rates": {
-    "claude": 0.8,
-    "openai": 0.333,
-    "gemini": 0.4
+    "claude": 0.801,
+    "openai": 0.334,
+    "gemini": 0.401
    }
   },
   {
@@ -288,10 +288,10 @@
    "name": "OmniaKey",
    "slug": "omniakey",
    "rates": {
-    "claude": 1.867,
-    "openai": 0.6,
-    "gemini": 2.0,
-    "grok": 10.668,
+    "claude": 1.869,
+    "openai": 0.601,
+    "gemini": 2.003,
+    "grok": 10.682,
     "deepseek": 0.322
    }
   },
@@ -317,5 +317,5 @@
    }
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }
